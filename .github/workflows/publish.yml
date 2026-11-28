@@ -19,7 +19,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v5
         with:
-          go-version: '1.23.x'
+          go-version: '1.24.x'
           cache: false
       - name: Validar interface e código
         run: |
@@ -29,13 +29,13 @@ jobs:
           html = pathlib.Path("app/index.html").read_text(encoding="utf-8")
           assert html.startswith("<!doctype html>") and html.rstrip().endswith("</html>")
           with tempfile.TemporaryDirectory() as directory:
-              for i, script in enumerate(re.findall(r"<script(?:\\s[^>]*)?>(.*?)</script>", html, re.S)):
+              for i, script in enumerate(re.findall(r"<script(?:\s[^>]*)?>(.*?)</script>", html, re.S)):
                   path = pathlib.Path(directory) / f"script-{i}.js"
                   path.write_text(script, encoding="utf-8")
                   subprocess.run(["node", "--check", str(path)], check=True)
           PY
           cd app
-          go test main.go main_test.go
+          go test ./...
       - name: Compilar e publicar
         env:
           GH_TOKEN: ${{ github.token }}
@@ -44,7 +44,7 @@ jobs:
           version=$(jq -er '.version | select(test("^[0-9]+\\.[0-9]+$"))' release-request.json)
           mkdir -p dist
           asset="Printei-V$version-Portable.exe"
-          (cd app; CGO_ENABLED=0 GOARCH=amd64 go build -trimpath -ldflags="-H windowsgui -s -w -X main.version=$version" -o "../dist/$asset" main.go)
+          (cd app; CGO_ENABLED=0 GOARCH=amd64 go build -trimpath -ldflags="-H windowsgui -s -w -X main.version=$version" -o "../dist/$asset" .)
           test -s "dist/$asset"
           sha=$(sha256sum "dist/$asset" | cut -d' ' -f1)
           gh release create "v$version" "dist/$asset" --title "Printei V$version" --notes-file release-notes.md --target "$GITHUB_SHA"
