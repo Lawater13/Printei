@@ -251,6 +251,7 @@ func serve(w http.ResponseWriter,r *http.Request){
  if r.Host!=addr{http.Error(w,"Host inválido",403);return}
  w.Header().Set("X-Content-Type-Options","nosniff");w.Header().Set("Cache-Control","no-store")
  lastSeen.Store(time.Now().Unix())
+ if strings.HasPrefix(r.URL.Path,"/drive/"){driveBridge(w,r);return}
  if strings.HasPrefix(r.URL.Path,"/project/"){projectBridge(w,r);return}
  if strings.HasPrefix(r.URL.Path,"/printer-cloud/"){printerCloudAPI.serve(w,r);return}
  switch r.URL.Path{
