@@ -28,12 +28,12 @@ const driveEmail = "printeihub.oficial@gmail.com"
 const driveScope = "https://www.googleapis.com/auth/drive.file"
 const driveAPI = "https://www.googleapis.com/drive/v3"
 const driveMax = 500 << 20
+var driveTokenClient = &http.Client{Timeout: 30*time.Second, CheckRedirect:func(*http.Request,[]*http.Request)error{return http.ErrUseLastResponse}}
 var driveClient = &http.Client{Timeout: 20*time.Minute, CheckRedirect:func(*http.Request,[]*http.Request)error{return http.ErrUseLastResponse}}
 var driveUUID = regexp.MustCompile("^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$")
 var driveProject = regexp.MustCompile("^[a-zA-Z0-9-]{1,100}$")
 var driveID = regexp.MustCompile("^[a-zA-Z0-9_-]{1,200}$")
 type driveCredentials struct { Secret string; Refresh string; Access string; Expiry time.Time }
-type driveOAuthJSON struct { Installed struct { ClientID string; ClientSecret string } }
 type driveToken struct { Access string; Refresh string; Expires int }
 var driveMu sync.Mutex
 var drivePending = map[string]bool{}
@@ -57,7 +57,7 @@ func driveSave(user string,c driveCredentials)error{
 }
 func driveTokenRequest(values url.Values)(driveToken,error){
  var t driveToken
- r,e:=driveClient.PostForm("https://oauth2.googleapis.com/token",values);if e!=nil{return t,errors.New("Falha ao conectar ao Google")};defer r.Body.Close()
+ r,e:=driveTokenClient.PostForm("https://oauth2.googleapis.com/token",values);if e!=nil{return t,errors.New("Falha ao conectar ao Google")};defer r.Body.Close()
  var raw struct{Access string;Refresh string;Expires int;Error string}
  var m map[string]json.RawMessage
  if json.NewDecoder(io.LimitReader(r.Body,65536)).Decode(&m)!=nil||r.StatusCode!=200{return t,errors.New("Autorização Google recusada ou expirada. Reconecte o Drive.")}
@@ -135,10 +135,8 @@ func driveBridge(w http.ResponseWriter,r *http.Request){
  user:=r.URL.Query().Get("user");if !driveUUID.MatchString(user){fail(w,errors.New("Conta Printei inválida"));return}
  switch r.URL.Path{
  case "/drive/connect":
-  var raw struct{Installed struct{ClientID string;ClientSecret string}}
   // Decode Google's snake_case credential names explicitly.
   var cfg struct{Installed struct{ID string `json:"client_id"`;Secret string `json:"client_secret"`}}
-  _=raw
   if json.NewDecoder(http.MaxBytesReader(w,r.Body,32768)).Decode(&cfg)!=nil||cfg.Installed.ID!=driveClientID||cfg.Installed.Secret==""||len(cfg.Installed.Secret)>2048{fail(w,errors.New("Selecione o JSON OAuth Desktop do Printei"));return}
   if e:=driveConnect(user,cfg.Installed.Secret);e!=nil{fail(w,e);return};reply(w,map[string]bool{"pending":true});return
  case "/drive/status":
