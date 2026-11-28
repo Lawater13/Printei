@@ -1220,7 +1220,36 @@ window.plannerRefresh=()=>{if($("printerProduction").classList.contains("active"
 if(typeof calculate==="function")calculate();
 window.printeiPlannerTest={settings,simulate,slot,dayStart,jobCycles,defaults};
 })();
-</script><script id="premiumLayout883">(function(){
+</script><style id="premium884">
+html.printei-entered.premium-layout body>header{padding:12px 16px!important;min-height:0!important;border-radius:12px;box-shadow:none!important}
+html.printei-entered.premium-layout header .brandrow{display:flex!important;align-items:center;gap:12px;width:100%;min-width:0;flex-wrap:wrap}
+html.printei-entered.premium-layout header .brandlogo{width:38px!important;height:38px!important;object-fit:contain}
+html.printei-entered.premium-layout header .brandtext{margin:0!important;flex:1;min-width:110px}
+html.printei-entered.premium-layout header .brandtext h1{font-size:18px!important;margin:0!important}
+html.printei-entered.premium-layout header .brandtext small{font-size:11px!important}
+html.printei-entered.premium-layout header .topstatus{display:flex!important;align-items:center;gap:8px!important;width:auto!important;max-width:100%;position:relative}
+html.printei-entered.premium-layout header .topstatus>button,html.printei-entered.premium-layout #premiumMore{min-height:34px;padding:7px 10px!important;margin:0!important}
+html.printei-entered.premium-layout header .topstatus:not(.premium-actions-open)>#layoutToggle,html.printei-entered.premium-layout header .topstatus:not(.premium-actions-open)>#themeToggle,html.printei-entered.premium-layout header .topstatus:not(.premium-actions-open)>#premiumLayoutToggle,html.printei-entered.premium-layout header .topstatus:not(.premium-actions-open)>#cloudActions{display:none!important}
+html.printei-entered.premium-layout header .topstatus.premium-actions-open{max-width:min(590px,100%)}
+html.printei-entered.premium-layout #cloudActions{flex-wrap:wrap!important;gap:6px!important}
+html:not(.premium-layout) #premiumMore,html:not(.premium-layout) .premium-printer-toggle,html:not(.premium-layout) .premium-nav-icon{display:none!important}
+html.printei-entered.premium-layout #printerOverview.premium-printer-compact .printer-channel-heading,html.printei-entered.premium-layout #printerOverview.premium-printer-compact #printerChannels,html.printei-entered.premium-layout #printerOverview.premium-printer-compact #printerChannelHint,html.printei-entered.premium-layout #printerOverview.premium-printer-compact #printerExternal,html.printei-entered.premium-layout #printerOverview.premium-printer-compact .printer-content>details{display:none!important}
+html.printei-entered.premium-layout #printerOverview.premium-printer-compact .printer-portrait{min-height:110px!important;max-height:160px}
+html.printei-entered.premium-layout #printerOverview.premium-printer-compact .printer-portrait img{max-height:115px;object-fit:contain}
+html.printei-entered.premium-layout #printerOverview .premium-printer-toggle{margin-top:10px;align-self:flex-start;font-size:12px}
+html.printei-entered.premium-layout #home #homeTitheCard,html.printei-entered.premium-layout #home #printerOverview,html.printei-entered.premium-layout #home .dashboard-columns .card,html.printei-entered.premium-layout #home #homeKpiStrip>.card{box-shadow:none!important;border:1px solid var(--ui-line)!important}
+html.printei-entered.premium-layout #home .dashboard-title{margin-bottom:12px}
+html.printei-entered.premium-layout #home #homeTitheCard{gap:7px!important;padding:14px!important}
+html.printei-entered.premium-layout #home #homeTitheCard .tithe-value{margin:4px 0!important}
+html.printei-entered.premium-layout #nav button[data-tab]{transition:background-color .18s ease,color .18s ease,box-shadow .18s ease}
+html.printei-entered.premium-layout #nav button[data-tab]:hover{background:#9333ea14}
+html.printei-entered.premium-layout body>main>section.active{animation:premiumEnter884 .23s ease-out}
+html.printei-entered.premium-layout body>header,html.printei-entered.premium-layout body>main,html.printei-entered.premium-layout body>footer{transition:margin-left .22s ease,width .22s ease}
+html.printei-entered.premium-layout header #nav{transition:width .22s ease}
+html.printei-entered.premium-layout .plan-project-card button,html.printei-entered.premium-layout .topstatus button{transition:background-color .18s ease,box-shadow .18s ease,opacity .18s ease}
+@keyframes premiumEnter884{from{opacity:.65;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){html.premium-layout body>main>section.active{animation:none!important}html.premium-layout body>header,html.premium-layout body>main,html.premium-layout body>footer,html.premium-layout #nav,html.premium-layout #nav button,html.premium-layout .plan-project-card button,html.premium-layout .topstatus button{transition:none!important}}
+</style><script id="premiumLayout883">(function(){
 "use strict";
 try{
  const root=document.documentElement,nav=document.getElementById("nav"),theme=document.getElementById("themeToggle");
@@ -1235,4 +1264,18 @@ try{
  function apply(){root.classList.toggle("premium-layout",enabled);root.classList.toggle("premium-rail-small",small);toggle.textContent=enabled?"Layout clássico":"Layout premium · Beta";toggle.setAttribute("aria-pressed",String(enabled));rail.title=small?"Expandir menu":"Recolher menu";rail.setAttribute("aria-label",rail.title);rail.setAttribute("aria-expanded",String(!small));window.dispatchEvent(new Event("resize"))}
  toggle.onclick=()=>{enabled=!enabled;write(key,enabled);apply()};rail.onclick=()=>{small=!small;write(railKey,small);apply()};apply();
  }catch(e){console.warn("Premium layout unavailable",e)}
+})();</script><script id="premiumRefine884">(function(){
+try{
+const root=document.documentElement,top=document.querySelector("header .topstatus"),nav=document.getElementById("nav"),printer=document.getElementById("printerOverview");
+if(!top||!nav)return;
+const more=document.createElement("button");more.type="button";more.id="premiumMore";more.className="themebutton";more.textContent="⋯ Mais";more.setAttribute("aria-expanded","false");top.append(more);
+function menu(open){top.classList.toggle("premium-actions-open",open);more.setAttribute("aria-expanded",String(open));more.textContent=open?"Fechar opções":"⋯ Mais"}
+more.onclick=()=>menu(!top.classList.contains("premium-actions-open"));
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&root.classList.contains("premium-layout"))menu(false)});
+document.addEventListener("click",e=>{if(root.classList.contains("premium-layout")&&!top.contains(e.target))menu(false)});
+const paths={printerProduction:'<path d="M6 8V3h12v5M6 17H4a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2M6 14h12v7H6zM17 12h2"/>',printerSettings:'<circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/><circle cx="12" cy="12" r="8"/>'};
+for(const [id,p] of Object.entries(paths)){const b=nav.querySelector('[data-tab="'+id+'"]');if(b&&!b.querySelector("svg"))b.insertAdjacentHTML("afterbegin",'<svg class="printei-top-icon premium-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>')}
+if(printer){const host=printer.querySelector(".printer-content");if(host){const btn=document.createElement("button");btn.type="button";btn.className="secondary premium-printer-toggle";let compact=true;try{compact=localStorage.getItem("printei-beta-printer-expanded")!=="1"}catch{};function apply(){printer.classList.toggle("premium-printer-compact",compact);btn.textContent=compact?"▸ Canais BMCU e detalhes":"▾ Recolher detalhes";btn.setAttribute("aria-expanded",String(!compact))}btn.onclick=()=>{compact=!compact;try{localStorage.setItem("printei-beta-printer-expanded",compact?"0":"1")}catch{}apply()};host.append(btn);apply()}}
+new MutationObserver(()=>{if(!root.classList.contains("premium-layout"))menu(false)}).observe(root,{attributes:true,attributeFilter:["class"]});
+}catch(e){console.warn("Premium refinements unavailable",e)}
 })();</script></html>
