@@ -1,6 +1,6 @@
-# Printei HUB V8.72
+# Printei HUB V8.73
 
-- Integração experimental Google Drive para novos arquivos 3D, com OAuth Desktop e credenciais importadas localmente.
-- Limite de 500 MB por arquivo; medidor da quota da conta Google.
-- Projetos anteriores no Supabase permanecem acessíveis; referências e revisões continuam no Supabase.
-- Teste real de login e transferência necessário em cada computador. Autorizações em modo Testing podem expirar após sete dias.
+- Barra de armazenamento restante em percentual e GB na biblioteca de projetos.
+- Limite de 10 GB de uso total da conta Google para novos envios, considerando o espaço compartilhado com Gmail e Fotos.
+- Bloqueio preventivo de uploads acima do espaço disponível; arquivos antigos preservados.
+- Limite individual de 500 MB mantido.
