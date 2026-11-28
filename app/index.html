@@ -1077,7 +1077,7 @@ function evaluate(candidate,c,start){
  const existing=queue(candidate?.exclude),jobs=candidate?[...existing,candidate]:existing;
  const base=simulate(existing,c,start,false),normal=simulate(jobs,c,start,false),flex=simulate(jobs,c,start,true);
  const deadline=candidate?.deadline,acceptable=x=>!x.unknown.length&&(!candidate||Number.isFinite(x.ends[candidate.id]))&&x.late.length===0;
- const status=normal.unknown.length?"incomplete":acceptable(normal)?"ok":acceptable(flex)?"risk":"bad";
+ const status=acceptable(normal)?"ok":acceptable(flex)?"risk":normal.unknown.length||flex.unknown.length?"incomplete":"bad";
  return {normal,flex,base,status,existing,jobs,deadline};
 }
 const fmt=t=>Number.isFinite(t)?new Intl.DateTimeFormat("pt-BR",{timeZone:"America/Manaus",weekday:"short",day:"2-digit",month:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).format(new Date(t)):"—";
@@ -1110,6 +1110,7 @@ $("plannerSetup").value=saved.setup;$("plannerMargin").value=saved.margin;$("pla
 $("plannerSave").onclick=()=>{try{const raw={normal:days.map((_,i)=>$("plannerN"+i).value),extra:days.map((_,i)=>$("plannerE"+i).value),setup:Number($("plannerSetup").value),margin:Number($("plannerMargin").value),exceptions:$("plannerExceptions").value};settings(raw);const before=data.productionPlanner;data.productionPlanner=raw;try{printeiStorage.setItem("3dm-v1",JSON.stringify(data))}catch(e){data.productionPlanner=before;throw e}showScheduleToast("Disponibilidade salva!");run(lastMode)}catch(e){alert(e.message)}};
 $("plannerRun").onclick=()=>run("demand");$("plannerQueueOnly").onclick=()=>run("queue");$("plannerCheckJob").onclick=checkJob;
 $("job").addEventListener("input",()=>{$("plannerJobHint").textContent=""});
+const jobDialog=$("jobDialog");new MutationObserver(()=>{if(jobDialog.open)$("plannerJobHint").textContent=""}).observe(jobDialog,{attributes:true,attributeFilter:["open"]});
 const oldSubmit=$("job").onsubmit;$("job").onsubmit=async function(e){e.preventDefault();const r=checkJob();if((!r||r.status!=="ok")&&!await confirmPrintei("O planejamento não confirmou a entrega na rotina normal. Deseja salvar mesmo assim?"))return;oldSubmit.call(this,e)};
 window.plannerRefresh=()=>{if($("printerProduction").classList.contains("active"))run(lastMode)};
 window.printeiPlannerTest={settings,simulate,slot,dayStart,jobCycles,defaults};
