@@ -12,3 +12,12 @@ func TestDriveRejectsInvalidAccountAndCredentials(t *testing.T){
  }
 }
 func TestDriveRandomPKCE(t *testing.T){a,e:=driveRandom();b,f:=driveRandom();if e!=nil||f!=nil||len(a)!=43||a==b{t.Fatal("invalid random PKCE value")}}
+
+func TestDriveBudget(t *testing.T){
+ var a driveAbout
+ a.StorageQuota.Limit="15000000000";a.StorageQuota.Usage="2500000000"
+ limit,free,e:=driveAvailable(a);if e!=nil||limit!=10000000000||free!=7500000000{t.Fatalf("unexpected budget: %d %d %v",limit,free,e)}
+ a.StorageQuota.Usage="11000000000";_,free,e=driveAvailable(a);if e!=nil||free!=0{t.Fatal("over-budget must have zero remaining")}
+ a.StorageQuota.Limit="5000000000";a.StorageQuota.Usage="1000000000";limit,free,e=driveAvailable(a);if e!=nil||limit!=5000000000||free!=4000000000{t.Fatal("respect smaller Google quota")}
+ a.StorageQuota.Usage="";if _,_,e=driveAvailable(a);e==nil{t.Fatal("unknown usage must fail closed")}
+}
