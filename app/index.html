@@ -1061,7 +1061,7 @@ function simulate(jobs,c,start,extra){
  let tasks=[],unknown=[],total=0;
  for(const j of jobs){for(const x of j.cycles){if(!Number.isInteger(x.qty)||x.qty<1||x.qty>500||!Number.isFinite(x.hours)||x.hours<=0||x.hours>168||tasks.length+x.qty>2000){unknown.push(j.name||"Pedido");continue}for(let n=0;n<x.qty;n++)tasks.push({id:j.id,name:x.name,deadline:j.deadline,hours:x.hours,number:n+1})}}
  tasks.sort((a,b)=>(Number.isFinite(a.deadline)?a.deadline:Infinity)-(Number.isFinite(b.deadline)?b.deadline:Infinity)||b.hours-a.hours);
- let t=start,rows=[],ends={},used=new Set(),optional=false;const horizon=start+730*D;
+ let t=start,rows=[],ends=Object.create(null),used=new Set(),optional=false;const horizon=start+730*D;
  for(const p of tasks){
  const begin=slot(t,c,extra,used,true);if(!begin||begin.at>horizon){unknown.push("Capacidade fora do horizonte");break}
  if(begin.morning)used.add(begin.key);
