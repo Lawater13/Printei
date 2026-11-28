@@ -1,7 +1,6 @@
-# Printei V7.2 — Fast Update
+# Printei HUB V8.72
 
-- Canal de atualização leve para HTML, CSS e JavaScript.
-- Verificação SHA-256 e compatibilidade com o núcleo.
-- Interface armazenada localmente para funcionamento offline.
-- Cópia da interface anterior preservada.
-- Atualizações leves recarregam apenas a janela; alterações no núcleo continuam usando o executável completo.
+- Integração experimental Google Drive para novos arquivos 3D, com OAuth Desktop e credenciais importadas localmente.
+- Limite de 500 MB por arquivo; medidor da quota da conta Google.
+- Projetos anteriores no Supabase permanecem acessíveis; referências e revisões continuam no Supabase.
+- Teste real de login e transferência necessário em cada computador. Autorizações em modo Testing podem expirar após sete dias.
