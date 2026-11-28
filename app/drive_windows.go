@@ -18,6 +18,7 @@ import (
  "path/filepath"
  "regexp"
  "strings"
+ "strconv"
  "sync"
  "time"
  "golang.org/x/sys/windows"
@@ -28,6 +29,8 @@ const driveEmail = "printeihub.oficial@gmail.com"
 const driveScope = "https://www.googleapis.com/auth/drive.file"
 const driveAPI = "https://www.googleapis.com/drive/v3"
 const driveMax = 500 << 20
+const driveBudget int64 = 10000000000
+var driveUploadMu sync.Mutex
 var driveTokenClient = &http.Client{Timeout: 30*time.Second, CheckRedirect:func(*http.Request,[]*http.Request)error{return http.ErrUseLastResponse}}
 var driveClient = &http.Client{Timeout: 20*time.Minute, CheckRedirect:func(*http.Request,[]*http.Request)error{return http.ErrUseLastResponse}}
 var driveUUID = regexp.MustCompile("^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$")
@@ -87,6 +90,13 @@ func driveAccount(token string)(driveAbout,error){
  if !strings.EqualFold(a.User.EmailAddress,driveEmail){return a,errors.New("Selecione a conta Google exclusiva do Printei")}
  return a,nil
 }
+func driveAvailable(a driveAbout)(int64,int64,error){
+ usage,e:=strconv.ParseInt(a.StorageQuota.Usage,10,64);if e!=nil||usage<0{return 0,0,errors.New("Consumo do Google Drive indisponível")}
+ limit,e:=strconv.ParseInt(a.StorageQuota.Limit,10,64);if e!=nil||limit<=0{return 0,0,errors.New("Limite do Google Drive indisponível")}
+ if limit>driveBudget{limit=driveBudget}
+ free:=limit-usage;if free<0{free=0}
+ return limit,free,nil
+}
 func driveConnect(user,secret string)error{
  state,e:=driveRandom();if e!=nil{return e};verifier,e:=driveRandom();if e!=nil{return e};digest:=sha256.Sum256([]byte(verifier))
  l,e:=net.Listen("tcp4","127.0.0.1:0");if e!=nil{return e}
@@ -142,7 +152,7 @@ func driveBridge(w http.ResponseWriter,r *http.Request){
  case "/drive/status":
   driveMu.Lock();pending:=drivePending[user];msg:=driveMessage[user];c:=driveLoad(user);driveMu.Unlock()
   out:=map[string]any{"connected":false,"pending":pending,"message":msg}
-  if !pending&&c.Refresh!=""{if t,e:=driveAccess(user);e==nil{if a,e:=driveAccount(t);e==nil{out["connected"]=true;out["email"]=a.User.EmailAddress;out["quota"]=a.StorageQuota}else{out["message"]=e.Error()}}else{out["message"]=e.Error()}}
+  if !pending&&c.Refresh!=""{if t,e:=driveAccess(user);e==nil{if a,e:=driveAccount(t);e==nil{out["connected"]=true;out["email"]=a.User.EmailAddress;out["quota"]=a.StorageQuota;if limit,free,qe:=driveAvailable(a);qe==nil{out["budget"]=map[string]int64{"limit":limit,"free":free}}else{out["message"]=qe.Error()}}else{out["message"]=e.Error()}}else{out["message"]=e.Error()}}
   reply(w,out);return
  case "/drive/upload","/drive/download":
  default:http.NotFound(w,r);return
@@ -154,6 +164,10 @@ func driveBridge(w http.ResponseWriter,r *http.Request){
  if r.URL.Path=="/drive/upload"{
   name:=r.URL.Query().Get("name");size:=r.ContentLength
   if size<=0||size>driveMax||projectExtension(name)==""||len(name)>255||strings.ContainsAny(name,"/\\"){fail(w,errors.New("Arquivo inválido ou maior que 500 MB"));return}
+  driveUploadMu.Lock();defer driveUploadMu.Unlock()
+  account,e:=driveAccount(token);if e!=nil{fail(w,e);return}
+  _,free,e:=driveAvailable(account);if e!=nil{fail(w,e);return}
+  if size>free{fail(w,errors.New("Espaço insuficiente no limite de 10 GB do Printei. Libere espaço no Google Drive."));return}
   folder,e:=driveFolder(token,user);if e!=nil{fail(w,e);return}
   meta,_:=json.Marshal(map[string]any{"name":name,"parents":[]string{folder},"appProperties":map[string]string{"printeiPath":path}})
   start,e:=driveRequest(token,"POST","https://www.googleapis.com/upload/drive/v3/files?uploadType=resumable&fields=id,size",bytes.NewReader(meta),map[string]string{"Content-Type":"application/json","X-Upload-Content-Type":"application/octet-stream","X-Upload-Content-Length":fmt.Sprint(size)},int64(len(meta)));if e!=nil{fail(w,e);return}
