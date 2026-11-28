@@ -1,6 +1,6 @@
 {
-  "version": "8.80",
+  "version": "8.81",
   "core": "8.73",
-  "commit": "010b0b03912f108bb3a91db8e0b51c45e3baa91c",
-  "sha256": "836a68fca6048d4ab11e5fd7e00bd60eabeb0a651969e7ed36eddcaf533f302f"
+  "commit": "fa73ed62506ef8d77f041a6c843087bf78485620",
+  "sha256": "9fcb6e60a5ab47b7fb630be78eaad8b8ddd4f4038ca0e98a7f68a351b9021639"
 }
