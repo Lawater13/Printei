@@ -65,6 +65,8 @@ export async function readTelemetry(connect, session, serial, windowMs = 8000) {
   const login = packet(0x10, join(field("MQTT"), [4, 0xc2, 0, 20],
     field(clientId), field(session.username), field(session.token)));
   const subscribe = packet(0x82, join([0, 1], field(topic), [0]));
+  // Request a complete read-only status snapshot after subscription; reports otherwise contain deltas.
+  const fullStatus = packet(0x30, join(field("device/" + serial + "/request"), encoder.encode(JSON.stringify({pushing:{sequence_id:"0",command:"pushall"}}))));
   let socket, timer;
   let phase = "tls";
   let failure;
@@ -112,6 +114,7 @@ export async function readTelemetry(connect, session, serial, windowMs = 8000) {
               return;
             }
             phase = "listening";
+            await writer.write(fullStatus);
           } else if ((phase === "listening" || phase === "subscribe") && (type & 0xf6) === 0x30) {
             const sample = normalizeReport(parseReport(body, topic), Date.now(), Boolean(type & 1));
             if (sample && samples.length < 32) {
