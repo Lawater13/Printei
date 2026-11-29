@@ -1758,8 +1758,17 @@ async function setProgress(node,action){
  try{printeiStorage.setItem("3dm-v1",JSON.stringify(data))}catch{binding.lostPieces=old;return alert("Não foi possível salvar a perda.")}
  run(lastMode);renderQuoteCapacity();showScheduleToast("Perda registrada · "+(capacity-lost)+" peça(s) aproveitável(is).");return;
  }
- if(linked&&action==="bed"){const t=livePrint();if(!t||t.key!==binding.key||!["FINISH","FAILED","CANCELED","CANCELLED"].includes(t.state))return showScheduleToast("Aguarde o encerramento da mesa; use Registrar perda durante a impressão.");
- if(t.state!=="FINISH"&&binding.lostPieces===undefined)return showScheduleToast("Registre primeiro quantas peças foram perdidas.");}
+ if(linked&&action==="bed"){
+ const t=livePrint(),terminal=["FINISH","FAILED","CANCELED","CANCELLED"],matched=t?.key===binding.key;
+ if(matched&&!terminal.includes(t.state))return showScheduleToast("A mesa ainda está em impressão. Registre a perda e aguarde o término.");
+ if(matched&&t.state!=="FINISH"&&binding.lostPieces===undefined)return showScheduleToast("Registre primeiro quantas peças foram perdidas.");
+ if(!matched){
+  const capacity=Math.min(p.qty-p.done,p.perBed),lost=Math.min(capacity,Math.max(0,Number(binding.lostPieces)||0));
+  if(!await confirmPrintei("A impressora não confirma mais esta mesa. Você confirma que ela terminou e que "+(capacity-lost)+" peça(s) ficaram prontas e "+lost+" foram perdidas?"))return;
+  const now=livePrint(),current=plansFor(source,kind)[index];
+  if(data.plannerLiveBinding!==binding||current?.done!==p.done||current?.perBed!==p.perBed||now?.key===binding.key&&!terminal.includes(now.state))return showScheduleToast("Os dados da mesa mudaram. Confira e tente novamente.");
+ }
+ }
  if(linked&&action!=="bed")return showScheduleToast("Use Registrar perda para corrigir a mesa atual sem desvincular.");
  const read=k=>Number(node.querySelector('[data-plan-field="'+k+'"]').value),done=action==="bed"?p.done:read("done"),perBed=action==="bed"?p.perBed:read("perBed"),bedHours=action==="bed"?p.bedHours:read("hours")+read("minutes")/60;
  if(action!=="bed"&&(!Number.isInteger(read("hours"))||read("hours")<0||!Number.isInteger(read("minutes"))||read("minutes")<0||read("minutes")>59)){alert("Informe horas e minutos válidos.");return}
