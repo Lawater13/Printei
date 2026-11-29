@@ -1186,7 +1186,8 @@ refreshOptions();display();
     render();
   };
 
-  const stale = at => at != null && Date.now() - at > (snapshot.staleAfterMs || 120000);
+  const stale = at => !Number.isFinite(at) || Date.now() - at > (snapshot.staleAfterMs || 120000);
+  const partialPrint = () => stale(snapshot.updated?.state) || stale(snapshot.updated?.progress);
   function observed(value, at) {
     if (value == null) return unavailable;
     if (at == null) return value + " · sem horário";
@@ -1387,20 +1388,22 @@ refreshOptions();display();
       : linked ? "Aguardando a primeira consulta." : "Conecte o Printei Cloud em Configurações."));
     const connection = stale(snapshot.connectionAt) ? null : snapshot.connection;
     const state = Object.hasOwn(states, data.state) ? states[data.state] : data.state;
+    const incomplete=partialPrint();
+    if(connection==="online"&&incomplete&&!reportMessage)set("printerStatus","Conexão ativa · aguardando atualização de estado e progresso. Nova consulta automática.");
     el("printerConnection").dataset.status = connection || "unknown";
     set("printerConnection", connection ? (connection === "online" ? "Online" : "Offline") : "Conexão indeterminada");
-    set("printerJob", ["RUNNING", "PAUSE", "PREPARE", "INIT", "SLICING"].includes(data.state)
-      ? observed(data.job || data.file, data.job ? times.job : times.file) : unavailable);
+    set("printerJob", !stale(times.state)&&["RUNNING", "PAUSE", "PREPARE", "INIT", "SLICING"].includes(data.state)
+      ? observed(data.job || data.file, data.job ? times.job : times.file) : incomplete?"Aguardando dados da impressão":unavailable);
     const progress = el("printerProgress");
-    progress.hidden = typeof data.progress !== "number";
+    progress.hidden = stale(times.progress)||typeof data.progress !== "number";
     progress.value = data.progress ?? 0;
     const metrics = el("printerMetrics");
     metrics.replaceChildren();
-    pair(metrics, "Estado", observed(state, times.state));
+    pair(metrics, "Estado", stale(times.state)?"Aguardando atualização":observed(state, times.state));
     for (const [label, key, unit] of [
       ["Progresso", "progress", "%"], ["Restante", "remainingMinutes", " min"],
       ["Bico", "nozzleC", " °C"], ["Mesa", "bedC", " °C"]
-    ]) pair(metrics, label, observed(typeof data[key] === "number" ? decimal(data[key]) + unit : null, times[key]));
+    ]) pair(metrics, label, key==="progress"&&stale(times.progress)?"Aguardando atualização":observed(typeof data[key] === "number" ? decimal(data[key]) + unit : null, times[key]));
     renderChannels();
     const details = el("printerDetailsMetrics");
     details.replaceChildren();
@@ -1474,7 +1477,7 @@ refreshOptions();display();
   observer.observe(el("printerOverview"));
   observer.observe(el("printerProduction"));
   async function refresh(manual = false) {
-    if (!linked || busy || !navigator.onLine || (!manual && !window.printeiFilamentTracking?.() && document.hidden) || (!manual && Date.now() - lastPoll < 30000)) return;
+    if (!linked || busy || !navigator.onLine || (!manual && !window.printeiFilamentTracking?.() && document.hidden) || (!manual && Date.now() - lastPoll < (partialPrint()?15000:30000))) return;
     busy = true;
     lastPoll = Date.now();
     const requestGeneration = generation;
