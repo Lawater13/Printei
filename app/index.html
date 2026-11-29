@@ -2037,4 +2037,89 @@ html.printei-entered.premium-layout .plan-live-diagnostics summary{cursor:pointe
 html.printei-entered.premium-layout .plan-live-diagnostics p{overflow-wrap:anywhere;margin:5px 0}
 html.printei-entered.premium-layout .plan-quick-actions{margin:8px 0}
 html.printei-entered.premium-layout .plan-stage-details{margin-top:3px!important}
-</style><style>.plan-result-panel{display:grid;gap:9px;padding:14px;margin-top:12px;border:1px solid #a855f744;border-radius:12px;background:var(--ui-soft)}.plan-result-panel>small{color:var(--ui-muted)}.plan-result-qty,.plan-result-line{display:flex;align-items:center;gap:8px;justify-content:space-between}.plan-result-qty span{flex:1;color:#22c55e}.plan-result-qty strong{min-width:28px;text-align:center;font-size:20px}.plan-result-qty button{margin:0;min-width:34px}.plan-result-panel>button{width:100%;margin:4px 0 0}.plan-result-line{font-size:12px}</style><style>.plan-deadline-live{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;padding:12px;margin:12px 0;border:1px solid #a855f744;border-radius:12px;background:var(--ui-soft)}.plan-deadline-live small,.plan-deadline-live strong{display:block}.plan-deadline-live small{color:var(--ui-muted);margin-bottom:4px}.plan-deadline-live button{margin:0;align-self:center}</style></html>
+</style><style>.plan-result-panel{display:grid;gap:9px;padding:14px;margin-top:12px;border:1px solid #a855f744;border-radius:12px;background:var(--ui-soft)}.plan-result-panel>small{color:var(--ui-muted)}.plan-result-qty,.plan-result-line{display:flex;align-items:center;gap:8px;justify-content:space-between}.plan-result-qty span{flex:1;color:#22c55e}.plan-result-qty strong{min-width:28px;text-align:center;font-size:20px}.plan-result-qty button{margin:0;min-width:34px}.plan-result-panel>button{width:100%;margin:4px 0 0}.plan-result-line{font-size:12px}</style><style>.plan-deadline-live{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:8px;padding:12px;margin:12px 0;border:1px solid #a855f744;border-radius:12px;background:var(--ui-soft)}.plan-deadline-live small,.plan-deadline-live strong{display:block}.plan-deadline-live small{color:var(--ui-muted);margin-bottom:4px}.plan-deadline-live button{margin:0;align-self:center}</style><style id="premiumStudio107">
+/* Premium workspace only; classic and all existing handlers remain intact. */
+html.printei-entered.premium-layout{--premium-rail:224px}
+html.printei-entered.premium-layout.premium-rail-small{--premium-rail:72px}
+html.printei-entered.premium-layout body{--ui-bg:#f7f6fa;--ui-panel:#fff;--ui-soft:#f4f1f8;--ui-line:#e4dfeb;--ui-text:#252132;--ui-muted:#696275;--ui-accent:#7836c4;background:var(--ui-bg)!important;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:14px;font-weight:400;line-height:1.5}
+html.printei-entered.premium-layout body.dark{--ui-bg:#131219;--ui-panel:#1d1b24;--ui-soft:#25222f;--ui-line:#383342;--ui-text:#f4f0fa;--ui-muted:#b4abba;--ui-accent:#c49aff}
+html.printei-entered.premium-layout :is(button,input,select,textarea,label,summary,small,p,table){font-family:inherit;font-weight:500}
+html.printei-entered.premium-layout :is(h1,h2,h3,h4,strong,b,.metric){font-family:inherit;font-weight:650;letter-spacing:-.02em}
+html.printei-entered.premium-layout body>header{position:relative;margin-top:16px!important;padding:12px 18px!important;border-radius:12px!important;min-height:0!important}
+html.printei-entered.premium-layout body>main{padding:22px 0 32px!important}
+html.printei-entered.premium-layout header #nav{background:var(--ui-panel)!important;gap:3px;padding:16px 10px!important;color:var(--ui-text);box-shadow:none!important}
+html.printei-entered.premium-layout header #nav button[data-tab]{background:transparent!important;color:var(--ui-muted)!important;border:1px solid transparent!important;font-size:13px;font-weight:550;min-height:38px;padding:8px 11px!important;border-radius:7px}
+html.printei-entered.premium-layout header #nav button[data-tab]:hover{background:var(--ui-soft)!important;color:var(--ui-text)!important}
+html.printei-entered.premium-layout header #nav button[data-tab].active{background:#9333ea18!important;border-color:#9333ea28!important;color:var(--ui-accent)!important;font-weight:700}
+html.printei-entered.premium-layout .premium-rail-caption{font-size:10px;font-weight:650;letter-spacing:.1em;padding:15px 11px 4px!important}
+html.printei-entered.premium-layout .premium-studio-group{font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ui-muted);padding:13px 11px 3px;font-weight:650}
+html:not(.premium-layout) .premium-studio-group,html.premium-rail-small .premium-studio-group{display:none}
+html.printei-entered.premium-layout #premiumRailToggle{color:var(--ui-text)!important;background:var(--ui-soft)!important;border:1px solid var(--ui-line);font-weight:700}
+html.printei-entered.premium-layout main section.active{min-width:0}
+html.printei-entered.premium-layout main section :is(.dashboard-title,.orderhead,.stock-heading,.calc-heading,.cash-heading,.client-premium-heading){gap:12px;align-items:center}
+html.printei-entered.premium-layout main section :is(.dashboard-title,.orderhead,.stock-heading,.calc-heading)>h2,html.printei-entered.premium-layout main section>div:first-child h2{font-size:25px!important;font-weight:700;letter-spacing:-.04em;margin-bottom:4px!important}
+html.printei-entered.premium-layout main section h3{font-size:16px!important;font-weight:650;margin-bottom:10px}
+html.printei-entered.premium-layout main section h4{font-size:13px!important;font-weight:650}
+html.printei-entered.premium-layout main section :is(.card,form,.plan-project-card){background:var(--ui-panel)!important;border:1px solid var(--ui-line)!important;border-radius:12px!important;box-shadow:none!important;min-width:0}
+html.printei-entered.premium-layout main section :is(.card,form){padding:16px}
+html.printei-entered.premium-layout main section :is(.metric,.plan-kpi strong,.stock-kpi strong){font-variant-numeric:tabular-nums;font-size:24px!important;line-height:1.2}
+html.printei-entered.premium-layout main section :is(input:not([type=checkbox]):not([type=radio]):not([type=color]):not([type=range]),select,textarea){background:var(--ui-panel)!important;color:var(--ui-text)!important;border:1px solid var(--ui-line)!important;border-radius:7px!important;min-height:38px;padding:8px 10px;font-size:13px}
+html.printei-entered.premium-layout main section label{font-size:12px;color:var(--ui-muted)!important;line-height:1.4}
+html.printei-entered.premium-layout :is(button,input,select,textarea):focus-visible{outline:2px solid var(--ui-accent);outline-offset:2px}
+html.printei-entered.premium-layout main section button:not(.day):not(.secondary):not(.danger):not([role=tab]){border-radius:8px;font-size:13px}
+html.printei-entered.premium-layout main section button.secondary{background:var(--ui-soft)!important;color:var(--ui-text)!important;border:1px solid var(--ui-line)!important;box-shadow:none!important;font-size:12px;border-radius:8px}
+html.printei-entered.premium-layout main section button.danger{font-size:12px;border-radius:8px}
+html.printei-entered.premium-layout main section button:disabled{opacity:.45;cursor:not-allowed}
+html.printei-entered.premium-layout main section :is(.muted,small){font-size:12px}
+html.printei-entered.premium-layout main section table{font-size:12px;border-collapse:collapse;width:100%}
+html.printei-entered.premium-layout main section :is(th,td){padding:10px 8px;border-bottom:1px solid var(--ui-line);text-align:left}
+html.printei-entered.premium-layout main section th{color:var(--ui-muted);font-weight:650}
+html.printei-entered.premium-layout main section details>summary{cursor:pointer;color:var(--ui-text);font-size:12px;font-weight:600;padding:6px 0}
+html.printei-entered.premium-layout main section progress{accent-color:#9333ea;border-radius:99px}
+html.printei-entered.premium-layout #home .dashboard-columns,html.printei-entered.premium-layout #home #homePrinterTitheRow{gap:16px!important}
+html.printei-entered.premium-layout #home #printerOverview{border-left:3px solid #9333ea!important}
+html.printei-entered.premium-layout #agenda .calendarcard{padding:14px!important}
+html.printei-entered.premium-layout #agenda .day{border-radius:6px;font-weight:500}
+html.printei-entered.premium-layout #agenda .daynum{font-size:14px}
+html.printei-entered.premium-layout #agenda .dayevent{font-family:inherit;font-weight:600}
+html.printei-entered.premium-layout #orders #orderMetrics,html.printei-entered.premium-layout #cash #cashMetrics,html.printei-entered.premium-layout #clients #clientMetrics,html.printei-entered.premium-layout #stock #stockPremiumMetrics,html.printei-entered.premium-layout #costs #costMetrics{gap:10px!important}
+html.printei-entered.premium-layout #calc #calculator{padding:16px!important}
+html.printei-entered.premium-layout #calc :is(.order-panel,.item-col,.order-col){min-width:0}
+html.printei-entered.premium-layout #calc .quote-step{background:#9333ea18;color:var(--ui-accent);border-radius:7px}
+html.printei-entered.premium-layout #stock .stock-spool-card{padding:14px!important}
+html.printei-entered.premium-layout #projects #drivePanel{border-color:var(--ui-line)!important}
+html.printei-entered.premium-layout #productionPlanner{padding:18px!important;background:var(--ui-panel)!important}
+html.printei-entered.premium-layout #plannerTimeline .plan-project-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,390px),1fr))!important;gap:14px}
+html.printei-entered.premium-layout #plannerTimeline .plan-project-card{border-top:3px solid var(--plan-status,#9333ea)!important}
+html.printei-entered.premium-layout :is(.plan-kpi,.plan-progress,.plan-deadline-live,.plan-result-panel,.plan-live-premium){background:var(--ui-soft)!important;border:1px solid var(--ui-line)!important;border-radius:10px!important;box-shadow:none!important}
+html.printei-entered.premium-layout .plan-result-panel{border-left:3px solid #9333ea!important}
+html.printei-entered.premium-layout .plan-result-panel>button{background:#9333ea;color:white}
+html.printei-entered.premium-layout .plan-item-stats>div{min-width:0}
+html.printei-entered.premium-layout .plan-deadline-live{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+html.printei-entered.premium-layout .plan-deadline-live strong{overflow-wrap:anywhere}
+html.printei-entered.premium-layout .premium-studio-fold{display:block;border:1px solid var(--ui-line);border-radius:9px;padding:10px 14px;margin:10px 0;background:var(--ui-panel)}
+html.printei-entered.premium-layout .premium-studio-fold>summary{font-size:13px!important;font-weight:650!important;list-style:none;display:flex;justify-content:space-between;align-items:center}
+html.printei-entered.premium-layout .premium-studio-fold>summary::after{content:"+";font-size:18px;color:var(--ui-accent)}
+html.printei-entered.premium-layout .premium-studio-fold[open]>summary::after{content:"−"}
+html.printei-entered.premium-layout .premium-studio-fold>form{margin:8px 0 0!important;border:0!important;padding:8px 0!important}
+html:not(.premium-layout) .premium-studio-fold{display:contents}
+html:not(.premium-layout) .premium-studio-fold>summary{display:none}
+@media(max-width:950px){html.printei-entered.premium-layout #plannerTimeline .plan-project-grid{grid-template-columns:1fr!important}}
+@media(max-width:760px){html.printei-entered.premium-layout{--premium-rail:72px}html.printei-entered.premium-layout .premium-studio-group{display:none}html.printei-entered.premium-layout main section :is(.card,form){padding:12px}html.printei-entered.premium-layout .plan-deadline-live{grid-template-columns:1fr!important}}
+@media print{html.printei-entered.premium-layout .premium-studio-group{display:none!important}}
+</style><script id="premiumStudioNav107">(function(){
+"use strict";
+const root=document.documentElement,nav=document.getElementById("nav");
+if(!nav)return;
+const groups=[["Operação","home"],["Produção","printerProduction"],["Comercial","calc"],["Financeiro e estoque","cash"],["Biblioteca","projects"],["Sistema","printerSettings"]];
+const order=["home","printerProduction","agenda","orders","calc","clients","cash","costs","stock","projects","printerSettings"];
+const buttons=new Map(Array.from(nav.querySelectorAll("button[data-tab]")).map(b=>[b.dataset.tab,b]));
+const original=Array.from(nav.children);
+const captions=groups.map(([name,before])=>{const el=document.createElement("div");el.className="premium-studio-group";el.textContent=name;el.setAttribute("aria-hidden","true");return {el,before}});
+let mode=null;
+function apply(){const enabled=root.classList.contains("premium-layout");if(mode===enabled)return;mode=enabled;
+ if(enabled){for(const id of order){const b=buttons.get(id);if(!b)continue;const caption=captions.find(c=>c.before===id);if(caption)nav.append(caption.el);nav.append(b)}}
+ else{for(const c of captions)c.el.remove();for(const el of original)if(el.parentElement===nav)nav.append(el)}
+}
+new MutationObserver(apply).observe(root,{attributes:true,attributeFilter:["class"]});apply();
+})();</script></html>
