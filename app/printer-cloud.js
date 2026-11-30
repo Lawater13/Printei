@@ -26,7 +26,7 @@
   let reportMessage = "";
   let historyMessage = "";
   let generation = 0;
-  let pairing = false, restoring = false, retryAt = 0;
+  let pairing = false, restoring = false, retryAt = 0, authRequired = false, retryDelay = 15000;
 
   async function api(action, data = {}) {
     const response = await fetch("/printer-cloud/" + action, {
@@ -71,23 +71,30 @@
         retryAt = Date.now() + 2000;
         return;
       }
+      authRequired = false;
+      retryDelay = 15000;
+      retryAt = 0;
       loadDevices(result);
       set("printerSettingsStatus", linked ? "Impressora conectada." : "Nenhuma impressora vinculada.");
     } catch (error) {
-      if (error.status === 428) {
-        set("printerSettingsStatus", pairing ? "Autorização pendente. Abra uma nova janela para tentar novamente." : "");
+      if ([401,403,428].includes(error.status)) {
+        authRequired = true;
+        retryAt = 0;
+        set("printerSettingsStatus", "Autorize uma vez quando a sessão expirar. A conexão será recuperada automaticamente enquanto a autorização estiver válida.");
       } else {
-        set("printerSettingsStatus", error.message);
-        if (error.status === 502 || !error.status) retryAt = Date.now() + 15000;
+        set("printerSettingsStatus", "Reconectando automaticamente · " + error.message);
+        retryAt = Date.now() + retryDelay;
+        retryDelay = Math.min(retryDelay * 2, 120000);
       }
     } finally {
       if (retryAt <= Date.now()) pairing = false;
       restoring = false;
-      connectButton.disabled = linked;
+      connectButton.disabled = linked || pairing;
     }
   }
   connectButton.onclick = async () => {
     connectButton.disabled = true;
+    authRequired = false;
     try {
       await api("connect");
       pairing = true;
@@ -411,11 +418,18 @@
       if (requestGeneration !== generation) return;
       reportMessage = error.message;
       historyMessage = reportMessage;
-      if (error.status === 401 || error.status === 403) {
+      if ([401,403,428].includes(error.status)) {
         linked = false;
         connectButton.disabled = false;
+        authRequired = true;
+        retryAt = 0;
         set("printerSettingsStatus", error.message);
         snapshot = {};
+      } else {
+        linked = false;
+        retryAt = Date.now() + retryDelay;
+        retryDelay = Math.min(retryDelay * 2, 120000);
+        set("printerSettingsStatus", "Reconectando automaticamente…");
       }
     } finally {
       busy = false;
@@ -424,7 +438,13 @@
   }
   el("printerRefresh").onclick = () => refresh(true);
   el("printerProductionRefresh").onclick = () => refresh(true);
-  document.addEventListener("visibilitychange", () => refresh());
+  function resumeConnection() {
+    if (document.hidden) return;
+    if (!linked && !authRequired && !restoring && !pairing) { retryAt = 0; restore(); }
+    else refresh();
+  }
+  document.addEventListener("visibilitychange", resumeConnection);
+  window.addEventListener("online", resumeConnection);
   setInterval(() => {
     if (retryAt && Date.now() >= retryAt && !restoring) {
       retryAt = 0;
