@@ -32,19 +32,17 @@ jobs:
               try:
                   with urllib.request.urlopen(req,timeout=35) as r: return json.load(r)
               except urllib.error.HTTPError as e:
-                  raise SystemExit('Gemini HTTP '+str(e.code)+'; consulte disponibilidade e limites no AI Studio.')
+                  err=json.loads(e.read()).get('error',{}); print('Gemini HTTP',e.code,err.get('status',''),str(err.get('message','')).replace(key,'[oculto]')[:500]); raise SystemExit(1)
           models=call('models?pageSize=100')
           ids=[m['name'] for m in models.get('models',[]) if 'generateContent' in m.get('supportedGenerationMethods',[])]
           print('Autenticacao confirmada. Modelos elegiveis:', ', '.join(ids))
-          model=next((m for m in ['models/gemini-2.5-flash','models/gemini-2.5-flash-lite'] if m in ids),None)
-          if not model:
-              print('Modelo com franquia de pesquisa gratuita nao localizado. Nenhuma geracao executada.')
-          elif os.environ.get('FREE_CONFIRMED')!='true':
-              print('Diagnostico sem geracao. Execute manualmente confirmando ausencia de faturamento para testar Google Search.')
+          model=next((m for m in ['models/gemini-3.1-flash-lite','models/gemini-3.5-flash','models/gemini-3.8-flash','models/gemini-3-flash-preview'] if m in ids),None)
+          if not model: raise SystemExit('Nenhum modelo de texto candidato encontrado.')
+          print('Modelo candidato:',model)
+          if os.environ.get('FREE_CONFIRMED')!='true':
+              print('Sem geracao: confirme ausencia de faturamento na execucao manual.')
           else:
-              result=call(model+':generateContent',{'contents':[{'parts':[{'text':'Use Google Search para encontrar uma fonte publica atual sobre produtos fabricaveis em impressao 3D no Brasil. Informe apenas uma evidencia e sua fonte.'}]}],'tools':[{'google_search':{}}],'generationConfig':{'maxOutputTokens':1024}})
-              md=result.get('candidates',[{}])[0].get('groundingMetadata',{})
-              chunks=md.get('groundingChunks',[])
-              print('Pesquisa Google retornou',len(chunks),'fontes.')
-              if not chunks: raise SystemExit('Sem evidencia de pesquisa fundamentada.')
+              result=call(model+':generateContent',{'contents':[{'parts':[{'text':'Responda somente OK. Este e um teste de analise de texto, sem pesquisa externa.'}]}],'generationConfig':{'maxOutputTokens':128}})
+              if not result.get('candidates'): raise SystemExit('Sem resposta do modelo.')
+              print('Geracao de texto confirmada; nenhuma ferramenta de pesquisa Google utilizada.')
           PY
