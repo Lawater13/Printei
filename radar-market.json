@@ -172,5 +172,48 @@
         }
       ]
     }
-  ]
+  ],
+  "opportunities": [
+    {
+      "id": "gtavi2026",
+      "title": "GTA VI — lançamento",
+      "region": "Brasil",
+      "date": "2026-11-19",
+      "observed": "2026-11-30",
+      "source": "Rockstar Games",
+      "url": "https://www.rockstargames.com/br/newswire/article/39akk424a9oo53/grand-theft-auto-vi-now-available",
+      "ideas": [
+        "Suporte universal para controle",
+        "Expositor para jogos físicos",
+        "Organizador de setup com estética tropical original"
+      ],
+      "note": "Lançamento confirmado. Potencial comercial a testar; vendas e preços dessas ideias não medidos.",
+      "action": "Pesquisar ofertas comparáveis e testar anúncio antes de imprimir estoque."
+    },
+    {
+      "id": "natalmanaus2026",
+      "title": "Natal e programação cultural de Manaus",
+      "region": "Manaus",
+      "date": "2026-12-25",
+      "observed": "2026-11-30",
+      "source": "Prefeitura de Manaus",
+      "url": "https://www.manaus.am.gov.br/semcom/programacao-especial-do-um-sonho-magico-de-natal/",
+      "ideas": [
+        "Enfeites personalizados com nomes",
+        "Porta-retratos natalinos",
+        "Miniaturas decorativas originais",
+        "Brindes para feiras e empresas"
+      ],
+      "note": "Programação municipal de novembro a dezembro confirmada; hipótese sazonal, não volume de compras.",
+      "action": "Testar catálogo personalizado e encomendas com prazo."
+    }
+  ],
+  "coverage": {
+    "checked": [
+      "Rockstar Games",
+      "Prefeitura de Manaus"
+    ],
+    "blocked": [],
+    "notes": "Pesquisa de eventos inicial; cobertura de marketplaces parcial."
+  }
 }
