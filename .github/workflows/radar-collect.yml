@@ -1,0 +1,35 @@
+name: Radar - coleta Tavily e Gemini
+on:
+  workflow_dispatch:
+    inputs:
+      free_tier_confirmed:
+        description: 'Confirmo que ambas as APIs estao sem cobranca excedente'
+        type: boolean
+        default: false
+  schedule:
+    - cron: '23 13 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: radar-market-collector
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: (github.event_name == 'workflow_dispatch' && inputs.free_tier_confirmed == true) || (github.event_name == 'schedule' && vars.RADAR_FREE_ENABLED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validar e coletar
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 scripts/radar_collect.py
+      - name: Publicar somente dados de mercado
+        run: |
+          git config user.name "printei-radar[bot]"
+          git config user.email "printei-radar@users.noreply.github.com"
+          git add radar-market.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Radar: atualizar pesquisa externa"
+          git push origin HEAD:main
