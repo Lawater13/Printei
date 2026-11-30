@@ -248,6 +248,7 @@ func projectBridge(w http.ResponseWriter,r *http.Request){
 }
 
 func serve(w http.ResponseWriter,r *http.Request){
+ if r.URL.Path=="/makerworld/lookup"{makerLookup(w,r);return};if r.URL.Path=="/makerworld/3mf"{maker3MF(w,r);return}
  if r.Host!=addr{http.Error(w,"Host inválido",403);return}
  w.Header().Set("X-Content-Type-Options","nosniff");w.Header().Set("Cache-Control","no-store")
  lastSeen.Store(time.Now().Unix())
