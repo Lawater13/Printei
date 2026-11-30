@@ -7,11 +7,34 @@
       "region": "Manaus",
       "evidence": [
         {
-          "kind": "supply",
-          "source": "OLX Manaus",
-          "date": "2026-11-30",
+          "kind": "offer",
+          "source": "OLX · Guga64",
           "url": "https://www.olx.com.br/games/acessorios-de-video-game/sony/acessorios-de-playstation-5/estado-am/regiao-de-manaus",
-          "note": "Suporte de mesa anunciado; preço individual não confirmado"
+          "note": "Novo Aleixo; anúncio de 12/11, preço unitário",
+          "price": 35,
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "mkey",
+      "name": "Chaveiro personalizado",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "offer",
+          "source": "OLX Tarumã",
+          "url": "https://am.olx.com.br/regiao-de-manaus/hobbies-e-colecoes/chaveiro-personalizado-com-nome-em-impressao-3d-1544316658",
+          "note": "1 unidade, nome em relevo",
+          "price": 10,
+          "date": "2026-11-30"
+        },
+        {
+          "kind": "supply",
+          "source": "Sterarte",
+          "url": "https://sterarteam.catalog.kyte.site/chaveiro",
+          "note": "Catálogo local",
+          "date": "2026-11-30"
         }
       ]
     },
@@ -23,23 +46,129 @@
         {
           "kind": "supply",
           "source": "OLX Betânia",
-          "date": "2026-11-30",
-          "url": "https://www.olx.com.br/games/acessorios-de-video-game/estado-am/regiao-de-manaus/manaus/betania",
-          "note": "Oferta local; sem dados de vendas"
+          "url": "https://www.olx.com.br/games/acessorios-de-video-game/estado-am/manaus/betania",
+          "note": "Oferta local",
+          "date": "2026-11-30"
         }
       ]
     },
     {
-      "id": "mkey",
-      "name": "Chaveiro personalizado",
+      "id": "mcablocal",
+      "name": "Organizador de cabos",
       "region": "Manaus",
       "evidence": [
         {
           "kind": "supply",
-          "source": "Sterarte",
-          "date": "2026-11-30",
-          "url": "https://sterarteam.catalog.kyte.site/chaveiro",
-          "note": "Catálogo de loja local; preço não confirmado"
+          "source": "Adrenalina Manaus",
+          "url": "https://www.adrenalinamanaus.com.br/brinde/14323-organizador-magna%EF%BF%BDtico-de-cabos",
+          "note": "Organizador magnético; preço não exibido",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "mcabbr",
+      "name": "Organizador de cabos de mesa",
+      "region": "Brasil",
+      "evidence": [
+        {
+          "kind": "sales_total",
+          "source": "Mercado Livre · MLBU756278147",
+          "url": "https://www.mercadolivre.com.br/organizador-fios-mesa-adesivo-3-5-7-cabos-escritorio-office/up/MLBU756278147",
+          "note": "Contador acumulado do anúncio; não mensal",
+          "units": 10000,
+          "date": "2026-11-30"
+        },
+        {
+          "kind": "sales_total",
+          "source": "Mercado Livre · MLBU4100169313",
+          "url": "https://www.mercadolivre.com.br/organizador-cabos-e-fios-mesa-357-cabos-escritorio-office/up/MLBU4100169313",
+          "note": "Contador acumulado; possível variante de outros anúncios",
+          "units": 100,
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "mqrbr",
+      "name": "Porta QR Code PIX de balcão",
+      "region": "Brasil",
+      "evidence": [
+        {
+          "kind": "sales_total",
+          "source": "Mercado Livre · MLBU3894576994",
+          "url": "https://www.mercadolivre.com.br/placa-pix-qr-code-display-balcao-pagamentos-caixa-acrilico-l/up/MLBU3894576994",
+          "note": "Display acrílico; concorrente industrializado; contador acumulado",
+          "units": 1000,
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "mgamerbr",
+      "name": "Suporte de mesa para controle e headset",
+      "region": "Brasil",
+      "evidence": [
+        {
+          "kind": "sales_total",
+          "source": "Mercado Livre · MLBU3828315315",
+          "url": "https://www.mercadolivre.com.br/suporte-controle-gamer-ps5-ps4-xbox-porta-headset-mesa/up/MLBU3828315315",
+          "note": "Contador acumulado",
+          "units": 50,
+          "date": "2026-11-30"
+        },
+        {
+          "kind": "sales_total",
+          "source": "Mercado Livre · MLBU4357497497",
+          "url": "https://www.mercadolivre.com.br/suporte-headset-e-controle-ps5-dualsense/up/MLBU4357497497",
+          "note": "Modelo PLA; contador acumulado",
+          "units": 3,
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "mwallbr",
+      "name": "Suporte de parede para controle e headset",
+      "region": "Brasil",
+      "evidence": [
+        {
+          "kind": "sales_total",
+          "source": "Mercado Livre · MLBU3990115164",
+          "url": "https://www.mercadolivre.com.br/suporte-de-parede-para-controle-e-headset-gamer-ps5-ps4-xbox/up/MLBU3990115164",
+          "note": "ABS; contador acumulado",
+          "units": 100,
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "mkitbr",
+      "name": "Kit organizador PS5",
+      "region": "Brasil",
+      "evidence": [
+        {
+          "kind": "sales_total",
+          "source": "Mercado Livre · MLBU4424499340",
+          "url": "https://www.mercadolivre.com.br/kit-base-ps5suporte-fone-headsetgripsuporte-controle-ps5/up/MLBU4424499340",
+          "note": "Kit completo; não comparar com peça individual",
+          "units": 100,
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "mcalhabr",
+      "name": "Organizador modular de cabos sob mesa",
+      "region": "Brasil",
+      "evidence": [
+        {
+          "kind": "sales_total",
+          "source": "Mercado Livre · MLB4053866498",
+          "url": "https://produto.mercadolivre.com.br/MLB-4053866498-organizador-de-fios-e-cabos-baixo-mesa-oculto-c-05-metro-_JM",
+          "note": "Kit de 0,5 m; contador acumulado",
+          "units": 1000,
+          "date": "2026-11-30"
         }
       ]
     }
