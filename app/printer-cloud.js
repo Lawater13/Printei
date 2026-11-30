@@ -71,6 +71,7 @@
         retryAt = Date.now() + 2000;
         return;
       }
+      pairing = false;
       authRequired = false;
       retryDelay = 15000;
       retryAt = 0;
@@ -78,6 +79,7 @@
       set("printerSettingsStatus", linked ? "Impressora conectada." : "Nenhuma impressora vinculada.");
     } catch (error) {
       if ([401,403,428].includes(error.status)) {
+        pairing = false;
         authRequired = true;
         retryAt = 0;
         set("printerSettingsStatus", "Autorize uma vez quando a sessão expirar. A conexão será recuperada automaticamente enquanto a autorização estiver válida.");
