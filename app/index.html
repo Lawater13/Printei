@@ -2290,4 +2290,33 @@ if(production&&fil){const live=document.createElement("div");live.className="car
 function fold(node,label,open=false){if(!node)return;const b=document.createElement("button");b.type="button";b.className="workspace-fold";node.before(b);function apply(){const enabled=root.classList.contains("premium-layout");node.classList.toggle("workspace-folded",enabled&&!open);b.textContent=label+(open?"  −":"  +");b.setAttribute("aria-expanded",String(open))}b.onclick=()=>{open=!open;apply()};new MutationObserver(apply).observe(root,{attributes:true,attributeFilter:["class"]});apply()}
 fold(fil,"Consumo de filamento e vinculação");fold(history,"Histórico da impressora e filtros");if(backup){const b=document.createElement("button");b.type="button";b.className="workspace-fold";b.textContent="Dados, alarmes e backup +";backup.prepend(b);let open=false;function show(){b.textContent="Dados, alarmes e backup "+(open?"−":"+");b.setAttribute("aria-expanded",String(open));for(const c of backup.children)if(c!==b&&!c.classList.contains("layout-controls")&&!c.classList.contains("layout-resize"))c.classList.toggle("workspace-folded",root.classList.contains("premium-layout")&&!open)}b.onclick=()=>{open=!open;show()};new MutationObserver(show).observe(root,{attributes:true,attributeFilter:["class"]});show()}
 const buy=document.querySelector('.premium-focus-bar[aria-controls="costBuy"]');if(buy&&root.classList.contains("premium-layout")&&buy.getAttribute("aria-expanded")==="false")buy.click();
-})();</script></html>
+})();</script><style id="workspace113">
+html.printei-entered.premium-layout body>main{max-width:none!important;min-width:0!important;align-self:stretch!important;width:calc(100% - var(--premium-rail) - 48px)!important;margin-left:calc(var(--premium-rail) + 24px)!important;margin-right:24px!important;padding-inline:0!important}
+html.printei-entered.premium-layout body>main>section.active{width:100%!important;max-width:none!important;margin-inline:0!important}
+html.printei-entered.premium-layout #projects #projectList{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important;gap:18px!important}
+html.printei-entered.premium-layout #projects .project-category-section{display:block!important;width:100%!important;max-width:none!important;margin:0!important}
+html.printei-entered.premium-layout #projects #projectList .project-category-grid{display:flex!important;flex-direction:column!important;align-items:stretch!important;width:100%!important;gap:8px!important}
+html.printei-entered.premium-layout #projects #projectList .project-premium{display:grid!important;grid-template-columns:112px minmax(0,1fr) minmax(180px,auto)!important;grid-template-rows:auto auto auto auto;column-gap:18px!important;row-gap:4px!important;align-items:center!important;width:100%!important;max-width:none!important;min-height:132px!important;margin:0!important;padding:12px!important}
+html.printei-entered.premium-layout #projects .project-premium>.project-cover{grid-column:1;grid-row:1/5;width:112px!important;height:104px!important;aspect-ratio:auto!important;margin:0!important;min-height:0!important;align-self:center}
+html.printei-entered.premium-layout #projects .project-premium>.project-cover img{width:100%!important;height:100%!important;object-fit:contain!important}
+html.printei-entered.premium-layout #projects .project-premium>h3{grid-column:2;grid-row:1;min-height:0!important;margin:0!important;font-size:16px!important;overflow-wrap:anywhere}
+html.printei-entered.premium-layout #projects .project-premium>p{margin:0!important;min-height:0!important}
+html.printei-entered.premium-layout #projects .project-premium>p.muted:not(.project-cloud-line){grid-column:2;grid-row:2}
+html.printei-entered.premium-layout #projects .project-premium>.project-status{grid-column:2;grid-row:3}
+html.printei-entered.premium-layout #projects .project-premium>.project-cloud-line{grid-column:2;grid-row:4}
+html.printei-entered.premium-layout #projects .project-premium>.project-buttons{grid-column:3;grid-row:1/3;display:flex!important;flex-wrap:wrap!important;justify-content:flex-end!important;align-items:center!important;gap:6px!important;margin:0!important}
+html.printei-entered.premium-layout #projects .project-premium>.project-buttons button{width:auto!important;margin:0!important;white-space:normal!important}
+html.printei-entered.premium-layout #projects .project-premium>.project-sync-line{grid-column:3;grid-row:3;text-align:right!important}
+html.printei-entered.premium-layout #projects .project-premium>.project-more{grid-column:3;grid-row:4;margin:0!important;padding:0!important;border:0!important;text-align:right}
+html.printei-entered.premium-layout #projects .project-premium>.project-more[open]{grid-column:2/-1;grid-row:5;text-align:left;border-top:1px solid var(--ui-line)!important;padding-top:8px!important}
+html.printei-entered.premium-layout #projects .project-category-heading{margin:0 0 8px!important;font-size:14px!important}
+html.printei-entered.premium-layout #projects .premium-focus-bar[aria-controls="project"]{background:#9333ea!important;color:white!important;border:0!important;border-radius:9px!important;padding:10px 14px!important}
+html.printei-entered.premium-layout #projects .premium-focus-bar[aria-controls="project"] span:last-child{color:white!important}
+html.printei-entered.premium-layout #projects #drivePanel{padding:10px 14px!important;margin-bottom:12px!important}
+html.printei-entered.premium-layout #projects #drivePanel>p{font-size:11px!important}
+html.printei-entered.premium-layout #projects #driveFreePercent{font-size:15px!important}
+html.printei-entered.premium-layout #projects #driveQuotaDetails{margin-top:6px!important}
+@media(max-width:900px){html.printei-entered.premium-layout #projects #projectList .project-premium{grid-template-columns:84px minmax(0,1fr)!important;grid-template-rows:auto!important}html.printei-entered.premium-layout #projects .project-premium>.project-cover{width:84px!important;height:84px!important}html.printei-entered.premium-layout #projects .project-premium>:is(.project-buttons,.project-sync-line,.project-more){grid-column:1/-1!important;grid-row:auto!important;text-align:left!important;justify-content:flex-start!important}}
+@media(max-width:760px){html.printei-entered.premium-layout body>main{width:calc(100% - 88px)!important;margin-left:80px!important;margin-right:8px!important}}
+@media(max-width:540px){html.printei-entered.premium-layout body>main{width:100%!important;margin:0!important;padding-inline:8px!important}}
+</style></html>
