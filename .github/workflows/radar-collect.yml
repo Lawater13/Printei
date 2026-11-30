@@ -7,7 +7,7 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: '23 13 * * *'
+    - cron: '0 13 * * *'
 permissions:
   contents: write
 concurrency:
@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   collect:
-    if: (github.event_name == 'workflow_dispatch' && inputs.free_tier_confirmed == true) || (github.event_name == 'schedule' && vars.RADAR_FREE_ENABLED == 'true')
+    if: (github.event_name == 'workflow_dispatch' && inputs.free_tier_confirmed == true) || (github.event_name == 'schedule')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
