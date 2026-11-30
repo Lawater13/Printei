@@ -171,6 +171,36 @@
           "date": "2026-11-30"
         }
       ]
+    },
+    {
+      "id": "mged78e75cc7cfd52",
+      "name": "Suporte para headset gamer",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "offer",
+          "source": "www.olx.com.br",
+          "url": "https://www.olx.com.br/games/acessorios-de-video-game/suportes-para-headset/estado-am/regiao-de-manaus",
+          "date": "2026-11-30",
+          "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original.",
+          "price": 55
+        }
+      ]
+    },
+    {
+      "id": "mg4df8df47883fa34",
+      "name": "Suporte para Celular Tripé de mesa",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "offer",
+          "source": "www.olx.com.br",
+          "url": "https://www.olx.com.br/eletronicos-e-celulares/acessorios-de-celular/estado-am/regiao-de-manaus/manaus/paz",
+          "date": "2026-11-30",
+          "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original.",
+          "price": 20
+        }
+      ]
     }
   ],
   "opportunities": [
