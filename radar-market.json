@@ -236,6 +236,126 @@
       ],
       "note": "Programação municipal de novembro a dezembro confirmada; hipótese sazonal, não volume de compras.",
       "action": "Testar catálogo personalizado e encomendas com prazo."
+    },
+    {
+      "topic_key": "feira d",
+      "title": "Feira D — edição de dezembro",
+      "region": "Manaus",
+      "category": "Eventos",
+      "horizon": "sazonal",
+      "source": "mercadizar.com",
+      "url": "https://mercadizar.com/eventos/feira-d-realiza-ultima-edicao-de-2026-com-11-dias-de-programacao-em-manaus/",
+      "ideas": [
+        "Expositores modulares",
+        "Porta-PIX personalizado",
+        "Etiquetas de preço"
+      ],
+      "relevance": "Feira anunciada para 3 a 13 de dezembro; prospectar expositores.",
+      "date": "2026-11-30",
+      "observations": [
+        {
+          "date": "2026-11-30",
+          "source": "mercadizar.com",
+          "url": "https://mercadizar.com/eventos/feira-d-realiza-ultima-edicao-de-2026-com-11-dias-de-programacao-em-manaus/"
+        }
+      ],
+      "action": "Testar procura antes de produzir estoque."
+    },
+    {
+      "topic_key": "amazonia pop",
+      "title": "Festival Amazônia Pop",
+      "region": "Manaus",
+      "category": "Cultura",
+      "horizon": "curta",
+      "source": "ouviram.com.br",
+      "url": "https://ouviram.com.br/agenda/shows-e-eventos-em-manaus-novembro-dezembro-2026",
+      "ideas": [
+        "Chaveiros autorais",
+        "Suportes para colecionáveis",
+        "Expositores de mesa"
+      ],
+      "relevance": "Festival anunciado para dezembro; confirmar agenda e licenças.",
+      "date": "2026-11-30",
+      "observations": [
+        {
+          "date": "2026-11-30",
+          "source": "ouviram.com.br",
+          "url": "https://ouviram.com.br/agenda/shows-e-eventos-em-manaus-novembro-dezembro-2026"
+        }
+      ],
+      "action": "Testar procura antes de produzir estoque."
+    },
+    {
+      "topic_key": "beleza black friday",
+      "title": "Beleza e perfumaria — sinal comercial Black Friday",
+      "region": "Brasil",
+      "category": "Outros",
+      "horizon": "desconhecida",
+      "source": "economia.uol.com.br",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/11/30/black-friday-movimenta-r-545-bi-no-e-commerce-brasileiro.ghtm",
+      "ideas": [
+        "Organizador de batons",
+        "Expositor de perfumes",
+        "Bandeja de maquiagem"
+      ],
+      "relevance": "Levantamento relata crescimento da categoria; não mede procura por impressos.",
+      "date": "2026-11-30",
+      "observations": [
+        {
+          "date": "2026-11-30",
+          "source": "economia.uol.com.br",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/11/30/black-friday-movimenta-r-545-bi-no-e-commerce-brasileiro.ghtm"
+        }
+      ],
+      "action": "Testar procura antes de produzir estoque."
+    },
+    {
+      "topic_key": "retrospectiva anual",
+      "title": "Retrospectivas de fim de ano",
+      "region": "Brasil",
+      "category": "Viral",
+      "horizon": "sazonal",
+      "source": "nossocla.com.br",
+      "url": "https://nossocla.com.br/trends/edicao/2026-11-29",
+      "ideas": [
+        "Porta-fotos personalizados",
+        "Placas de memórias",
+        "Marcadores comemorativos"
+      ],
+      "relevance": "Relatório de tendências destaca retrospectivas; testar encomendas.",
+      "date": "2026-11-30",
+      "observations": [
+        {
+          "date": "2026-11-30",
+          "source": "nossocla.com.br",
+          "url": "https://nossocla.com.br/trends/edicao/2026-11-29"
+        }
+      ],
+      "action": "Testar procura antes de produzir estoque."
+    },
+    {
+      "topic_key": "feira encantada",
+      "title": "Feira Encantada de Natal",
+      "region": "Manaus",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "source": "manaus.am.gov.br",
+      "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/",
+      "ideas": [
+        "Porta-PIX natalino",
+        "Enfeites autorais",
+        "Expositores de balcão"
+      ],
+      "relevance": "Prefeitura anunciou programação com empreendedorismo nas zonas da cidade.",
+      "date": "2026-11-30",
+      "observations": [
+        {
+          "date": "2026-11-30",
+          "source": "manaus.am.gov.br",
+          "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/"
+        }
+      ],
+      "action": "Testar procura antes de produzir estoque."
     }
   ],
   "coverage": {
