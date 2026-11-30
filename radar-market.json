@@ -1,0 +1,47 @@
+{
+  "updated": "2026-11-30",
+  "products": [
+    {
+      "id": "mps5",
+      "name": "Suporte de mesa para controle PS5",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "supply",
+          "source": "OLX Manaus",
+          "date": "2026-11-30",
+          "url": "https://www.olx.com.br/games/acessorios-de-video-game/sony/acessorios-de-playstation-5/estado-am/regiao-de-manaus",
+          "note": "Suporte de mesa anunciado; preço individual não confirmado"
+        }
+      ]
+    },
+    {
+      "id": "mheadset",
+      "name": "Suporte para headset e controle",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "supply",
+          "source": "OLX Betânia",
+          "date": "2026-11-30",
+          "url": "https://www.olx.com.br/games/acessorios-de-video-game/estado-am/regiao-de-manaus/manaus/betania",
+          "note": "Oferta local; sem dados de vendas"
+        }
+      ]
+    },
+    {
+      "id": "mkey",
+      "name": "Chaveiro personalizado",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "supply",
+          "source": "Sterarte",
+          "date": "2026-11-30",
+          "url": "https://sterarteam.catalog.kyte.site/chaveiro",
+          "note": "Catálogo de loja local; preço não confirmado"
+        }
+      ]
+    }
+  ]
+}
