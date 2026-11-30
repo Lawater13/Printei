@@ -44,7 +44,7 @@ queries += [
 rows=[]
 for region,q in (queries if tav else []):
     try: result=post('https://api.tavily.com/search',tav,{'query':q,'search_depth':'basic','max_results':20,'include_answer':False,'include_raw_content':False,'auto_parameters':False})
-    except RuntimeError as exc:
+    except (RuntimeError,OSError,ValueError) as exc:
         print('Consulta indisponível:',str(exc)); continue
     for x in result.get('results',[]):
         if isinstance(x.get('url'),str) and x['url'].startswith('https://'):
@@ -99,9 +99,14 @@ for i in range(0,len(rows),60) if gem else []:
         result=post('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',gem,{'contents':[{'parts':[{'text':prompt+json.dumps(rows[i:i+60],ensure_ascii=False)}]}],'generationConfig':{'responseMimeType':'application/json','maxOutputTokens':12288}},True)
         parts=result.get('candidates',[{}])[0].get('content',{}).get('parts',[])
         batch=json.loads(''.join(p.get('text','') for p in parts if not p.get('thought')))
+        if isinstance(batch,list):
+            batch={'events':[x for x in batch if isinstance(x,dict) and 'ideas' in x], 'items':[x for x in batch if isinstance(x,dict) and 'kind' in x]}
+        if not isinstance(batch,dict): continue
         for k in parsed:
-            parsed[k].extend(x for x in batch.get(k,[]) if isinstance(x,dict) and type(x.get('source_id')) is int and i<=x['source_id']<min(i+60,len(rows)))
-    except (RuntimeError,ValueError,TypeError,AttributeError) as exc:
+            entries=batch.get(k,[])
+            if not isinstance(entries,list): continue
+            parsed[k].extend(x for x in entries if isinstance(x,dict) and type(x.get('source_id')) is int and i<=x['source_id']<min(i+60,len(rows)))
+    except (RuntimeError,ValueError,TypeError,AttributeError,IndexError,KeyError,OSError) as exc:
         print('Lote indisponível:',type(exc).__name__)
 out=Path('radar-market.json')
 feed=json.loads(out.read_text())
