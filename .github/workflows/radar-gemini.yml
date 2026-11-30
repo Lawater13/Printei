@@ -1,0 +1,50 @@
+name: Radar Gemini - diagnostico
+on:
+  workflow_dispatch:
+    inputs:
+      free_tier_confirmed:
+        description: 'Confirmo que o projeto Google esta sem faturamento'
+        type: boolean
+        default: false
+  push:
+    paths:
+      - '.github/workflows/radar-gemini.yml'
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      FREE_CONFIRMED: ${{ inputs.free_tier_confirmed || false }}
+    steps:
+      - name: Verificar disponibilidade sem expor a chave
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os,json,urllib.request,urllib.error
+          key=os.environ.get('GEMINI_API_KEY')
+          if not key: raise SystemExit('Secret GEMINI_API_KEY ausente')
+          base='https://generativelanguage.googleapis.com/v1beta/'
+          def call(path, body=None):
+              req=urllib.request.Request(base+path,headers={'x-goog-api-key':key,'Content-Type':'application/json'},data=json.dumps(body).encode() if body else None)
+              try:
+                  with urllib.request.urlopen(req,timeout=35) as r: return json.load(r)
+              except urllib.error.HTTPError as e:
+                  raise SystemExit('Gemini HTTP '+str(e.code)+'; consulte disponibilidade e limites no AI Studio.')
+          models=call('models?pageSize=100')
+          ids=[m['name'] for m in models.get('models',[]) if 'generateContent' in m.get('supportedGenerationMethods',[])]
+          print('Autenticacao confirmada. Modelos elegiveis:', ', '.join(ids))
+          model=next((m for m in ['models/gemini-2.5-flash','models/gemini-2.5-flash-lite'] if m in ids),None)
+          if not model:
+              print('Modelo com franquia de pesquisa gratuita nao localizado. Nenhuma geracao executada.')
+          elif os.environ.get('FREE_CONFIRMED')!='true':
+              print('Diagnostico sem geracao. Execute manualmente confirmando ausencia de faturamento para testar Google Search.')
+          else:
+              result=call(model+':generateContent',{'contents':[{'parts':[{'text':'Use Google Search para encontrar uma fonte publica atual sobre produtos fabricaveis em impressao 3D no Brasil. Informe apenas uma evidencia e sua fonte.'}]}],'tools':[{'google_search':{}}],'generationConfig':{'maxOutputTokens':1024}})
+              md=result.get('candidates',[{}])[0].get('groundingMetadata',{})
+              chunks=md.get('groundingChunks',[])
+              print('Pesquisa Google retornou',len(chunks),'fontes.')
+              if not chunks: raise SystemExit('Sem evidencia de pesquisa fundamentada.')
+          PY
