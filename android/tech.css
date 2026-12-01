@@ -1,0 +1,57 @@
+
+/* Industrial mobile theme, scoped to Android. */
+html.android-ui.tech-ui body{--ui-bg:#eef1f5;--ui-panel:#fff;--ui-soft:#e7ebf1;--ui-line:#d3dbe4;--ui-text:#17202c;--ui-muted:#536477;--ui-accent:#6940ba;--tech-positive:#087c68;--tech-accent:#6940ba;color:var(--ui-text)!important;font:14px Roboto,system-ui,sans-serif!important;font-variant-numeric:tabular-nums}
+html.android-ui.tech-ui body.dark{--ui-bg:#0e1219;--ui-panel:#171e29;--ui-soft:#202b39;--ui-line:#303e50;--ui-text:#edf1f7;--ui-muted:#9aabbe;--ui-accent:#b6a0ff;--tech-positive:#4dd9b0;--tech-accent:#a98fff}
+html.android-ui.tech-ui body>header{border-bottom:1px solid var(--ui-line)!important;padding:9px 14px!important;background:var(--ui-panel)!important}
+html.android-ui.tech-ui .brandtext h1{font-size:16px!important;letter-spacing:.4px}
+html.android-ui.tech-ui #androidSyncStatus{font:11px Roboto,system-ui,sans-serif!important;display:flex;gap:7px;align-items:center;margin:4px 0 0!important}
+html.android-ui.tech-ui #androidSyncStatus::before{content:"";width:6px;height:6px;border-radius:50%;background:#e6ad4b;flex-shrink:0}
+html.android-ui.tech-ui #androidSyncStatus[data-online=true]::before{background:var(--tech-positive)}
+html.android-ui.tech-ui body>main{padding:12px!important}
+html.android-ui.tech-ui :is(.card,.am-panel,.am-tile,.am-total,.am-home-details,.order-panel,.calc-inputs,.order-col){border-radius:9px!important;box-shadow:none!important;border:1px solid var(--ui-line)!important;background:var(--ui-panel)!important;color:var(--ui-text)}
+html.android-ui.tech-ui .am-home{gap:10px}
+html.android-ui.tech-ui .am-intro h2{font-size:21px!important;letter-spacing:-.45px}
+html.android-ui.tech-ui .am-intro p{font-size:11px!important}
+html.android-ui.tech-ui .am-primary{background:#7750c8!important;border-radius:7px!important;color:#fff!important;min-height:44px!important;font-size:12px!important}
+html.android-ui.tech-ui .am-hero{background:var(--ui-panel)!important;color:var(--ui-text)!important;border:1px solid var(--ui-line);border-left:3px solid var(--tech-accent);border-radius:9px;padding:15px}
+html.android-ui.tech-ui .am-hero small{color:var(--ui-muted);font-size:10px;text-transform:uppercase;letter-spacing:.8px}
+html.android-ui.tech-ui .am-hero strong{font-size:30px;margin:8px 0 12px;letter-spacing:-.8px}
+html.android-ui.tech-ui .am-hero-row{border-color:var(--ui-line);gap:8px;padding-top:9px}
+html.android-ui.tech-ui .am-hero-row b{font-size:14px}
+html.android-ui.tech-ui .am-grid{gap:8px}
+html.android-ui.tech-ui .am-tile{display:grid!important;grid-template-columns:1fr auto!important;grid-template-rows:auto auto!important;padding:12px!important;gap:5px!important;min-height:89px!important;align-items:center!important}
+html.android-ui.tech-ui .am-tile svg{grid-column:2;grid-row:1;width:18px;height:18px}
+html.android-ui.tech-ui .am-tile span{grid-column:1;grid-row:1;font-size:11px!important}
+html.android-ui.tech-ui .am-tile strong{grid-column:1/-1;grid-row:2;font-size:25px!important}
+html.android-ui.tech-ui .am-panel{padding:13px}
+html.android-ui.tech-ui .am-panel h3{font-size:14px;margin:0;letter-spacing:.1px}
+html.android-ui.tech-ui .am-delivery{padding:10px 0;gap:8px}
+html.android-ui.tech-ui .am-delivery strong{font-size:13px}
+html.android-ui.tech-ui .am-delivery small{font-size:11px}
+html.android-ui.tech-ui .am-home-details{font-size:12px!important}
+html.android-ui.tech-ui .tech-label{font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--ui-muted);font-weight:650;display:flex;align-items:center;gap:8px;margin:4px 0 0}
+html.android-ui.tech-ui .tech-label::after{content:"";height:1px;flex:1;background:var(--ui-line)}
+html.android-ui.tech-ui .tech-machine{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;padding:12px;border:1px solid var(--ui-line);background:var(--ui-panel);border-radius:9px}
+html.android-ui.tech-ui .tech-machine strong{font-size:14px;display:block}
+html.android-ui.tech-ui .tech-machine small{display:block;color:var(--ui-muted);font-size:11px;margin-top:4px}
+html.android-ui.tech-ui .tech-machine button{min-height:44px!important;font-size:12px!important;border-radius:7px!important}
+html.android-ui.tech-ui #androidBottom{height:68px!important;padding:3px 4px 5px!important;background:var(--ui-panel)!important;border-top:1px solid var(--ui-line)!important;box-shadow:none!important}
+html.android-ui.tech-ui #androidBottom button{position:relative!important;min-height:55px!important;gap:3px;font-size:10px!important;border-radius:0!important}
+html.android-ui.tech-ui #androidBottom button.active::before{content:"";height:2px;position:absolute;top:0;left:17%;right:17%;background:var(--tech-accent)}
+html.android-ui.tech-ui #androidBottom .navpill{border-radius:6px!important;width:37px;height:28px}
+html.android-ui.tech-ui #androidBottom button.active .navpill{background:var(--ui-soft)!important;color:var(--ui-accent)!important}
+html.android-ui.tech-ui #calc .am-stepnav button{border-radius:6px!important;font-size:11px!important;min-height:44px!important}
+html.android-ui.tech-ui #calc .am-total{border-left:3px solid var(--tech-accent)!important;padding:12px!important}
+html.android-ui.tech-ui #calc .am-total strong{font-size:22px!important}
+html.android-ui.tech-ui :is(input,select,textarea){border-radius:7px!important;background:var(--ui-soft)!important;color:var(--ui-text)!important;border:1px solid var(--ui-line)!important}
+html.android-ui.tech-ui main button{border-radius:7px!important}
+html.android-ui.tech-ui main h2{font-size:22px!important;letter-spacing:-.35px}
+html.android-ui.tech-ui main h3{font-size:15px!important}
+html.android-ui.tech-ui main label{font-size:12px!important}
+html.android-ui.tech-ui #orders #orderList details.order-compact{border-radius:8px!important}
+html.android-ui.tech-ui #orders .order-compact-head{padding:12px!important}
+html.android-ui.tech-ui #agenda .calendar .day{border-radius:5px!important}
+html.android-ui.tech-ui #androidMore{border-radius:12px!important;background:var(--ui-panel)!important;color:var(--ui-text)!important}
+html.android-ui.tech-ui #androidMore .android-menu button{border-radius:7px!important}
+html.android-ui.tech-ui #cloudGate .cg-card{border-radius:12px!important}
+@media(prefers-reduced-motion:no-preference){html.android-ui.tech-ui main>section.active{animation:tech-enter .14s ease-out}@keyframes tech-enter{from{opacity:.7;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}}
