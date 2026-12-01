@@ -30,8 +30,8 @@ jobs:
           echo "PRINTEI_VERSION_NAME=$(jq -r .version android-request.json)" >> "$GITHUB_ENV"
           echo "PRINTEI_VERSION_CODE=$(jq -r .versionCode android-request.json)" >> "$GITHUB_ENV"
           if [ -z "$KEYSTORE_B64" ] || [ -z "$STORE_PASSWORD" ] || [ -z "$KEY_PASSWORD" ]; then
-            echo "::warning::Assinatura permanente ausente. Apenas APK experimental de teste será gerado."
-            echo "PRINTEI_SIGNED=false" >> "$GITHUB_ENV"
+            echo "::error::Assinatura permanente ausente. Execute scripts/setup-android-signing.ps1 para configurar os segredos."
+            exit 1
           else
             echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/printei.jks"
             echo "PRINTEI_SIGNED=true" >> "$GITHUB_ENV"
@@ -60,9 +60,13 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag="android-v$PRINTEI_VERSION_NAME"
-          gh release create "$tag" "$RUNNER_TEMP/Printei-Hub-Android.apk" --title "Printei Android $PRINTEI_VERSION_NAME" --notes "Android beta" --prerelease --latest=false
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "::error::Versão já publicada; aumente versionCode e version."
+            exit 1
+          fi
+          gh release create "$tag" "$RUNNER_TEMP/Printei-Hub-Android.apk" --title "Printei Android $PRINTEI_VERSION_NAME" --notes "Android · assinatura permanente · atualização pelo aplicativo" --prerelease --latest=false
           sha=$(sha256sum "$RUNNER_TEMP/Printei-Hub-Android.apk" | cut -d' ' -f1)
-          jq -n --arg version "$PRINTEI_VERSION_NAME" --argjson versionCode "$PRINTEI_VERSION_CODE" --arg sha256 "$sha" --arg url "https://github.com/Lawater13/Printei/releases/download/$tag/Printei-Hub-Android.apk" '{version:$version,versionCode:$versionCode,sha256:$sha256,url:$url,notes:"Android beta"}' > android-update.json
+          jq -n --arg version "$PRINTEI_VERSION_NAME" --argjson versionCode "$PRINTEI_VERSION_CODE" --arg sha256 "$sha" --arg url "https://github.com/Lawater13/Printei/releases/download/$tag/Printei-Hub-Android.apk" '{version:$version,versionCode:$versionCode,packageName:"br.com.printei.hub.official",sha256:$sha256,url:$url,notes:"Android · atualização assinada"}' > android-update.json
           git config user.name "Printei Android"
           git config user.email "actions@users.noreply.github.com"
           git add android-update.json
