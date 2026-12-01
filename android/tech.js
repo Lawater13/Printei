@@ -27,3 +27,9 @@ function enhance(){for(const el of document.querySelectorAll("#calculator select
 enhance();setInterval(enhance,350);
 dialog.addEventListener("close",()=>{controls.get(active)?.focus({preventScroll:true});active=null});
 })();
+
+async function androidExportQuote(blob,name,save){
+ const b64=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onerror=()=>reject(new Error("Falha ao preparar PDF"));reader.onload=()=>resolve(String(reader.result).split(",")[1]);reader.readAsDataURL(blob)});
+ const error=window.PrinteiAndroid.exportPdf(name,b64,Boolean(save));if(error)throw new Error(error);
+}
+(()=>{const b=document.getElementById("quoteOpen");if(b)b.textContent="PDF / WhatsApp";const form=document.getElementById("quoteForm"),save=document.getElementById("quoteSavePdf");if(form&&save)form.addEventListener("submit",()=>{queueMicrotask(()=>{save.disabled=document.getElementById("quoteGenerate").disabled})});const generate=document.getElementById("quoteGenerate");if(generate&&save)new MutationObserver(()=>{save.disabled=generate.disabled}).observe(generate,{attributes:true,attributeFilter:["disabled"]});})();
