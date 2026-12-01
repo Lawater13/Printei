@@ -280,6 +280,11 @@ func serve(w http.ResponseWriter,r *http.Request){
   if e!=nil||!bytes.Equal(old,req.PDF){f,e:=os.CreateTemp(root,"recibo-*.tmp");if e!=nil{fail(w,e);return};defer os.Remove(f.Name());_,e=f.Write(req.PDF);ce:=f.Close();if e==nil{e=ce};if e==nil{e=os.Rename(f.Name(),target)};if e!=nil{fail(w,e);return}}
   if req.Action=="open"||req.Action=="folder"{dest:=target;if req.Action=="folder"{dest=root};p,e:=syscall.UTF16PtrFromString(dest);if e!=nil{fail(w,e);return};verb,_:=syscall.UTF16PtrFromString("open");n,_,_:=syscall.NewLazyDLL("shell32.dll").NewProc("ShellExecuteW").Call(0,uintptr(unsafe.Pointer(verb)),uintptr(unsafe.Pointer(p)),0,0,1);if n<=32{fail(w,errors.New("Não foi possível abrir o arquivo"));return}}
   reply(w,map[string]any{"ok":true,"path":target});return
+ case "/makerworld/explore":
+  if !authorized(r,"X-Printei-Maker")||r.Header.Get("Origin")!=origin{http.Error(w,"Acesso negado",403);return}
+  var req struct{Query string `json:"query"`}
+  if e:=json.NewDecoder(http.MaxBytesReader(w,r.Body,4096)).Decode(&req);e!=nil||len(req.Query)>500{http.Error(w,"Pesquisa inválida",400);return}
+  exe,e:=os.Executable();if e!=nil{fail(w,e);return};cmd:=exec.Command(exe,"--maker-explore",req.Query);if e=cmd.Start();e!=nil{fail(w,e);return};go cmd.Wait();reply(w,map[string]bool{"ok":true});return
  case "/whatsapp/open":
   if !authorized(r,"X-Printei-WhatsApp"){http.Error(w,"Acesso negado",403);return}
   var req struct{Phone string `json:"phone"`; Text string `json:"text"`; WebOnly bool `json:"webOnly"`}
@@ -345,6 +350,7 @@ func main(){
  if len(os.Args)==6&&os.Args[1]=="--apply-update"{if e:=applyUpdate(os.Args[2],os.Args[3],os.Args[4],os.Args[5]);e!=nil{notice("Atualização não instalada: "+e.Error(),16)};return}
  if len(os.Args)==2&&os.Args[1]=="--version"{fmt.Println(version);return}
  root:=os.Getenv("LOCALAPPDATA");if root==""{notice("LOCALAPPDATA indisponível.",16);return}
+ if len(os.Args)==3&&os.Args[1]=="--maker-explore"{showMakerExplore(root,os.Args[2]);return}
  if len(os.Args)==3&&os.Args[1]=="--printer-auth"{showPrinterAuthorization(root,os.Args[2]);return}
  uiDir=filepath.Join(root,"Printei-WebView2-Test","Interface");loadUI()
  profile:=filepath.Join(root,"Printei-WebView2-Test","Perfil")
@@ -370,4 +376,13 @@ func main(){
  user32.NewProc("ShowWindow").Call(uintptr(w.Window()),3)
  w.Navigate(origin+"/")
  w.Run()
+}
+
+func showMakerExplore(root,query string){
+ runtime.LockOSThread();defer runtime.UnlockOSThread()
+ profile:=filepath.Join(root,"Printei-WebView2-Test","MakerWorld")
+ if e:=os.MkdirAll(profile,0700);e!=nil{notice(e.Error(),16);return}
+ u:=url.URL{Scheme:"https",Host:"makerworld.com",Path:"/pt/search/models"};q:=url.Values{};q.Set("keyword",query);u.RawQuery=q.Encode()
+ w:=webview2.NewWithOptions(webview2.WebViewOptions{AutoFocus:true,DataPath:profile,WindowOptions:webview2.WindowOptions{Title:"Printei Hub | Explorar MakerWorld",Width:1180,Height:820,Center:true,IconId:1}})
+ if w==nil{notice("Não foi possível abrir o MakerWorld. Use seu navegador.",16);return};defer w.Destroy();w.Navigate(u.String());w.Run()
 }
