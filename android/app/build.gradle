@@ -1,0 +1,21 @@
+plugins { id 'com.android.application' }
+android {
+ namespace 'br.com.printei.hub'
+ compileSdk 35
+ defaultConfig {
+  applicationId 'br.com.printei.hub'
+  minSdk 26
+  targetSdk 34
+  versionCode Integer.parseInt(System.getenv('PRINTEI_VERSION_CODE') ?: '1')
+  versionName System.getenv('PRINTEI_VERSION_NAME') ?: '1.0.0'
+ }
+ signingConfigs {
+  release {
+   storeFile file(System.getenv('PRINTEI_KEYSTORE') ?: 'missing.jks')
+   storePassword System.getenv('PRINTEI_STORE_PASSWORD') ?: ''
+   keyAlias System.getenv('PRINTEI_KEY_ALIAS') ?: 'printei'
+   keyPassword System.getenv('PRINTEI_KEY_PASSWORD') ?: ''
+  }
+ }
+ buildTypes { release { signingConfig signingConfigs.release; minifyEnabled false } }
+}
