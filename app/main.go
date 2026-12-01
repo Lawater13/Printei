@@ -267,6 +267,19 @@ func serve(w http.ResponseWriter,r *http.Request){
  if strings.HasPrefix(r.URL.Path,"/project/"){projectBridge(w,r);return}
  if strings.HasPrefix(r.URL.Path,"/printer-cloud/"){printerCloudAPI.serve(w,r);return}
  switch r.URL.Path{
+ case "/receipt/file":
+  if !authorized(r,"X-Printei-Receipt")||r.Header.Get("Origin")!=origin{http.Error(w,"Acesso negado",403);return}
+  var req struct{Name string `json:"name"`; PDF []byte `json:"pdf"`; Action string `json:"action"`}
+  if e:=json.NewDecoder(http.MaxBytesReader(w,r.Body,48<<20)).Decode(&req);e!=nil||len(req.PDF)<5||len(req.PDF)>32<<20||string(req.PDF[:5])!="%PDF-"||(req.Action!="prepare"&&req.Action!="save"&&req.Action!="open"&&req.Action!="folder"){http.Error(w,"PDF inválido",400);return}
+  if req.Name==""||len([]rune(req.Name))>220||strings.ContainsAny(req.Name,"<>:\"/\\|?*")||strings.ContainsFunc(req.Name,func(c rune)bool{return c<32})||filepath.Base(req.Name)!=req.Name||!strings.HasSuffix(strings.ToLower(req.Name),".pdf"){http.Error(w,"Nome inválido",400);return}
+  root:=filepath.Join(filepath.Dir(uiDir),"Recibos")
+  if req.Action!="save"{root=filepath.Join(root,"Temporarios");sum:=sha256.Sum256(req.PDF);root=filepath.Join(root,hex.EncodeToString(sum[:]))}
+  if e:=os.MkdirAll(root,0700);e!=nil{fail(w,e);return}
+  target:=filepath.Join(root,req.Name)
+  old,e:=os.ReadFile(target)
+  if e!=nil||!bytes.Equal(old,req.PDF){f,e:=os.CreateTemp(root,"recibo-*.tmp");if e!=nil{fail(w,e);return};defer os.Remove(f.Name());_,e=f.Write(req.PDF);ce:=f.Close();if e==nil{e=ce};if e==nil{e=os.Rename(f.Name(),target)};if e!=nil{fail(w,e);return}}
+  if req.Action=="open"||req.Action=="folder"{dest:=target;if req.Action=="folder"{dest=root};p,e:=syscall.UTF16PtrFromString(dest);if e!=nil{fail(w,e);return};verb,_:=syscall.UTF16PtrFromString("open");n,_,_:=syscall.NewLazyDLL("shell32.dll").NewProc("ShellExecuteW").Call(0,uintptr(unsafe.Pointer(verb)),uintptr(unsafe.Pointer(p)),0,0,1);if n<=32{fail(w,errors.New("Não foi possível abrir o arquivo"));return}}
+  reply(w,map[string]any{"ok":true,"path":target});return
  case "/whatsapp/open":
   if !authorized(r,"X-Printei-WhatsApp"){http.Error(w,"Acesso negado",403);return}
   var req struct{Phone string `json:"phone"`; Text string `json:"text"`; WebOnly bool `json:"webOnly"`}
