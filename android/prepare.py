@@ -19,6 +19,25 @@ assert s.count(old)==1, 'PDF export source changed'
 s=s.replace(old,"await androidExportQuote(pdfPages(pages),quotePdfFilename(s.rows,client,date),e.submitter?.id==='quoteSavePdf');$('quoteDialog').close()")
 s=s.replace('id="quoteGenerate" type="submit">Baixar PDF</button>', 'id="quoteGenerate" type="submit">Enviar PDF pelo WhatsApp</button><button id="quoteSavePdf" type="submit" class="secondary">Salvar PDF</button>')
 
+
+# Render the original vector logo as separate transparent splash layers.
+# Preserve the existing rotation and ring-reveal animations.
+import re
+from xml.etree import ElementTree as ET
+ET.register_namespace('', 'http://www.w3.org/2000/svg')
+logo=ET.fromstring((root/'app/logo.svg').read_text())
+parts=list(logo)
+assert len(parts)==6 and parts[2].tag.endswith('circle'), 'Original logo structure changed'
+for name,indices in [('symbol',(1,3,4,5)),('ring',(2,))]:
+ layer=ET.Element(logo.tag,logo.attrib)
+ for i in indices: layer.append(parts[i])
+ svg=ET.tostring(layer,encoding='unicode')
+ from urllib.parse import quote
+ uri='data:image/svg+xml,'+quote(svg,safe='')
+ pattern=r'(<img class="startup-'+name+r'"[^>]*src=")[^"]+(")'
+ s,n=re.subn(pattern,lambda m:m[1]+uri+m[2],s)
+ assert n==1, 'Splash layer not found: '+name
+
 extra='<style>'+ (root/'android/mobile.css').read_text() +'\n'+(root/'android/tech.css').read_text() +'</style><script>'+ (root/'android/mobile.js').read_text() +'\n'+(root/'android/tech.js').read_text() +'</script>'
 s=s.replace('</html>',extra+'</html>')
 (out/'index.html').write_text(s)
