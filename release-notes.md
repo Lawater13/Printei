@@ -1,3 +1,3 @@
-# Printei Hub V8.139
+# Printei Hub V8.143
 
-Windows: compartilhamento de vendas e orçamentos PDF pelo WhatsApp Web. Mensagens editáveis, telefone do cadastro, download do PDF e anexação manual. Sem alteração no banco de dados ou Android.
+Windows: atualização do executável necessária para abrir WhatsApp no navegador. Corrige normalização de telefones brasileiros e fornece link alternativo. Inclui interface V8.142 e recibos.
