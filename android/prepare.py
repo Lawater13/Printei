@@ -42,6 +42,12 @@ for name,indices in [('symbol',(1,3,4,5)),('ring',(2,))]:
  s,n=re.subn(pattern,lambda m:m[1]+uri+m[2],s)
  assert n==1, 'Splash layer not found: '+name
 
+
+# Attach receipts only to real incoming sales; reuse synchronized cash records.
+old="line.append(actions);hist.append(card)"
+assert s.count(old)==1, 'Cash history structure changed'
+s=s.replace(old,"if(x.type==='in'&&x.category==='Venda')actions.append(button('Emitir recibo',()=>window.androidReceipt(x.id)));line.append(actions);hist.append(card)")
+
 extra='<style>'+ (root/'android/mobile.css').read_text() +'\n'+(root/'android/tech.css').read_text() +'</style><script>'+ (root/'android/mobile.js').read_text() +'\n'+(root/'android/tech.js').read_text() +'</script>'
 s=s.replace('</html>',extra+'</html>')
 (out/'index.html').write_text(s)
