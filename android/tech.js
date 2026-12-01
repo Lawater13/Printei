@@ -33,3 +33,33 @@ async function androidExportQuote(blob,name,save){
  const error=window.PrinteiAndroid.exportPdf(name,b64,Boolean(save));if(error)throw new Error(error);
 }
 (()=>{const b=document.getElementById("quoteOpen");if(b)b.textContent="PDF / WhatsApp";const form=document.getElementById("quoteForm"),save=document.getElementById("quoteSavePdf");if(form&&save)form.addEventListener("submit",()=>{queueMicrotask(()=>{save.disabled=document.getElementById("quoteGenerate").disabled})});const generate=document.getElementById("quoteGenerate");if(generate&&save)new MutationObserver(()=>{save.disabled=generate.disabled}).observe(generate,{attributes:true,attributeFilter:["disabled"]});})();
+
+/* Receipt: derive from the actual synchronized cash record; no new cash entry. */
+(()=>{
+const d=document.createElement("dialog");d.id="androidReceiptDialog";
+d.innerHTML='<form style="margin:0;padding:0;border:0"><div class="item"><h2>Recibo de pagamento</h2><button type="button" class="secondary" data-r-close>×</button></div><p class="muted" data-r-id></p><label>Pagador</label><input data-r-client required maxlength="150"><label>Emitente / razão social</label><input data-r-issuer required maxlength="150" placeholder="Nome ou razão social"><label>CPF/CNPJ do emitente (opcional)</label><input data-r-doc maxlength="24"><div data-r-info></div><p class="muted">Comprovante de pagamento. Não substitui nota fiscal.</p><div class="actions"><button type="submit">Enviar pelo WhatsApp</button><button type="submit" class="secondary" data-r-save>Salvar PDF</button></div></form>';
+document.body.append(d);const q=s=>d.querySelector(s),form=q("form");let id="",busy=false;
+q("[data-r-close]").onclick=()=>d.close();
+const payments=()=>Array.isArray(data.cash)?data.cash.filter(x=>x&&x.type==="in"&&x.category==="Venda"&&Number.isSafeInteger(x.amount)&&x.amount>0):[];
+function info(id){const x=payments().find(x=>x.id===id);if(!x)return null;const j=(data.jobs||[]).find(j=>j.id===x.orderId);const client=j&&(clientRecords().find(c=>c.id===j.clientId)?.name||j.clientName||j.quoteDetails?.clientName)||"";const received=j?payments().filter(p=>p.orderId===j.id).reduce((n,p)=>n+p.amount,0):null;const total=j?Math.round(Number(j.orderValue)*100):null;const balance=Number.isSafeInteger(total)&&received!==null?Math.max(0,total-received):null;return {x,j,client,received,total,balance,number:"REC-"+String(x.id),date:String(x.date).split("-").reverse().join("/")}}
+const fmt=n=>money(n/100);
+window.androidReceipt=paymentId=>{const v=info(paymentId);if(!v){alert("Pagamento indisponível.");return}if(d.open)return;id=paymentId;q("[data-r-id]").textContent=v.number;q("[data-r-client]").value=v.client;q("[data-r-issuer]").value=localStorage.getItem("android-receipt-issuer")||"";q("[data-r-doc]").value=localStorage.getItem("android-receipt-doc")||"";q("[data-r-info]").textContent="Recebido: "+fmt(v.x.amount)+" · "+v.date+" · "+(v.x.method||"Não informado")+(v.balance===null?"":" · Saldo atual: "+fmt(v.balance));d.showModal()};
+form.onsubmit=async e=>{e.preventDefault();if(busy)return;const v=info(id);if(!v){alert("Pagamento removido ou alterado.");return}const payer=q("[data-r-client]").value.trim(),issuer=q("[data-r-issuer]").value.trim(),doc=q("[data-r-doc]").value.trim();if(!payer||!issuer){alert("Informe pagador e emitente.");return}busy=true;for(const b of form.querySelectorAll("button[type=submit]"))b.disabled=true;try{
+localStorage.setItem("android-receipt-issuer",issuer);localStorage.setItem("android-receipt-doc",doc);
+const c=document.createElement("canvas");c.width=1488;c.height=2105;const x=c.getContext("2d");x.scale(2.5,2.5);
+const rect=(a,b,w,h,color,r=0)=>{x.fillStyle=color;x.beginPath();x.roundRect(a,b,w,h,r);x.fill()};
+const txt=(value,a,b,size=13,color="#241f30",bold=false)=>{x.font=(bold?"bold ":"")+" "+size+"px Arial";x.fillStyle=color;x.fillText(String(value),a,b,523)};
+rect(0,0,595.2,842,"#fff");rect(0,0,595.2,100,"#212121");rect(0,100,595.2,4,"#9333ea");
+const logo=new Image();logo.src="/logo.svg";await logo.decode();x.drawImage(logo,36,22,56,56);txt("Printei Hub",105,48,25,"#fff",true);txt("Impressão 3D",105,68,11,"#ddd");
+txt("RECIBO DE PAGAMENTO",36,144,23,"#241f30",true);txt(v.number,36,168,10,"#62596f");
+rect(36,190,523,90,"#7836c4",10);txt("VALOR RECEBIDO",51,215,12,"#fff",true);txt(fmt(v.x.amount),51,256,34,"#fff",true);
+let y=312;
+function field(label,value){txt(label,36,y,10,"#754395",true);y+=20;for(const line of quotePdfWrap(x,value,523,14).slice(0,4)){txt(line,36,y,14);y+=18}y+=13}
+field("PAGADOR",payer);field("EMITENTE",issuer+(doc?" · "+doc:""));field("REFERENTE A",v.j?.name||v.x.description);field("PAGAMENTO",v.date+" · "+(v.x.method||"Não informado"));if(v.balance!==null)field("SITUAÇÃO ATUAL DO PEDIDO",v.balance===0?"Quitado · saldo R$ 0,00":"Pagamento parcial · saldo "+fmt(v.balance));
+for(const line of quotePdfWrap(x,"Declaramos o recebimento do valor acima referente à movimentação identificada neste recibo.",523,12)){txt(line,36,y,12);y+=17}
+txt("Emitido em "+manausToday().split("-").reverse().join("/"),36,y+15,11,"#62596f");rect(36,795,523,1,"#ddd8e8");txt("Comprovante de pagamento · Não substitui nota fiscal.",36,815,10,"#62596f");
+const jpeg=await new Promise(resolve=>c.toBlob(resolve,"image/jpeg",.95));if(!jpeg)throw new Error("Falha ao gerar recibo");
+const pdf=pdfPages([{jpeg:new Uint8Array(await jpeg.arrayBuffer()),w:c.width,h:c.height}]);const name=("Recibo - "+payer+" - "+v.date.replaceAll("/","-")+" - "+v.number+".pdf").replace(/[<>:"/\\|?*]/g,"-");
+await androidExportQuote(pdf,name,e.submitter===q("[data-r-save]"));d.close()
+}catch(err){alert(err.message||"Não foi possível emitir o recibo.")}finally{busy=false;for(const b of form.querySelectorAll("button[type=submit]"))b.disabled=false}};
+})();
