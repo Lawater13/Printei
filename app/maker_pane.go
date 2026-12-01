@@ -43,6 +43,9 @@ func installMakerPane(w webview2.WebView,root string){
     b,_:=json.Marshal(u.String());w.Dispatch(func(){w.Eval("window.printeiMakerCurrent?.("+string(b)+")")})
    }
    p.Init("(()=>{let last='';function report(){if(location.href!==last){last=location.href;window.chrome.webview.postMessage(last)}}report();setInterval(report,500)})()")
+   p.NavigationCompletedCallback=func(sender *edge.ICoreWebView2,args *edge.ICoreWebView2NavigationCompletedEventArgs){
+    w.Dispatch(func(){w.Eval("window.printeiMakerLoaded?.(true)")})
+   }
    pane=p;p.Navigate("https://makerworld.com/pt/search/models")
   }
   rect,e:=pane.GetController().GetBounds();if e!=nil{return e}
