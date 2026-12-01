@@ -2,6 +2,7 @@ package main
 
 import (
  "bytes"
+ "context"
  "crypto/sha256"
  "embed"
  "encoding/hex"
@@ -247,6 +248,16 @@ func projectBridge(w http.ResponseWriter,r *http.Request){
  }
 }
 
+func whatsappRunning() bool {
+ root:=os.Getenv("SystemRoot");if root==""{return false}
+ ctx,cancel:=context.WithTimeout(context.Background(),3*time.Second);defer cancel()
+ cmd:=exec.CommandContext(ctx,filepath.Join(root,"System32","tasklist.exe"),"/FO","CSV","/NH")
+ cmd.SysProcAttr=&syscall.SysProcAttr{HideWindow:true}
+ out,e:=cmd.Output();if e!=nil{return false}
+ for _,line:=range strings.Split(string(out),"\n"){line=strings.ToLower(strings.TrimSpace(line));if strings.HasPrefix(line,`"whatsapp.exe",`)||strings.HasPrefix(line,`"whatsapp.root.exe",`){return true}}
+ return false
+}
+
 func serve(w http.ResponseWriter,r *http.Request){
  if r.URL.Path=="/makerworld/lookup"{makerLookup(w,r);return};if r.URL.Path=="/makerworld/3mf"{maker3MF(w,r);return}
  if r.Host!=addr{http.Error(w,"Host inválido",403);return}
@@ -258,12 +269,13 @@ func serve(w http.ResponseWriter,r *http.Request){
  switch r.URL.Path{
  case "/whatsapp/open":
   if !authorized(r,"X-Printei-WhatsApp"){http.Error(w,"Acesso negado",403);return}
-  var req struct{Phone string `json:"phone"`; Text string `json:"text"`}
+  var req struct{Phone string `json:"phone"`; Text string `json:"text"`; WebOnly bool `json:"webOnly"`}
   if e:=json.NewDecoder(http.MaxBytesReader(w,r.Body,32768)).Decode(&req);e!=nil||len(req.Text)>12000||(req.Phone!=""&&!regexp.MustCompile("^[0-9]{10,15}$").MatchString(req.Phone)){http.Error(w,"Dados inválidos",400);return}
-  u:=url.URL{Scheme:"https",Host:"web.whatsapp.com",Path:"/send"};q:=u.Query();if req.Phone!=""{q.Set("phone",req.Phone)};q.Set("text",req.Text);u.RawQuery=q.Encode()
-  target,e:=syscall.UTF16PtrFromString(u.String());if e!=nil{fail(w,e);return};verb,_:=syscall.UTF16PtrFromString("open")
-  n,_,_:=syscall.NewLazyDLL("shell32.dll").NewProc("ShellExecuteW").Call(0,uintptr(unsafe.Pointer(verb)),uintptr(unsafe.Pointer(target)),0,0,1)
-  if n<=32{fail(w,errors.New("Não foi possível abrir o navegador"));return};reply(w,map[string]bool{"ok":true});return
+  q:=url.Values{};if req.Phone!=""{q.Set("phone",req.Phone)};q.Set("text",req.Text)
+  openURL:=func(raw string)bool{target,e:=syscall.UTF16PtrFromString(raw);if e!=nil{return false};verb,_:=syscall.UTF16PtrFromString("open");n,_,_:=syscall.NewLazyDLL("shell32.dll").NewProc("ShellExecuteW").Call(0,uintptr(unsafe.Pointer(verb)),uintptr(unsafe.Pointer(target)),0,0,1);return n>32}
+  if !req.WebOnly && req.Phone!="" && whatsappRunning() && openURL("whatsapp://send?"+q.Encode()){reply(w,map[string]any{"ok":true,"target":"desktop"});return}
+  u:=url.URL{Scheme:"https",Host:"web.whatsapp.com",Path:"/send",RawQuery:q.Encode()}
+  if !openURL(u.String()){fail(w,errors.New("Não foi possível abrir o navegador"));return};reply(w,map[string]any{"ok":true,"target":"browser"});return
  case "/status":reply(w,map[string]string{"version":version,"app":"Printei"});return
  case "/lifecycle/open","/lifecycle/close":
   if !authorized(r,"X-Printei-Lifecycle")||r.Header.Get("Origin")!=origin{http.Error(w,"Acesso negado",403);return}

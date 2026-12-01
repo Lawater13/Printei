@@ -1,3 +1,3 @@
-# Printei Hub V8.143
+# Printei Hub PC V8.145
 
-Windows: atualização do executável necessária para abrir WhatsApp no navegador. Corrige normalização de telefones brasileiros e fornece link alternativo. Inclui interface V8.142 e recibos.
+Prioriza WhatsApp para Windows quando detectado em execução. Caso contrário ou se o protocolo falhar, abre WhatsApp Web. Alternativa manual para navegador. Inclui recibos e mensagens comerciais da V8.144.
