@@ -1,8 +1,8 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
+  "version": "1.0.4",
+  "versionCode": 5,
   "packageName": "br.com.printei.hub.official",
-  "sha256": "8122509c04ee12fa383696e0759def73e8ff00cb84207dac952b0a94e4666699",
-  "url": "https://github.com/Lawater13/Printei/releases/download/android-v1.0.3/Printei-Hub-Android.apk",
+  "sha256": "0450e85e8b79630499fd2ff319d17121a1606d10afa913e320440b0bf5cd29cf",
+  "url": "https://github.com/Lawater13/Printei/releases/download/android-v1.0.4/Printei-Hub-Android.apk",
   "notes": "Android · atualização assinada"
 }
