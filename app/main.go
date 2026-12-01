@@ -374,6 +374,7 @@ func main(){
  if w==nil{notice("WebView2 indisponível. Instale o runtime Microsoft Edge WebView2 ou use a versão de backup.",16);return}
  defer w.Destroy()
  user32.NewProc("ShowWindow").Call(uintptr(w.Window()),3)
+ installMakerPane(w,root)
  w.Navigate(origin+"/")
  w.Run()
 }
