@@ -7,8 +7,31 @@ const specs=[["queue","Em andamento","layoutQueueValue","M3 8l9-5 9 5v9l-9 5-9-5
 e("amNew").onclick=()=>newOrder();e("amAgenda").onclick=()=>tab("agenda");e("amDetails").onclick=()=>{const open=home.classList.toggle("am-expanded");e("amDetails").setAttribute("aria-expanded",String(open));e("amDetails").textContent=open?"Recolher indicadores adicionais":"Mais indicadores e dados da oficina"};
 function read(id){return e(id)?.textContent?.trim()||"—"}
 function updateHome(){e("amDate").textContent=new Intl.DateTimeFormat("pt-BR",{weekday:"long",day:"numeric",month:"long",timeZone:"America/Manaus"}).format(new Date());for(const [id,src] of [["amRevenue","homeRevenueMonth"],["amBalance","dashBalance"],["amDue","dashDue"]])e(id).textContent=read(src);for(const n of dashboard.querySelectorAll("[data-am-value]"))n.textContent=read(n.dataset.amValue);const rows=(data.jobs||[]).filter(j=>j.status==="Pendente"&&agendaDate(j)).sort((a,b)=>agendaDate(a).localeCompare(agendaDate(b))).slice(0,4);const host=e("amDeliveries");host.replaceChildren();for(const j of rows){const row=document.createElement("div");row.className="am-delivery";const d=document.createElement("div"),title=document.createElement("strong"),sub=document.createElement("small");title.textContent=j.name||"Pedido";sub.textContent=dt(agendaDate(j));d.append(title,sub);const b=document.createElement("button");b.className="am-link";b.type="button";b.textContent="Abrir";b.onclick=()=>editJob(j.id);row.append(d,b);host.append(row)}if(!rows.length){const p=document.createElement("p");p.className="muted";p.textContent="Nenhuma entrega pendente.";host.append(p)}}
-const bar=document.createElement("div");bar.className="am-stepnav";const total=document.createElement("div");total.className="am-total";total.innerHTML='<span class="muted">Total do orçamento</span><strong id="amQuoteTotal">—</strong>';calc.before(total,bar);let step=1;const controls=document.createElement("div");controls.className="am-stepcontrols";const back=document.createElement("button"),next=document.createElement("button");back.type=next.type="button";back.className="secondary";next.className="am-primary";back.textContent="Voltar";controls.append(back,next);calc.append(controls);for(const [i,label] of [[1,"1 · Cliente"],[2,"2 · Peças"],[3,"3 · Resumo"]]){const b=document.createElement("button");b.type="button";b.textContent=label;b.dataset.stage=i;b.onclick=()=>stage(i,true);bar.append(b)}
-function stage(i,scroll){step=i;for(let n=1;n<=3;n++)calc.classList.toggle("am-stage-"+n,n===i);for(const b of bar.children){b.classList.toggle("active",Number(b.dataset.stage)===i);b.setAttribute("aria-current",Number(b.dataset.stage)===i?"step":"false")}back.hidden=i===1;next.hidden=i===3;next.textContent=i===1?"Continuar para peças":"Ver resumo";controls.hidden=i===3;if(scroll)bar.scrollIntoView({block:"start",behavior:"smooth"})}back.onclick=()=>stage(Math.max(1,step-1),true);next.onclick=()=>stage(Math.min(3,step+1),true);stage(1,false);
+// Single-screen calculator: keep all original inputs and their handlers.
+calc.classList.add("am-single-calc");
+const inputs=calc.querySelector(".calc-inputs");
+const order=calc.querySelector(".order-panel");
+const title=order?.querySelector("h3");
+if(title)title.textContent="Cliente e entrega";
+const itemsTitle=calc.querySelector(".items-heading h3");
+if(itemsTitle)itemsTitle.textContent="Peças do orçamento";
+const summaryTitle=calc.querySelector(".summary-heading");
+if(summaryTitle)summaryTitle.textContent="Resumo do orçamento";
+const add=e("itemAdd");if(add)add.textContent="+ Adicionar peça";
+const photoLabel=inputs?.querySelector(".photo-label");if(photoLabel)photoLabel.textContent="+ Adicionar fotos";
+function foldRange(label,first,last){
+ if(!first||!last||first.parentNode!==last.parentNode)return;
+ const nodes=[];for(let n=first;n;n=n.nextSibling){nodes.push(n);if(n===last)break}
+ if(nodes[nodes.length-1]!==last)return;
+ const fold=document.createElement("details");fold.className="am-calc-fold";
+ const summary=document.createElement("summary");summary.textContent=label;fold.append(summary);
+ const body=document.createElement("div");body.className="am-calc-fold-body";fold.append(body);
+ first.before(fold);for(const n of nodes)body.append(n);
+}
+foldRange("Descrição e fotos",inputs?.querySelector('label[for="itemDescription"]'),e("itemGalleryStatus"));
+foldRange("Pintura e margem",inputs?.querySelector(".checklabel"),inputs?.querySelector(".calc-presets"));
+const total=document.createElement("div");total.className="am-total am-live-total";total.innerHTML='<div><span class="muted">Total do orçamento</span><strong id="amQuoteTotal">—</strong></div><button type="button" class="secondary">Ver resumo</button>';calc.before(total);
+total.querySelector("button").onclick=()=>calc.querySelector(".order-col")?.scrollIntoView({block:"start",behavior:"smooth"});
 function updateTotal(){const val=e("results")?.querySelector(".calc-price")?.textContent;e("amQuoteTotal").textContent=val||"—"}
 const quoteObserver=new MutationObserver(updateTotal);if(e("results"))quoteObserver.observe(e("results"),{childList:true,subtree:true,characterData:true});updateTotal();
 const list=e("orderList");if(list){const search=document.createElement("input");search.type="search";search.placeholder="Buscar pedido...";search.className="am-search";search.setAttribute("aria-label","Buscar pedido");list.before(search);const filter=()=>{const q=search.value.toLocaleLowerCase("pt-BR").trim();for(const card of list.querySelectorAll("details.order-compact"))card.hidden=!!q&&!card.textContent.toLocaleLowerCase("pt-BR").includes(q)};search.oninput=filter;new MutationObserver(filter).observe(list,{childList:true,subtree:true})}
