@@ -256,6 +256,14 @@ func serve(w http.ResponseWriter,r *http.Request){
  if strings.HasPrefix(r.URL.Path,"/project/"){projectBridge(w,r);return}
  if strings.HasPrefix(r.URL.Path,"/printer-cloud/"){printerCloudAPI.serve(w,r);return}
  switch r.URL.Path{
+ case "/whatsapp/open":
+  if !authorized(r,"X-Printei-WhatsApp")||r.Header.Get("Origin")!=origin{http.Error(w,"Acesso negado",403);return}
+  var req struct{Phone string `json:"phone"`; Text string `json:"text"`}
+  if e:=json.NewDecoder(http.MaxBytesReader(w,r.Body,32768)).Decode(&req);e!=nil||len(req.Text)>12000||(req.Phone!=""&&!regexp.MustCompile("^[0-9]{10,15}$").MatchString(req.Phone)){http.Error(w,"Dados inválidos",400);return}
+  u:=url.URL{Scheme:"https",Host:"web.whatsapp.com",Path:"/send"};q:=u.Query();if req.Phone!=""{q.Set("phone",req.Phone)};q.Set("text",req.Text);u.RawQuery=q.Encode()
+  target,e:=syscall.UTF16PtrFromString(u.String());if e!=nil{fail(w,e);return};verb,_:=syscall.UTF16PtrFromString("open")
+  n,_,_:=syscall.NewLazyDLL("shell32.dll").NewProc("ShellExecuteW").Call(0,uintptr(unsafe.Pointer(verb)),uintptr(unsafe.Pointer(target)),0,0,1)
+  if n<=32{fail(w,errors.New("Não foi possível abrir o navegador"));return};reply(w,map[string]bool{"ok":true});return
  case "/status":reply(w,map[string]string{"version":version,"app":"Printei"});return
  case "/lifecycle/open","/lifecycle/close":
   if !authorized(r,"X-Printei-Lifecycle")||r.Header.Get("Origin")!=origin{http.Error(w,"Acesso negado",403);return}

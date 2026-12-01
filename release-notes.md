@@ -1,6 +1,3 @@
-# Printei HUB V8.73
+# Printei Hub V8.139
 
-- Barra de armazenamento restante em percentual e GB na biblioteca de projetos.
-- Limite de 10 GB de uso total da conta Google para novos envios, considerando o espaço compartilhado com Gmail e Fotos.
-- Bloqueio preventivo de uploads acima do espaço disponível; arquivos antigos preservados.
-- Limite individual de 500 MB mantido.
+Windows: compartilhamento de vendas e orçamentos PDF pelo WhatsApp Web. Mensagens editáveis, telefone do cadastro, download do PDF e anexação manual. Sem alteração no banco de dados ou Android.
