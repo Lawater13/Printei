@@ -55,3 +55,27 @@ html.android-ui.tech-ui #androidMore{border-radius:12px!important;background:var
 html.android-ui.tech-ui #androidMore .android-menu button{border-radius:7px!important}
 html.android-ui.tech-ui #cloudGate .cg-card{border-radius:12px!important}
 @media(prefers-reduced-motion:no-preference){html.android-ui.tech-ui main>section.active{animation:tech-enter .14s ease-out}@keyframes tech-enter{from{opacity:.7;transform:translateY(3px)}to{opacity:1;transform:translateY(0)}}}
+
+/* V1.0.5 — desktop palette, mobile layout */
+html.android-ui.tech-ui body{--ui-bg:#f6f5f9;--ui-panel:#fff;--ui-soft:#efedf5;--ui-line:#ddd8e8;--ui-text:#241f30;--ui-muted:#62596f;--ui-accent:#7836c4;--tech-accent:#7836c4;--ui-shadow:0 3px 12px #3020440b}
+html.android-ui.tech-ui body.dark{--ui-bg:#15131c;--ui-panel:#201d2a;--ui-soft:#2a2636;--ui-line:#3a3449;--ui-text:#f5f0ff;--ui-muted:#b8aecb;--ui-accent:#c5a0ff;--tech-accent:#c5a0ff;--ui-shadow:0 3px 12px #0002}
+html.android-ui.tech-ui body :is(button,input,select,textarea){font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-weight:600}
+html.android-ui.tech-ui body>header{border-bottom:2px solid var(--tech-accent)!important}
+html.android-ui.tech-ui .brandtext h1{font-size:18px!important;letter-spacing:-.35px}
+html.android-ui.tech-ui .am-intro h2{font-size:24px!important}
+html.android-ui.tech-ui :is(.card,.am-panel,.am-tile,.am-total,.am-home-details,.order-panel,.calc-inputs,.order-col,.tech-machine){border-radius:12px!important;box-shadow:var(--ui-shadow)!important}
+html.android-ui.tech-ui .am-hero{border-radius:12px;background:linear-gradient(120deg,var(--ui-panel) 60%,var(--ui-soft))!important}
+html.android-ui.tech-ui .am-hero strong{color:var(--ui-accent)}
+html.android-ui.tech-ui .am-primary{background:#7836c4!important;border-radius:9px!important}
+html.android-ui.tech-ui .am-tile{min-height:96px!important}
+html.android-ui.tech-ui .am-tile strong{color:var(--ui-text)}
+html.android-ui.tech-ui .am-grid{gap:10px}
+html.android-ui.tech-ui #androidBottom button.active .navpill{background:#9333ea25!important;color:var(--ui-accent)!important}
+html.android-ui.tech-ui #androidBottom button.active{color:var(--ui-accent)!important}
+html.android-ui.tech-ui #androidMore .android-menu button.active{background:#9333ea25!important;color:var(--ui-accent)!important}
+html.android-ui.tech-ui #home>.am-legacy.layout-original-hidden{display:none!important}
+html.android-ui.tech-ui #homePrinterTitheRow{min-width:0}
+html.android-ui.tech-ui #homePrinterTitheRow>*{min-width:0;max-width:100%}
+html.android-ui.tech-ui main :is(.metric,.calc-price){color:var(--ui-accent)}
+html.android-ui.tech-ui #androidTopActions button:focus-visible,html.android-ui.tech-ui #androidBottom button:focus-visible{outline:2px solid var(--ui-accent);outline-offset:-2px}
+@media(max-width:360px){html.android-ui.tech-ui .am-intro{gap:6px}html.android-ui.tech-ui .am-intro h2{font-size:20px!important}html.android-ui.tech-ui .am-primary{padding:9px!important}html.android-ui.tech-ui .am-tile{padding:9px!important}}
