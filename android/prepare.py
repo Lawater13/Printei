@@ -3,6 +3,8 @@ root=Path(__file__).resolve().parents[1]
 out=root/'android/app/src/main/assets'
 out.mkdir(parents=True,exist_ok=True)
 s=(root/'app/index.html').read_text()
+# Disable desktop premium workspace class in the mobile build only.
+s=s.replace('classList.add("premium-layout")', 'classList.remove("premium-layout")').replace("classList.add('premium-layout')", "classList.remove('premium-layout')")
 # Do not apply desktop layout settings or alter their synchronized values.
 s=s.replace("const printeiStorage={getItem:k=>localStorage.getItem(printeiPrefix+k)", "const printeiStorage={getItem:k=>k.startsWith('printei-layout-')||k==='printei-home-layout-v1'?null:localStorage.getItem(printeiPrefix+k)")
 s=s.replace("setItem:(k,v)=>{const old=localStorage.getItem(printeiPrefix+k);", "setItem:(k,v)=>{if(k.startsWith('printei-layout-')||k==='printei-home-layout-v1')return;const old=localStorage.getItem(printeiPrefix+k);")
