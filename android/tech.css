@@ -79,3 +79,23 @@ html.android-ui.tech-ui #homePrinterTitheRow>*{min-width:0;max-width:100%}
 html.android-ui.tech-ui main :is(.metric,.calc-price){color:var(--ui-accent)}
 html.android-ui.tech-ui #androidTopActions button:focus-visible,html.android-ui.tech-ui #androidBottom button:focus-visible{outline:2px solid var(--ui-accent);outline-offset:-2px}
 @media(max-width:360px){html.android-ui.tech-ui .am-intro{gap:6px}html.android-ui.tech-ui .am-intro h2{font-size:20px!important}html.android-ui.tech-ui .am-primary{padding:9px!important}html.android-ui.tech-ui .am-tile{padding:9px!important}}
+
+/* V1.0.6 — single-screen quotation editor */
+html.android-ui.tech-ui #calc .am-live-total{position:sticky;top:92px;z-index:20;box-shadow:0 4px 14px #0002!important;gap:8px}
+html.android-ui.tech-ui #calc .am-live-total>div{min-width:0;display:grid;gap:3px}
+html.android-ui.tech-ui #calc .am-live-total strong{font-size:25px!important}
+html.android-ui.tech-ui #calc .am-live-total button{flex:none;font-size:12px;min-height:44px!important}
+html.android-ui.tech-ui #calc .am-single-calc .calc-layout{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:10px!important}
+html.android-ui.tech-ui #calc .am-single-calc .items-head{display:flex!important;flex-direction:column;align-items:stretch;gap:6px}
+html.android-ui.tech-ui #calc .am-single-calc .items-head #itemTabs{margin-bottom:0!important}
+html.android-ui.tech-ui #calc .am-single-calc .items-head #itemAdd{align-self:stretch}
+html.android-ui.tech-ui #calc .am-single-calc .calc-panel-title{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+html.android-ui.tech-ui #calc .am-single-calc .calc-panel-title button{font-size:11px;min-height:44px!important}
+html.android-ui.tech-ui #calc .am-calc-fold{margin:12px 0;border:1px solid var(--ui-line);border-radius:9px;background:var(--ui-panel);overflow:hidden}
+html.android-ui.tech-ui #calc .am-calc-fold>summary{cursor:pointer;padding:13px 10px;color:var(--ui-text);font-size:13px;font-weight:650}
+html.android-ui.tech-ui #calc .am-calc-fold-body{padding:0 10px 12px}
+html.android-ui.tech-ui #calc .am-single-calc .order-col{scroll-margin-top:185px}
+html.android-ui.tech-ui #calc .am-single-calc .quote-tools,html.android-ui.tech-ui #calc .am-single-calc .quote-finish{grid-template-columns:minmax(0,1fr)!important}
+html.android-ui.tech-ui #calc .am-single-calc #saveQuote{background:#7836c4!important;color:white!important}
+html.android-ui.tech-ui #calc .am-single-calc .calc-presets{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+html.android-ui.tech-ui #calc .am-single-calc .calc-presets button{padding:5px!important;font-size:12px}
