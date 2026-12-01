@@ -9,6 +9,16 @@ s=s.replace('classList.add("premium-layout")', 'classList.remove("premium-layout
 s=s.replace("const printeiStorage={getItem:k=>localStorage.getItem(printeiPrefix+k)", "const printeiStorage={getItem:k=>k.startsWith('printei-layout-')||k==='printei-home-layout-v1'?null:localStorage.getItem(printeiPrefix+k)")
 s=s.replace("setItem:(k,v)=>{const old=localStorage.getItem(printeiPrefix+k);", "setItem:(k,v)=>{if(k.startsWith('printei-layout-')||k==='printei-home-layout-v1')return;const old=localStorage.getItem(printeiPrefix+k);")
 s=s.replace("removeItem:k=>{const old=localStorage.getItem(printeiPrefix+k);", "removeItem:k=>{if(k.startsWith('printei-layout-')||k==='printei-home-layout-v1')return;const old=localStorage.getItem(printeiPrefix+k);")
+
+# Use bundled logo and native PDF export only on Android.
+old="const logo=new Image();logo.src='/icon-512.png';await logo.decode();"
+assert s.count(old)==1, 'PDF logo source changed'
+s=s.replace(old,"const logo=new Image();logo.src='/logo.svg';await logo.decode();")
+old="dl(pdfPages(pages),quotePdfFilename(s.rows,client,date));$('quoteDialog').close()"
+assert s.count(old)==1, 'PDF export source changed'
+s=s.replace(old,"await androidExportQuote(pdfPages(pages),quotePdfFilename(s.rows,client,date),e.submitter?.id==='quoteSavePdf');$('quoteDialog').close()")
+s=s.replace('id="quoteGenerate" type="submit">Baixar PDF</button>', 'id="quoteGenerate" type="submit">Enviar PDF pelo WhatsApp</button><button id="quoteSavePdf" type="submit" class="secondary">Salvar PDF</button>')
+
 extra='<style>'+ (root/'android/mobile.css').read_text() +'\n'+(root/'android/tech.css').read_text() +'</style><script>'+ (root/'android/mobile.js').read_text() +'\n'+(root/'android/tech.js').read_text() +'</script>'
 s=s.replace('</html>',extra+'</html>')
 (out/'index.html').write_text(s)
