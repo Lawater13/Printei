@@ -15,8 +15,12 @@ old="const logo=new Image();logo.src='/icon-512.png';await logo.decode();"
 assert s.count(old)==1, 'PDF logo source changed'
 s=s.replace(old,"const logo=new Image();logo.src='/logo.svg';await logo.decode();")
 old="dl(pdfPages(pages),quotePdfFilename(s.rows,client,date));$('quoteDialog').close()"
-assert s.count(old)==1, 'PDF export source changed'
-s=s.replace(old,"await androidExportQuote(pdfPages(pages),quotePdfFilename(s.rows,client,date),e.submitter?.id==='quoteSavePdf');$('quoteDialog').close()")
+if old not in s:
+ old="dl(pdf.blob,pdf.name);$('quoteDialog').close()"
+ assert s.count(old)==1, 'PDF export source changed'
+ s=s.replace(old,"await androidExportQuote(pdf.blob,pdf.name,e.submitter?.id==='quoteSavePdf');$('quoteDialog').close()")
+else:
+ s=s.replace(old,"await androidExportQuote(pdfPages(pages),quotePdfFilename(s.rows,client,date),e.submitter?.id==='quoteSavePdf');$('quoteDialog').close()")
 s=s.replace('id="quoteGenerate" type="submit">Baixar PDF</button>', 'id="quoteGenerate" type="submit">Enviar PDF pelo WhatsApp</button><button id="quoteSavePdf" type="submit" class="secondary">Salvar PDF</button>')
 
 
