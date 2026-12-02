@@ -310,6 +310,48 @@
     renderChannels();
   };
 
+  // Fault notifications remain active across all application sections.
+  const faultEpisodes = new Map();
+  let alarmInFlight = false;
+  const faultKey = () => devices[selected]?.monitorId || String(selected);
+  function evaluateFault() {
+    const d = snapshot.telemetry || {}, t = snapshot.updated || {};
+    const key = faultKey();
+    const fresh = k => typeof t[k] === "number" && !stale(t[k]);
+    if (!linked || snapshot.connection !== "online" || !snapshot.connectionAt || stale(snapshot.connectionAt) || !fresh("state")) return;
+    const state = String(d.state || "").toUpperCase();
+    const code = fresh("printError") && Number(d.printError) !== 0 && Number.isFinite(Number(d.printError)) ? "0x" + (Number(d.printError) >>> 0).toString(16).toUpperCase() : "";
+    const alerts = fresh("alerts") && Array.isArray(d.alerts) ? d.alerts.map(String).filter(Boolean).slice(0,12) : [];
+    const stopped = state === "FAILED" || (state === "PAUSE" && (code || alerts.length));
+    const active = stopped || (["RUNNING","PREPARE","INIT","SLICING"].includes(state) && !!code);
+    let episode = faultEpisodes.get(key);
+    if (!active) {
+      if (["RUNNING","IDLE","FINISH","CANCELED","CANCELLED"].includes(state) && !code && !alerts.length) faultEpisodes.delete(key);
+      return;
+    }
+    const signature = [d.job || d.file || "",state === "FAILED" ? "failed" : "fault",code,...alerts.slice().sort()].join("|");
+    if (episode?.signature === signature) return;
+    if (alarmInFlight) return;
+    const name = devices[selected]?.name || "Suik Lab";
+    const title = stopped ? "Impressão interrompida" : "Falha técnica reportada";
+    const description = [title + " · " + name, d.job || d.file ? "Projeto: " + (d.job || d.file) : "", "Estado: " + (states[state] || state), code ? "Código de erro: " + code : "", alerts.length ? "Alertas HMS: " + alerts.join(", ") : "", "Confira a mensagem na impressora ou no Bambu Handy. A Printei não retomará a impressão automaticamente."].filter(Boolean).join("\n");
+    faultEpisodes.set(key,{signature,title,description,at:Date.now()});
+    alarmInFlight = true;
+    fetch("/alarm",{method:"POST",headers:{"X-Printei-Alarm":"1","Content-Type":"text/plain"},body:description.slice(0,1500)}).then(r=>{if(!r.ok)throw Error("Alarme indisponível")}).catch(()=>{if(faultEpisodes.get(key)?.signature===signature)faultEpisodes.delete(key)}).finally(()=>{alarmInFlight=false});
+  }
+  function renderFault() {
+    const overview=el("printerOverview");
+    if (!overview) return;
+    let banner=el("printerFaultBanner");
+    if (!banner) {
+      banner=document.createElement("div");banner.id="printerFaultBanner";banner.setAttribute("role","alert");
+      banner.style.cssText="margin:12px 0;padding:12px 14px;border:1px solid #ef444477;border-radius:10px;background:#ef444415;color:#f87171;white-space:pre-line";
+      const metrics=el("printerMetrics");if(metrics)metrics.before(banner);else overview.append(banner);
+    }
+    const episode=faultEpisodes.get(faultKey());
+    banner.hidden=!episode||!linked;
+    if(episode)banner.textContent=episode.description;
+  }
   function render() {
     const data = snapshot.telemetry || {}, times = snapshot.updated || {};
     const printer = devices[selected];
@@ -333,6 +375,7 @@
       ["Progresso", "progress", "%"], ["Restante", "remainingMinutes", " min"],
       ["Bico", "nozzleC", " °C"], ["Mesa", "bedC", " °C"]
     ]) pair(metrics, label, observed(typeof data[key] === "number" ? decimal(data[key]) + unit : null, times[key]));
+    renderFault();
     renderChannels();
     const details = el("printerDetailsMetrics");
     details.replaceChildren();
@@ -406,7 +449,7 @@
   observer.observe(el("printerOverview"));
   observer.observe(el("printerProduction"));
   async function refresh(manual = false) {
-    if (!linked || busy || document.hidden || !visible.size || (!manual && Date.now() - lastPoll < 30000)) return;
+    if (!linked || busy || (!manual && Date.now() - lastPoll < 15000)) return;
     busy = true;
     lastPoll = Date.now();
     const requestGeneration = generation;
@@ -414,6 +457,7 @@
       const result = await api("telemetry", { device: selected });
       if (requestGeneration !== generation) return;
       snapshot = result;
+      evaluateFault();
       reportMessage = reportErrors[result.status] || "";
       historyMessage = reportMessage;
     } catch (error) {
@@ -441,7 +485,6 @@
   el("printerRefresh").onclick = () => refresh(true);
   el("printerProductionRefresh").onclick = () => refresh(true);
   function resumeConnection() {
-    if (document.hidden) return;
     if (!linked && !authRequired && !restoring && !pairing) { retryAt = 0; restore(); }
     else refresh();
   }
@@ -452,7 +495,7 @@
       retryAt = 0;
       restore();
     }
-    if (!document.hidden && visible.size) refresh();
+    refresh();
   }, 1000);
   setInterval(() => {
     if (!document.hidden && visible.size) render();
