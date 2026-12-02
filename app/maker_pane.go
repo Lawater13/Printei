@@ -4,6 +4,7 @@ import (
  "encoding/json"
  "errors"
  "net/url"
+ "net"
  "os"
  "os/exec"
  "path/filepath"
@@ -114,7 +115,7 @@ func runMakerPane(root,parentArg,dir string){
  _=settings.PutAreHostObjectsAllowed(false);_=settings.PutAreDevToolsEnabled(false)
  p.WebResourceRequestedCallback=func(req *edge.ICoreWebView2WebResourceRequest,args *edge.ICoreWebView2WebResourceRequestedEventArgs){
   raw,e:=req.GetUri();if e!=nil{return};u,e:=url.Parse(raw)
-  if e!=nil||u.Scheme!="https"||!makerPublicHost(u.Hostname()){
+  if e!=nil||!makerSafeResource(u){
    response,e:=p.Environment().CreateWebResourceResponse([]byte("Blocked"),403,"Forbidden","Content-Type: text/plain")
    if e==nil{_=args.PutResponse(response)}
   }
@@ -161,6 +162,22 @@ func runMakerPane(root,parentArg,dir string){
   if msg.Message==0x113&&msg.WParam==timer{if n,_,_:=isWindow.Call(parent);n==0{return};apply();continue}
   translate.Call(uintptr(unsafe.Pointer(&msg)));dispatch.Call(uintptr(unsafe.Pointer(&msg)))
  }
+}
+// Allow HTTPS assets from public CDN domains while preserving the local-app boundary.
+func makerSafeResource(u *url.URL)bool{
+ if u==nil{return false}
+ if u.Scheme=="data"||u.Scheme=="blob"{return true}
+ if u.Scheme!="https"||u.User!=nil{return false}
+ host:=strings.ToLower(strings.TrimSuffix(u.Hostname(),"."))
+ if host==""||!strings.Contains(host,".")||strings.HasSuffix(host,".localhost")||strings.HasSuffix(host,".local")||strings.HasSuffix(host,".internal")||strings.HasSuffix(host,".home.arpa"){return false}
+ if ip:=net.ParseIP(host);ip!=nil{return false}
+ // Prevent requests to local app and private endpoints, including via public DNS aliases.
+ if makerPublicHost(host){return true}
+ // Only add verified MakerWorld image/CDN families; keep other hosts blocked.
+ for _,domain:=range []string{"makerworldcdn.com","bambulabcdn.com","bambulab.com.cn","bambulab.net","bambu-lab.cn","bblcdn.com","aliyuncs.com","alicdn.com","akamaized.net","cloudflare.net","cloudfront.net","amazonaws.com","amazonaws.com.cn","byteimg.com","ibytedtos.com","volces.com","volccdn.com","qcloud.com","myqcloud.com","imgix.net","cloudinary.com","images.unsplash.com","googleusercontent.com"}{
+ if host==domain||strings.HasSuffix(host,"."+domain){return true}
+ }
+ return false
 }
 func makerPublicHost(host string)bool{
  host=strings.ToLower(strings.TrimSuffix(host,"."))
