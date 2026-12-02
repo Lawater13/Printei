@@ -350,6 +350,7 @@ func main(){
  if len(os.Args)==6&&os.Args[1]=="--apply-update"{if e:=applyUpdate(os.Args[2],os.Args[3],os.Args[4],os.Args[5]);e!=nil{notice("Atualização não instalada: "+e.Error(),16)};return}
  if len(os.Args)==2&&os.Args[1]=="--version"{fmt.Println(version);return}
  root:=os.Getenv("LOCALAPPDATA");if root==""{notice("LOCALAPPDATA indisponível.",16);return}
+ if len(os.Args)==4&&os.Args[1]=="--maker-pane"{runMakerPane(root,os.Args[2],os.Args[3]);return}
  if len(os.Args)==3&&os.Args[1]=="--maker-explore"{showMakerExplore(root,os.Args[2]);return}
  if len(os.Args)==3&&os.Args[1]=="--printer-auth"{showPrinterAuthorization(root,os.Args[2]);return}
  uiDir=filepath.Join(root,"Printei-WebView2-Test","Interface");loadUI()
