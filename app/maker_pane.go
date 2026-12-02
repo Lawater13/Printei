@@ -20,7 +20,10 @@ func installMakerPane(w webview2.WebView,root string){
   if x<0||y<0||width<50||height<50||width>20000||height>20000{return errors.New("Área inválida")}
   if creating{return nil}
   if pane==nil {
-   creating=true;defer func(){creating=false}()
+   creating=true
+   w.Dispatch(func(){
+   defer func(){creating=false}()
+   err:=func()error{
    p:=edge.NewChromium()
    p.DataPath=filepath.Join(root,"Printei-WebView2-Test","MakerWorld")
    if e:=os.MkdirAll(p.DataPath,0700);e!=nil{return e}
@@ -47,6 +50,12 @@ func installMakerPane(w webview2.WebView,root string){
     w.Dispatch(func(){w.Eval("window.printeiMakerLoaded?.(true)")})
    }
    pane=p;p.Navigate("https://makerworld.com/pt/search/models")
+   return nil
+   }()
+   if err!=nil{b,_:=json.Marshal(err.Error());w.Eval("window.printeiMakerInitFailed?.("+string(b)+")");return}
+   w.Eval("window.printeiMakerInitialized?.()")
+   })
+   return nil
   }
   rect,e:=pane.GetController().GetBounds();if e!=nil{return e}
   rect.Left=int32(x);rect.Top=int32(y);rect.Right=int32(x+width);rect.Bottom=int32(y+height)
