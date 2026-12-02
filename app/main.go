@@ -371,7 +371,10 @@ func main(){
  shell32:=syscall.NewLazyDLL("shell32.dll")
  appID,_:=syscall.UTF16PtrFromString("Printei.WebView2")
  shell32.NewProc("SetCurrentProcessExplicitAppUserModelID").Call(uintptr(unsafe.Pointer(appID)))
- w:=webview2.NewWithOptions(webview2.WebViewOptions{AutoFocus:true,DataPath:profile,WindowOptions:webview2.WindowOptions{Title:"Printei Hub V"+version,Width:1280,Height:800,Center:true,IconId:1}})
+ title:="Printei Hub V"+version
+ unhook:=maximizeAtCreation(title)
+ w:=webview2.NewWithOptions(webview2.WebViewOptions{AutoFocus:true,DataPath:profile,WindowOptions:webview2.WindowOptions{Title:title,Width:1280,Height:800,Center:true,IconId:1}})
+ unhook()
  if w==nil{notice("WebView2 indisponível. Instale o runtime Microsoft Edge WebView2 ou use a versão de backup.",16);return}
  defer w.Destroy()
  user32.NewProc("ShowWindow").Call(uintptr(w.Window()),3)
@@ -387,4 +390,42 @@ func showMakerExplore(root,query string){
  u:=url.URL{Scheme:"https",Host:"makerworld.com",Path:"/pt/search/models"};q:=url.Values{};q.Set("keyword",query);u.RawQuery=q.Encode()
  w:=webview2.NewWithOptions(webview2.WebViewOptions{AutoFocus:true,DataPath:profile,WindowOptions:webview2.WindowOptions{Title:"Printei Hub | Explorar MakerWorld",Width:1180,Height:820,Center:true,IconId:1}})
  if w==nil{notice("Não foi possível abrir o MakerWorld. Use seu navegador.",16);return};defer w.Destroy();w.Navigate(u.String());w.Run()
+}
+
+
+// Set the initial maximized style before WebView2 first shows its top-level window.
+// A thread-local CBT hook avoids changing other applications or child browser windows.
+func maximizeAtCreation(title string)func(){
+ type startupRect struct{Left,Top,Right,Bottom int32}
+ type startupCreate struct{
+  Params,Instance,Menu,Parent uintptr
+  CY,CX,Y,X int32
+  Style int32
+  Name,Class uintptr
+  ExStyle uint32
+ }
+ type startupCBT struct{Create *startupCreate; InsertAfter uintptr}
+ target,_:=syscall.UTF16FromString(title)
+ next:=user32.NewProc("CallNextHookEx")
+ var hook uintptr
+ cb:=syscall.NewCallback(func(code int32,wp,lp uintptr)uintptr{
+  if code==3&&lp!=0{
+   info:=(*startupCBT)(unsafe.Pointer(lp));c:=info.Create
+   if c!=nil&&c.Parent==0&&c.Name>65535&&c.Style&0x40000000==0{
+    match:=true
+    for i,v:=range target{if *(*uint16)(unsafe.Pointer(c.Name+uintptr(i)*2))!=v{match=false;break}}
+    if match{
+     c.Style|=0x01000000
+     var work startupRect
+     if ok,_,_:=user32.NewProc("SystemParametersInfoW").Call(0x0030,0,uintptr(unsafe.Pointer(&work)),0);ok!=0&&work.Right>work.Left&&work.Bottom>work.Top{
+      c.X=work.Left;c.Y=work.Top;c.CX=work.Right-work.Left;c.CY=work.Bottom-work.Top
+     }
+    }
+   }
+  }
+  result,_,_:=next.Call(hook,uintptr(code),wp,lp);return result
+ })
+ thread,_,_:=syscall.NewLazyDLL("kernel32.dll").NewProc("GetCurrentThreadId").Call()
+ hook,_,_=user32.NewProc("SetWindowsHookExW").Call(5,cb,0,thread)
+ return func(){if hook!=0{user32.NewProc("UnhookWindowsHookEx").Call(hook)}}
 }
