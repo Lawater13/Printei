@@ -2,6 +2,9 @@ package main
 
 import (
  "encoding/json"
+ "encoding/base64"
+ "io"
+ "net/http"
  "errors"
  "net/url"
  "net"
@@ -25,7 +28,7 @@ type makerPaneState struct {
  Sequence uint64
  Action,Query string
 }
-type makerPaneStatus struct { Ready bool; Error,URL string; Loaded bool }
+type makerPaneStatus struct { Ready bool; Error,URL,Photo string; PhotoSequence uint64; Loaded bool }
 func makerWrite(path string,v any)error{
  b,e:=json.Marshal(v);if e!=nil{return e}
  return os.WriteFile(path,b,0600)
@@ -66,6 +69,7 @@ func installMakerPane(w webview2.WebView,root string){
       if status.Ready&&!last.Ready{mu.Lock();ready=true;mu.Unlock();notify("window.printeiMakerInitialized?.()")}
       if status.Error!=""&&status.Error!=last.Error{b,_:=json.Marshal(status.Error);notify("window.printeiMakerInitFailed?.("+string(b)+")")}
       if status.URL!=last.URL&&status.URL!=""{b,_:=json.Marshal(status.URL);notify("window.printeiMakerCurrent?.("+string(b)+")")}
+      if status.PhotoSequence!=last.PhotoSequence&&status.Photo!=""{b,_:=json.Marshal(status.Photo);notify("window.printeiMakerPhoto?.("+string(b)+")")}
       if status.Loaded&&!last.Loaded{notify("window.printeiMakerLoaded?.(true)")}
       last=status
      }
@@ -82,10 +86,20 @@ func installMakerPane(w webview2.WebView,root string){
   if !running{if !show{return nil};return launch()}
   return makerWrite(filepath.Join(dir,"command.json"),state)
  })
+ _=w.Bind("makerPanePhoto",func(raw string)(string,error){
+  u,e:=url.Parse(raw);if e!=nil||!makerPhotoURL(u){return "",errors.New("Imagem fora dos servidores autorizados")}
+  client:=&http.Client{Timeout:20*time.Second,CheckRedirect:func(req *http.Request,via []*http.Request)error{if len(via)>3||!makerPhotoURL(req.URL){return errors.New("Redirecionamento inválido")};return nil}}
+  req,e:=http.NewRequest("GET",u.String(),nil);if e!=nil{return "",e};req.Header.Set("Referer","https://makerworld.com/");req.Header.Set("User-Agent","Mozilla/5.0")
+  resp,e:=client.Do(req);if e!=nil{return "",e};defer resp.Body.Close()
+  if resp.StatusCode!=200{return "",errors.New("Servidor de imagens indisponível")}
+  b,e:=io.ReadAll(io.LimitReader(resp.Body,(12<<20)+1));if e!=nil||len(b)>12<<20{return "",errors.New("Imagem muito grande")}
+  mime:=http.DetectContentType(b);switch mime{case "image/jpeg","image/png","image/webp","image/gif":default:return "",errors.New("Formato de imagem não suportado")}
+  return "data:"+mime+";base64,"+base64.StdEncoding.EncodeToString(b),nil
+ })
  _=w.Bind("makerPaneAction",func(action,query string)error{
   mu.Lock();defer mu.Unlock()
   if !running||!ready{return errors.New("Navegador ainda não iniciado")}
-  switch action{case "search","back","forward","reload":default:return errors.New("Ação inválida")}
+  switch action{case "search","back","forward","reload","photo":default:return errors.New("Ação inválida")}
   if len(query)>500{return errors.New("Pesquisa longa demais")}
   state.Sequence++;state.Action=action;state.Query=query
   return makerWrite(filepath.Join(dir,"command.json"),state)
@@ -122,7 +136,7 @@ func runMakerPane(root,parentArg,dir string){
  }
  p.AddWebResourceRequestedFilter("*",edge.COREWEBVIEW2_WEB_RESOURCE_CONTEXT_ALL)
  p.MessageCallback=func(raw string){
-  if len(raw)>4096{return};u,e:=url.Parse(raw)
+  if len(raw)>4096{return};if strings.HasPrefix(raw,"photo:"){u,e:=url.Parse(strings.TrimPrefix(raw,"photo:"));if e==nil&&makerPhotoURL(u){status.Photo=u.String();status.PhotoSequence++;report()};return};u,e:=url.Parse(raw)
   if e!=nil||u.Scheme!="https"||u.User!=nil||(u.Hostname()!="makerworld.com"&&u.Hostname()!="www.makerworld.com"){return}
   status.URL=u.String();report()
  }
@@ -148,6 +162,7 @@ func runMakerPane(root,parentArg,dir string){
    case "back":p.Eval("history.back()")
    case "forward":p.Eval("history.forward()")
    case "reload":p.Eval("location.reload()")
+   case "photo":p.Eval(`(()=>{if(window.__printeiPhotoPick)return;window.__printeiPhotoPick=true;const old=document.documentElement.style.cursor;document.documentElement.style.cursor="crosshair";function stop(){window.__printeiPhotoPick=false;document.documentElement.style.cursor=old;document.removeEventListener("click",pick,true);document.removeEventListener("keydown",key,true)}function key(e){if(e.key==="Escape")stop()}function pick(e){const img=e.target.closest("img")||e.target.closest("picture")?.querySelector("img");if(!img)return;const src=img.currentSrc||img.src;if(!src||!src.startsWith("https:"))return;e.preventDefault();e.stopImmediatePropagation();stop();window.chrome.webview.postMessage("photo:"+src)}document.addEventListener("click",pick,true);document.addEventListener("keydown",key,true)})()` )
    }
   }
   last=state
@@ -186,4 +201,9 @@ func makerPublicHost(host string)bool{
  if host==domain||strings.HasSuffix(host,"."+domain){return true}
  }
  return false
+}
+
+func makerPhotoURL(u *url.URL)bool{
+ if u==nil||u.Scheme!="https"||u.User!=nil||(u.Port()!=""&&u.Port()!="443"){return false}
+ h:=strings.ToLower(u.Hostname());for _,d:=range []string{"bblmw.com","bblcdn.com","makerworld.com","bambulab.com","makerworldcdn.com","bambulabcdn.com"}{if h==d||strings.HasSuffix(h,"."+d){return true}};return false
 }
