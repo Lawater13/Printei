@@ -172,6 +172,7 @@ func makerSafeResource(u *url.URL)bool{
  if host==""||!strings.Contains(host,".")||strings.HasSuffix(host,".localhost")||strings.HasSuffix(host,".local")||strings.HasSuffix(host,".internal")||strings.HasSuffix(host,".home.arpa"){return false}
  if ip:=net.ParseIP(host);ip!=nil{return false}
  // Prevent requests to local app and private endpoints, including via public DNS aliases.
+ if host=="makerworld.bblmw.com"||host=="public-cdn.bblmw.com"||host=="csm.bblcdn.com"{return true}
  if makerPublicHost(host){return true}
  // Only add verified MakerWorld image/CDN families; keep other hosts blocked.
  for _,domain:=range []string{"makerworldcdn.com","bambulabcdn.com","bambulab.com.cn","bambulab.net","bambu-lab.cn","bblcdn.com","aliyuncs.com","alicdn.com","akamaized.net","cloudflare.net","cloudfront.net","amazonaws.com","amazonaws.com.cn","byteimg.com","ibytedtos.com","volces.com","volccdn.com","qcloud.com","myqcloud.com","imgix.net","cloudinary.com","images.unsplash.com","googleusercontent.com"}{
