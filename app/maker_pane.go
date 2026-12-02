@@ -5,75 +5,162 @@ import (
  "errors"
  "net/url"
  "os"
+ "os/exec"
  "path/filepath"
+ "runtime"
+ "strconv"
  "strings"
+ "sync"
+ "syscall"
+ "time"
+ "unsafe"
  "github.com/jchv/go-webview2"
  "github.com/jchv/go-webview2/pkg/edge"
 )
 
+type makerPaneState struct {
+ Show bool
+ X,Y,Width,Height int
+ Sequence uint64
+ Action,Query string
+}
+type makerPaneStatus struct { Ready bool; Error,URL string; Loaded bool }
+func makerWrite(path string,v any)error{
+ b,e:=json.Marshal(v);if e!=nil{return e}
+ return os.WriteFile(path,b,0600)
+}
+func makerRead(path string,v any)bool{
+ b,e:=os.ReadFile(path);return e==nil&&json.Unmarshal(b,v)==nil
+}
 func installMakerPane(w webview2.WebView,root string){
- var pane *edge.Chromium
- var visible bool
- var creating bool
- _=w.Bind("makerPaneLayout",func(show bool,x,y,width,height int) error {
-  if !show {if pane!=nil&&visible{_ = pane.Hide();visible=false};return nil}
-  if x<0||y<0||width<50||height<50||width>20000||height>20000{return errors.New("Área inválida")}
-  if creating{return nil}
-  if pane==nil {
-   creating=true
-   w.Dispatch(func(){
-   defer func(){creating=false}()
-   err:=func()error{
-   p:=edge.NewChromium()
-   p.DataPath=filepath.Join(root,"Printei-WebView2-Test","MakerWorld")
-   if e:=os.MkdirAll(p.DataPath,0700);e!=nil{return e}
-   if !p.Embed(uintptr(w.Window())){return errors.New("Não foi possível iniciar o navegador")}
-   _=p.Hide()
-   settings,e:=p.GetSettings();if e!=nil{return e}
-   _=settings.PutAreHostObjectsAllowed(false)
-   _=settings.PutAreDevToolsEnabled(false)
-   p.WebResourceRequestedCallback=func(req *edge.ICoreWebView2WebResourceRequest,args *edge.ICoreWebView2WebResourceRequestedEventArgs){
-    raw,e:=req.GetUri();if e!=nil{return};u,e:=url.Parse(raw)
-    if e!=nil||u.Scheme!="https"||!makerPublicHost(u.Hostname()){
-      response,e:=p.Environment().CreateWebResourceResponse([]byte("Blocked"),403,"Forbidden","Content-Type: text/plain")
-      if e==nil{_=args.PutResponse(response)}
+ var mu sync.Mutex
+ var dir string
+ var state makerPaneState
+ var running,ready bool
+ var generation uint64
+ notify:=func(js string){w.Dispatch(func(){w.Eval(js)})}
+ launch:=func()error{
+  if running{return nil}
+  base:=filepath.Join(root,"Printei-WebView2-Test")
+  if e:=os.MkdirAll(base,0700);e!=nil{return e}
+  d,e:=os.MkdirTemp(base,"maker-pane-");if e!=nil{return e}
+  exe,e:=os.Executable();if e!=nil{os.RemoveAll(d);return e}
+  if e=makerWrite(filepath.Join(d,"command.json"),state);e!=nil{os.RemoveAll(d);return e}
+  cmd:=exec.Command(exe,"--maker-pane",strconv.FormatUint(uint64(uintptr(w.Window())),10),d)
+  if e=cmd.Start();e!=nil{os.RemoveAll(d);return e}
+  dir=d;running=true;ready=false;generation++;g:=generation
+  exited:=make(chan error,1);go func(){exited<-cmd.Wait()}()
+  go func(){
+   defer os.RemoveAll(d)
+   timer:=time.NewTicker(200*time.Millisecond);defer timer.Stop()
+   start:=time.Now();var last makerPaneStatus
+   for {
+    select{
+    case <-exited:
+     mu.Lock();if generation==g{running=false;ready=false};mu.Unlock()
+     notify("window.printeiMakerInitFailed?.('Navegador encerrado. Clique em pesquisar para tentar novamente.')");return
+    case <-timer.C:
+     var status makerPaneStatus
+     if makerRead(filepath.Join(d,"status.json"),&status)&&status!=last{
+      if status.Ready&&!last.Ready{mu.Lock();ready=true;mu.Unlock();notify("window.printeiMakerInitialized?.()")}
+      if status.Error!=""&&status.Error!=last.Error{b,_:=json.Marshal(status.Error);notify("window.printeiMakerInitFailed?.("+string(b)+")")}
+      if status.URL!=last.URL&&status.URL!=""{b,_:=json.Marshal(status.URL);notify("window.printeiMakerCurrent?.("+string(b)+")")}
+      if status.Loaded&&!last.Loaded{notify("window.printeiMakerLoaded?.(true)")}
+      last=status
+     }
+     if !last.Ready&&time.Since(start)>25*time.Second{_ = cmd.Process.Kill();continue}
     }
    }
-   p.AddWebResourceRequestedFilter("*",edge.COREWEBVIEW2_WEB_RESOURCE_CONTEXT_ALL)
-   p.MessageCallback=func(raw string){
-    if len(raw)>4096{return};u,e:=url.Parse(raw)
-    if e!=nil||u.Scheme!="https"||u.User!=nil||(u.Hostname()!="makerworld.com"&&u.Hostname()!="www.makerworld.com"){return}
-    b,_:=json.Marshal(u.String());w.Dispatch(func(){w.Eval("window.printeiMakerCurrent?.("+string(b)+")")})
-   }
-   p.Init("(()=>{let last='';function report(){if(location.href!==last){last=location.href;window.chrome.webview.postMessage(last)}}report();setInterval(report,500)})()")
-   p.NavigationCompletedCallback=func(sender *edge.ICoreWebView2,args *edge.ICoreWebView2NavigationCompletedEventArgs){
-    w.Dispatch(func(){w.Eval("window.printeiMakerLoaded?.(true)")})
-   }
-   pane=p;p.Navigate("https://makerworld.com/pt/search/models")
-   return nil
-   }()
-   if err!=nil{b,_:=json.Marshal(err.Error());w.Eval("window.printeiMakerInitFailed?.("+string(b)+")");return}
-   w.Eval("window.printeiMakerInitialized?.()")
-   })
-   return nil
-  }
-  rect,e:=pane.GetController().GetBounds();if e!=nil{return e}
-  rect.Left=int32(x);rect.Top=int32(y);rect.Right=int32(x+width);rect.Bottom=int32(y+height)
-  if e=pane.GetController().PutBounds(*rect);e!=nil{return e}
-  if !visible{if e=pane.Show();e!=nil{return e};visible=true}
+  }()
   return nil
+ }
+ _=w.Bind("makerPaneLayout",func(show bool,x,y,width,height int)error{
+  mu.Lock();defer mu.Unlock()
+  if show&&(x<0||y<0||width<50||height<50||width>20000||height>20000){return errors.New("Área inválida")}
+  state.Show=show;state.X=x;state.Y=y;state.Width=width;state.Height=height
+  if !running{if !show{return nil};return launch()}
+  return makerWrite(filepath.Join(dir,"command.json"),state)
  })
  _=w.Bind("makerPaneAction",func(action,query string)error{
-  if pane==nil{return errors.New("Navegador ainda não iniciado")}
-  switch action{
-  case "search":if len(query)>500{return errors.New("Pesquisa longa demais")};u:=url.URL{Scheme:"https",Host:"makerworld.com",Path:"/pt/search/models"};q:=url.Values{};q.Set("keyword",query);u.RawQuery=q.Encode();pane.Navigate(u.String())
-  case "back":pane.Eval("history.back()")
-  case "forward":pane.Eval("history.forward()")
-  case "reload":pane.Eval("location.reload()")
-  default:return errors.New("Ação inválida")
-  }
-  return nil
+  mu.Lock();defer mu.Unlock()
+  if !running||!ready{return errors.New("Navegador ainda não iniciado")}
+  switch action{case "search","back","forward","reload":default:return errors.New("Ação inválida")}
+  if len(query)>500{return errors.New("Pesquisa longa demais")}
+  state.Sequence++;state.Action=action;state.Query=query
+  return makerWrite(filepath.Join(dir,"command.json"),state)
  })
+}
+
+type makerMsg struct { Hwnd uintptr; Message uint32; WParam,LParam uintptr; Time uint32; X,Y int32; Private uint32 }
+func runMakerPane(root,parentArg,dir string){
+ runtime.LockOSThread();defer runtime.UnlockOSThread()
+ id,e:=strconv.ParseUint(parentArg,10,64);if e!=nil{return};parent:=uintptr(id)
+ base:=filepath.Join(root,"Printei-WebView2-Test")
+ if filepath.Dir(filepath.Clean(dir))!=base||!strings.HasPrefix(filepath.Base(dir),"maker-pane-"){return}
+ statusPath:=filepath.Join(dir,"status.json");status:=makerPaneStatus{}
+ report:=func(){_ = makerWrite(statusPath,status)}
+ failPane:=func(msg string){status.Error=msg;report();time.Sleep(400*time.Millisecond)}
+ isWindow:=user32.NewProc("IsWindow")
+ if n,_,_:=isWindow.Call(parent);n==0{return}
+ class,_:=syscall.UTF16PtrFromString("STATIC")
+ title,_:=syscall.UTF16PtrFromString("")
+ host,_,_:=user32.NewProc("CreateWindowExW").Call(0,uintptr(unsafe.Pointer(class)),uintptr(unsafe.Pointer(title)),0x46000000,0,0,1,1,parent,0,0,0)
+ if host==0{failPane("Não foi possível criar painel nativo.");return}
+ defer user32.NewProc("DestroyWindow").Call(host)
+ p:=edge.NewChromium();p.DataPath=filepath.Join(base,"MakerWorld")
+ if e=os.MkdirAll(p.DataPath,0700);e!=nil{failPane(e.Error());return}
+ if !p.Embed(host){failPane("Não foi possível iniciar WebView2.");return}
+ settings,e:=p.GetSettings();if e!=nil{failPane(e.Error());return}
+ _=settings.PutAreHostObjectsAllowed(false);_=settings.PutAreDevToolsEnabled(false)
+ p.WebResourceRequestedCallback=func(req *edge.ICoreWebView2WebResourceRequest,args *edge.ICoreWebView2WebResourceRequestedEventArgs){
+  raw,e:=req.GetUri();if e!=nil{return};u,e:=url.Parse(raw)
+  if e!=nil||u.Scheme!="https"||!makerPublicHost(u.Hostname()){
+   response,e:=p.Environment().CreateWebResourceResponse([]byte("Blocked"),403,"Forbidden","Content-Type: text/plain")
+   if e==nil{_=args.PutResponse(response)}
+  }
+ }
+ p.AddWebResourceRequestedFilter("*",edge.COREWEBVIEW2_WEB_RESOURCE_CONTEXT_ALL)
+ p.MessageCallback=func(raw string){
+  if len(raw)>4096{return};u,e:=url.Parse(raw)
+  if e!=nil||u.Scheme!="https"||u.User!=nil||(u.Hostname()!="makerworld.com"&&u.Hostname()!="www.makerworld.com"){return}
+  status.URL=u.String();report()
+ }
+ p.Init("(()=>{let last='';function report(){if(location.href!==last){last=location.href;window.chrome.webview.postMessage(last)}}report();setInterval(report,500)})()")
+ p.NavigationCompletedCallback=func(sender *edge.ICoreWebView2,args *edge.ICoreWebView2NavigationCompletedEventArgs){status.Loaded=true;report()}
+ status.Ready=true;report()
+ p.Navigate("https://makerworld.com/pt/search/models")
+ var last makerPaneState
+ showWindow:=user32.NewProc("ShowWindow");position:=user32.NewProc("SetWindowPos")
+ apply:=func(){
+  var state makerPaneState
+  if !makerRead(filepath.Join(dir,"command.json"),&state)||state==last{return}
+  if state.Show&&(state.Width<50||state.Height<50||state.Width>20000||state.Height>20000||state.X<0||state.Y<0){return}
+  if state.Show{
+   position.Call(host,0,uintptr(state.X),uintptr(state.Y),uintptr(state.Width),uintptr(state.Height),0x0010)
+   if rect,e:=p.GetController().GetBounds();e==nil{rect.Left=0;rect.Top=0;rect.Right=int32(state.Width);rect.Bottom=int32(state.Height);_=p.GetController().PutBounds(*rect)}
+   _=p.NotifyParentWindowPositionChanged();_=p.Show();showWindow.Call(host,4)
+  }else{_=p.Hide();showWindow.Call(host,0)}
+  if state.Sequence!=last.Sequence{
+   status.Loaded=false;report()
+   switch state.Action{
+   case "search":u:=url.URL{Scheme:"https",Host:"makerworld.com",Path:"/pt/search/models"};q:=url.Values{};q.Set("keyword",state.Query);u.RawQuery=q.Encode();p.Navigate(u.String())
+   case "back":p.Eval("history.back()")
+   case "forward":p.Eval("history.forward()")
+   case "reload":p.Eval("location.reload()")
+   }
+  }
+  last=state
+ }
+ apply()
+ timer,_,_:=user32.NewProc("SetTimer").Call(0,0,150,0);if timer==0{failPane("Falha no controle do painel.");return}
+ defer user32.NewProc("KillTimer").Call(0,timer)
+ var msg makerMsg
+ get:=user32.NewProc("GetMessageW");translate:=user32.NewProc("TranslateMessage");dispatch:=user32.NewProc("DispatchMessageW")
+ for{
+  n,_,_:=get.Call(uintptr(unsafe.Pointer(&msg)),0,0,0);if int32(n)<=0{return}
+  if msg.Message==0x113&&msg.WParam==timer{if n,_,_:=isWindow.Call(parent);n==0{return};apply();continue}
+  translate.Call(uintptr(unsafe.Pointer(&msg)));dispatch.Call(uintptr(unsafe.Pointer(&msg)))
+ }
 }
 func makerPublicHost(host string)bool{
  host=strings.ToLower(strings.TrimSuffix(host,"."))
