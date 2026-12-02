@@ -5,6 +5,7 @@ import (
  "bytes"
  "encoding/json"
  "errors"
+ "fmt"
  "io"
  "net/http"
  "net/url"
@@ -57,20 +58,46 @@ func makerGeometry(w http.ResponseWriter,r *http.Request){
  var d map[string]any;decode:=json.NewDecoder(io.LimitReader(res.Body,8<<20)).Decode(&d);res.Body.Close()
  if res.StatusCode!=200||decode!=nil{fail(w,errors.New("Modelo indisponível."));return}
  if x,ok:=d["data"].(map[string]any);ok{d=x}
- model:=makerText(d["modelId"]);if !makerModelID.MatchString(model){fail(w,errors.New("Identificador do modelo não disponível."));return}
- res,e=makerRequest(r,"GET","iot-service/api/user/profile/"+in.Profile+"?model_id="+url.QueryEscape(model),nil,token);if e!=nil{fail(w,errors.New("Download indisponível."));return}
- var grant map[string]any;decode=json.NewDecoder(io.LimitReader(res.Body,1<<20)).Decode(&grant);res.Body.Close()
- if res.StatusCode==401||res.StatusCode==403{w.WriteHeader(401);reply(w,map[string]string{"error":"A Bambu não autorizou o download. Confira sua sessão e permissões."});return}
- if res.StatusCode!=200||decode!=nil{fail(w,errors.New("O MakerWorld não liberou o arquivo."));return}
- if x,ok:=grant["data"].(map[string]any);ok{grant=x}
- signed,e:=url.Parse(makerText(grant["url"]));if e!=nil||signed.Scheme!="https"||signed.User!=nil||signed.Port()!=""||!(signed.Hostname()=="bblmw.com"||strings.HasSuffix(signed.Hostname(),".bblmw.com")||signed.Hostname()=="bblcdn.com"||strings.HasSuffix(signed.Hostname(),".bblcdn.com")){fail(w,errors.New("Endereço de download não reconhecido. Use o arquivo 3MF local."));return}
- req,e:=http.NewRequestWithContext(r.Context(),"GET",signed.String(),nil);if e!=nil{fail(w,errors.New("Download inválido."));return}
- res,e=(&http.Client{Timeout:120*time.Second,CheckRedirect:func(*http.Request,[]*http.Request)error{return http.ErrUseLastResponse}}).Do(req);if e!=nil{fail(w,errors.New("Falha no download da geometria."));return};defer res.Body.Close()
- if res.StatusCode!=200{fail(w,errors.New("Arquivo indisponível."));return}
+ model:=makerText(d["modelId"])
+ // Match either identifier used by MakerWorld, but only within the requested design.
+ instances,_:=d["instances"].([]any);instanceID,profileID:="",""
+ numericID:=func(v any)string{if s:=makerText(v);makerID.MatchString(s){return s};if n:=makerNum(v);n>0{return fmt.Sprintf("%.0f",n)};return ""}
+ for _,v:=range instances{if row,ok:=v.(map[string]any);ok{ i,p:=numericID(row["id"]),numericID(row["profileId"]);if in.Profile==i||in.Profile==p{instanceID=i;profileID=p;break}}}
+ if instanceID==""{fail(w,errors.New("O perfil escolhido não consta neste modelo. Atualize os perfis."));return}
  const max=100<<20
- raw,e:=io.ReadAll(io.LimitReader(res.Body,max+1));if e!=nil||len(raw)>max{fail(w,errors.New("Arquivo excede 100 MB ou não pôde ser baixado."));return}
+ paths:=[]string{"design-service/instance/"+instanceID+"/f3mf?type=download"}
+ if profileID==""{profileID=in.Profile}
+ if makerModelID.MatchString(model){paths=append(paths,"iot-service/api/user/profile/"+profileID+"?model_id="+url.QueryEscape(model))}
+ var raw []byte;var diagnostics []string;authFailed:=false
+ for index,path:=range paths{
+  response,err:=makerRequest(r,"GET",path,nil,token);if err!=nil{diagnostics=append(diagnostics,fmt.Sprintf("rota %d: conexão",index+1));continue}
+  status:=response.StatusCode
+  body,err:=io.ReadAll(io.LimitReader(response.Body,max+1));response.Body.Close()
+  if status==401||status==403{authFailed=true}
+  if status!=200||err!=nil||len(body)>max{diagnostics=append(diagnostics,fmt.Sprintf("rota %d: HTTP %d",index+1,status));continue}
+  if len(body)>=4&&bytes.Equal(body[:4],[]byte{'P','K',3,4}){raw=body;break}
+  var grant map[string]any;if json.Unmarshal(body,&grant)!=nil{diagnostics=append(diagnostics,fmt.Sprintf("rota %d: resposta inválida",index+1));continue}
+  if x,ok:=grant["data"].(map[string]any);ok{grant=x}
+  link:=makerText(grant["url"]);if link==""{link=makerText(grant["downloadUrl"])}
+  signed,err:=url.Parse(link)
+  if err!=nil||!makerGeometryDownloadHost(signed){diagnostics=append(diagnostics,fmt.Sprintf("rota %d: URL ausente ou não autorizada",index+1));continue}
+  req,err:=http.NewRequestWithContext(r.Context(),"GET",signed.String(),nil);if err!=nil{continue}
+  download,err:=(&http.Client{Timeout:120*time.Second,CheckRedirect:func(req *http.Request,via []*http.Request)error{if len(via)>3||!makerGeometryDownloadHost(req.URL){return errors.New("Redirecionamento não autorizado")};return nil}}).Do(req)
+  if err!=nil{diagnostics=append(diagnostics,fmt.Sprintf("rota %d: conexão CDN",index+1));continue}
+  body,err=io.ReadAll(io.LimitReader(download.Body,max+1));download.Body.Close()
+  if download.StatusCode!=200||err!=nil||len(body)>max{diagnostics=append(diagnostics,fmt.Sprintf("rota %d: CDN HTTP %d",index+1,download.StatusCode));continue}
+  raw=body;break
+ }
+ if len(raw)==0{msg:="MakerWorld: "+strings.Join(diagnostics,"; ");if authFailed{w.WriteHeader(401);reply(w,map[string]string{"error":msg+". Confira a autorização da conta."});return};fail(w,errors.New(msg));return}
  z,e:=zip.NewReader(bytes.NewReader(raw),int64(len(raw)));if e!=nil{fail(w,errors.New("O download não é um 3MF válido."));return}
  found:=false;for _,f:=range z.File{if strings.HasSuffix(strings.ToLower(f.Name),".model"){found=true;break}}
  if !found{fail(w,errors.New("Arquivo sem geometria 3D."));return}
  w.Header().Set("Content-Type","application/octet-stream");_,_=w.Write(raw)
+}
+
+func makerGeometryDownloadHost(u *url.URL)bool{
+ if u==nil||u.Scheme!="https"||u.User!=nil||u.Port()!=""{return false}
+ h:=strings.ToLower(u.Hostname())
+ for _,domain:=range []string{"bblmw.com","bblcdn.com","makerworldcdn.com","bambulabcdn.com"}{if h==domain||strings.HasSuffix(h,"."+domain){return true}}
+ return false
 }
