@@ -276,6 +276,20 @@
           "price": 6.0
         }
       ]
+    },
+    {
+      "id": "mg8cbc74c8ef3dac4",
+      "name": "Estante organizadora",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "supply",
+          "source": "www.olx.com.br",
+          "url": "https://www.olx.com.br/para-a-sua-casa/estado-am/regiao-de-manaus/manaus/mauazinho",
+          "date": "2026-12-02",
+          "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original."
+        }
+      ]
     }
   ],
   "opportunities": [
@@ -839,6 +853,390 @@
         }
       ],
       "search_volume_label": "500+"
+    },
+    {
+      "topic_key": "eventos musicais",
+      "title": "Turnê Sandy e Junior",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Chaveiros personalizados com logo da dupla",
+        "Suporte para celular temático",
+        "Miniatura decorativa de microfone vintage"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhDUTdVN0pyTlBtRHI2ZHUtYXJ0b19FSzN2Si1Nc1V3RHFtUFoxVTBaWW1NQ1RBRVB2aWtGMjBkZm9TWXYyRGN0aDZGWmhnUDZ1OGNHNlFFc0RicjVDN2N6VHVsX3VFWEdEbDQ4YXRMUUpNLVE1cTNZcEF5LV9wZ1Z6bjdqRk9Nbm05X2pBNllUUQ?oc=5",
+      "source": "news.google.com",
+      "category": "Cultura",
+      "horizon": "sazonal",
+      "relevance": "Alta procura por produtos relacionados ao tema devido ao impacto nostálgico e popularidade dos artistas.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhDUTdVN0pyTlBtRHI2ZHUtYXJ0b19FSzN2Si1Nc1V3RHFtUFoxVTBaWW1NQ1RBRVB2aWtGMjBkZm9TWXYyRGN0aDZGWmhnUDZ1OGNHNlFFc0RicjVDN2N6VHVsX3VFWEdEbDQ4YXRMUUpNLVE1cTNZcEF5LV9wZ1Z6bjdqRk9Nbm05X2pBNllUUQ?oc=5",
+          "source": "news.google.com",
+          "quote": "Sandy e Junior: pré-venda de ingressos reúne 150 mil fãs em fila online"
+        }
+      ],
+      "description": "O anúncio da turnê gerou uma demanda massiva por ingressos, indicando forte engajamento de fãs.",
+      "audience": "Fãs da dupla Sandy e Junior"
+    },
+    {
+      "topic_key": "cultura pop coreana",
+      "title": "Love Korea Day em Manaus",
+      "region": "Manaus",
+      "date": "2026-12-02",
+      "ideas": [
+        "Marcadores de página com estética K-pop",
+        "Suporte de mesa para photo cards",
+        "Enfeites de natal temáticos inspirados em doramas"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2RSWnlrbEU4Mng2Yk5pb0Jwam9GQ1RBUklPUW5pR2QxNDU0YlB6UUpUTEtMYUFId0dyV3QzTmhVQnh5ZG5VcFFYVU1NM25hZzhVdGc1elA4S0oxeXhRczk1MmtZaHppR2VaSjV6bHNtdlg0N0p5Ni1qN0pyczYwY1FOVEp1MG5DNlpyNnF0ZnFCYlZfS1Q2d3JybW9fbVNGQ2lubVJYdTF2ejVBT1UtWg?oc=5",
+      "source": "news.google.com",
+      "category": "Cultura",
+      "horizon": "curta",
+      "relevance": "Nicho específico com forte propensão a consumo de itens colecionáveis e personalizados.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2RSWnlrbEU4Mng2Yk5pb0Jwam9GQ1RBUklPUW5pR2QxNDU0YlB6UUpUTEtMYUFId0dyV3QzTmhVQnh5ZG5VcFFYVU1NM25hZzhVdGc1elA4S0oxeXhRczk1MmtZaHppR2VaSjV6bHNtdlg0N0p5Ni1qN0pyczYwY1FOVEp1MG5DNlpyNnF0ZnFCYlZfS1Q2d3JybW9fbVNGQ2lubVJYdTF2ejVBT1UtWg?oc=5",
+          "source": "news.google.com",
+          "quote": "Love Korea Day retorna a Manaus com edição especial ‘Natal dos Oppas’"
+        }
+      ],
+      "description": "Evento cultural focado na cultura coreana retornando a Manaus com temática natalina.",
+      "audience": "Fãs de K-pop e cultura coreana em Manaus"
+    },
+    {
+      "topic_key": "cinema",
+      "title": "Lançamento The Chosen: Crucificação",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Cruz decorativa de mesa articulada",
+        "Estojo temático para bíblias ou livros",
+        "Suporte de parede para quadros bíblicos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzFaR0J5X2ZBWEZBTWtvLU0wZTFkWWtRTl9xM3YyaUNwd2xVNDVYNTl4NFhtNzBsMEhMeFE0MjlzUjcyY2Q2MWFoZHpmVnpNS3hjRzJGTUdqcEtkMmFudVFManRKWVZkS1NnSXBnZklkd0NrNFVKWmJkaFdTRk9PME1ZVWFSUHRCcUg1R0tJVUJnOF9RS01uYktIVV82MTA4SVdrU3VZRDczR1FLZVE?oc=5",
+      "source": "news.google.com",
+      "category": "Outros",
+      "horizon": "sazonal",
+      "relevance": "Público fiel que valoriza artigos temáticos relacionados à fé e entretenimento.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzFaR0J5X2ZBWEZBTWtvLU0wZTFkWWtRTl9xM3YyaUNwd2xVNDVYNTl4NFhtNzBsMEhMeFE0MjlzUjcyY2Q2MWFoZHpmVnpNS3hjRzJGTUdqcEtkMmFudVFManRKWVZkS1NnSXBnZklkd0NrNFVKWmJkaFdTRk9PME1ZVWFSUHRCcUg1R0tJVUJnOF9RS01uYktIVV82MTA4SVdrU3VZRDczR1FLZVE?oc=5",
+          "source": "news.google.com",
+          "quote": "‘The Chosen: Crucificação’ ganha data de estreia oficial nos cinemas do Brasil"
+        }
+      ],
+      "description": "Série de sucesso religioso finalizando temporada nos cinemas brasileiros.",
+      "audience": "Público cristão e fãs da série"
+    },
+    {
+      "topic_key": "gastronomia",
+      "title": "Festival Chef Urbano",
+      "region": "Manaus",
+      "date": "2026-12-02",
+      "ideas": [
+        "Organizadores de temperos modulares",
+        "Suportes para aventais ou utensílios",
+        "Placas de sinalização decorativas para cozinha"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmRLNTdIY19Ld0NQaFlJd09Td2tUUTFEMmlia3NGbUNsaHFpajlad2FoMzkzQ292XzFxU3hCT0lkazRuT09KVkpwdUk5N0twY2lpdDF5X2wwVEFJZTJ2Skszc09odGJyR0RsRXZVWVhRMVl1OERsUnJXeUtlcG9EemZQUV83VHlyS3RKOGlBc0VsSUxWT3JmQU4wdlROUURwLTQ3a0l4U1JvQ2RZd0ZqeFlYYk45TFdjcFZoU2lSZw?oc=5",
+      "source": "news.google.com",
+      "category": "Eventos",
+      "horizon": "sazonal",
+      "relevance": "O festival estimula a valorização do ambiente doméstico e culinário.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmRLNTdIY19Ld0NQaFlJd09Td2tUUTFEMmlia3NGbUNsaHFpajlad2FoMzkzQ292XzFxU3hCT0lkazRuT09KVkpwdUk5N0twY2lpdDF5X2wwVEFJZTJ2Skszc09odGJyR0RsRXZVWVhRMVl1OERsUnJXeUtlcG9EemZQUV83VHlyS3RKOGlBc0VsSUxWT3JmQU4wdlROUURwLTQ3a0l4U1JvQ2RZd0ZqeFlYYk45TFdjcFZoU2lSZw?oc=5",
+          "source": "news.google.com",
+          "quote": "‘Chef Urbano’: Festival Gastromusical une diferentes culturas e sabores em Manaus"
+        }
+      ],
+      "description": "Evento gastronômico itinerante realizado em Manaus unindo culinária e música.",
+      "audience": "Entusiastas de gastronomia e frequentadores de eventos"
+    },
+    {
+      "topic_key": "tecnologia e moda",
+      "title": "Expansão Óculos 3D",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Expositores de bancada para óculos",
+        "Estojos rígidos protetores personalizados",
+        "Suporte de parede para coleção de armações"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjJkSE4yOHRfWWhPM3FHNXVKX24wdG9wNnpWS2NUZFBpUlNjSWVWRzhJQjBfYk5TTmF6T2tXZk5uQjNLdFk3ZC10dElGUVBWbTJfUkZ6Vy13WFZydFRpajFIZ0EwZVZaOENjY3dKME1YMUhFWWlTaDhpb01iS3R0R3BkLWRKd1F2aWxCcUVOOU1wNzVrd0djQldncnk4bDU0aHZFTkpyMkU1Y090?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "Demonstra a viabilidade da fabricação de acessórios duráveis e customizáveis por FDM.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQjJkSE4yOHRfWWhPM3FHNXVKX24wdG9wNnpWS2NUZFBpUlNjSWVWRzhJQjBfYk5TTmF6T2tXZk5uQjNLdFk3ZC10dElGUVBWbTJfUkZ6Vy13WFZydFRpajFIZ0EwZVZaOENjY3dKME1YMUhFWWlTaDhpb01iS3R0R3BkLWRKd1F2aWxCcUVOOU1wNzVrd0djQldncnk4bDU0aHZFTkpyMkU1Y090?oc=5",
+          "source": "news.google.com",
+          "quote": "Yoface abre loja de óculos impressos em 3D e lança franquia"
+        }
+      ],
+      "description": "Crescimento da aplicação de impressão 3D no setor de acessórios de moda.",
+      "audience": "Consumidores de moda e tecnologia"
+    },
+    {
+      "topic_key": "consumo de beleza",
+      "title": "Tendência de Skincare e Maquiagem",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Organizador de pincéis modular",
+        "Suporte de mesa para batons",
+        "Espelho de bancada com nichos",
+        "Pote para pads de algodão reutilizáveis",
+        "Suporte vertical para paletas de sombras"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://blog.arcosscale.com.br/top-15-produtos-de-beleza-para-vender-na-shopee",
+      "source": "blog.arcosscale.com.br",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "Produtos de organização doméstica facilitam a rotina de uso e armazenamento de itens de beleza.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://blog.arcosscale.com.br/top-15-produtos-de-beleza-para-vender-na-shopee",
+          "source": "blog.arcosscale.com.br",
+          "quote": "Itens de skincare, como limpadores faciais e patches para acne, também têm uma demanda extremamente alta e consistente na plataforma."
+        }
+      ],
+      "description": "Crescente demanda por organização e praticidade na rotina de cuidados pessoais em marketplaces.",
+      "audience": "Consumidores de cosméticos e entusiastas de skincare"
+    },
+    {
+      "topic_key": "mercado pet",
+      "title": "Crescimento de produtos Pet",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Comedouro elevado para cães",
+        "Suporte organizador de coleiras",
+        "Brinquedo recheável de silicone (tipo Kong)",
+        "Escada modular para pequenos pets"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://academia.nubimetrics.com/pt/pet-shop",
+      "source": "academia.nubimetrics.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Alta rotatividade e necessidade recorrente de acessórios pelos tutores.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://academia.nubimetrics.com/pt/pet-shop",
+          "source": "academia.nubimetrics.com",
+          "quote": "Os tapetes higiênicos são, atualmente, o produto mais popular na categoria, liderando o ranking de vendas após subir 1500 posições nestas últimas semanas."
+        }
+      ],
+      "description": "O setor pet registra alta demanda por acessórios de higiene e bem-estar no mercado digital brasileiro.",
+      "audience": "Tutores de pets em geral"
+    },
+    {
+      "topic_key": "brindes corporativos",
+      "title": "Demanda por brindes personalizados",
+      "region": "Manaus",
+      "date": "2026-12-02",
+      "ideas": [
+        "Chaveiro temático da região",
+        "Suporte de celular para mesa",
+        "Placa identificadora de mesa"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://zenbrindes.com.br/brindes-brasil/brindes-manaus",
+      "source": "zenbrindes.com.br",
+      "category": "Eventos",
+      "horizon": "contínua",
+      "relevance": "Oportunidade de fabricação local rápida para pequenos lotes promocionais.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://zenbrindes.com.br/brindes-brasil/brindes-manaus",
+          "source": "zenbrindes.com.br",
+          "quote": "Brindes personalizados em Manaus: destaque sua marca na Zona Franca e eventos culturais com produtos inovadores"
+        }
+      ],
+      "description": "Mercado aquecido em Manaus por brindes personalizados para eventos e ações promocionais.",
+      "audience": "Empresas e organizadores de eventos"
+    },
+    {
+      "topic_key": "cultura geek e inovacao",
+      "title": "Expo Manaus Conecta",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Chaveiros temáticos",
+        "Suportes para fones de ouvido",
+        "Displays para bonecos",
+        "Cases para cartões de jogos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://redeondadigital.com.br/entretenimento/fim-de-semana-tem-show-nacional-k-pop-cultura-geek-gastronomia-e-o-melhor-da-noite-amazonense",
+      "source": "redeondadigital.com.br",
+      "category": "Games",
+      "horizon": "curta",
+      "relevance": "Potencial para itens colecionáveis e acessórios gamer.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://redeondadigital.com.br/entretenimento/fim-de-semana-tem-show-nacional-k-pop-cultura-geek-gastronomia-e-o-melhor-da-noite-amazonense",
+          "source": "redeondadigital.com.br",
+          "quote": "A feira gratuita se consolida como o maior ecossistema de inovação, empreendedorismo e cultura geek da região Norte."
+        }
+      ],
+      "description": "Evento focado em inovação, empreendedorismo e cultura geek em Manaus.",
+      "audience": "Público gamer e entusiastas de tecnologia"
+    },
+    {
+      "topic_key": "brinquedos nostalgicos",
+      "title": "Nostalgia Retrô Anos 70",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Pião de encaixe modular",
+        "Miniatura de carrinho clássico estilo anos 70",
+        "Quebra-cabeça geométrico de mesa",
+        "Fliperama de mesa (mini arcade) simplificado",
+        "Vai-e-vem (brinquedo de corda) estilizado"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://exame.com/pop/21-tendencias-que-devem-orientar-a-cultura-e-os-estilos-em-2026-segundo-o-pinterest",
+      "source": "exame.com",
+      "category": "Cultura",
+      "horizon": "contínua",
+      "relevance": "Alta demanda por produtos que evocam memória afetiva, fabricáveis facilmente em impressoras FDM.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://exame.com/pop/21-tendencias-que-devem-orientar-a-cultura-e-os-estilos-em-2026-segundo-o-pinterest",
+          "source": "exame.com",
+          "quote": "brinquedos dos anos 1970: +125%"
+        }
+      ],
+      "description": "Crescente busca por itens que remetem à infância das décadas passadas, priorizando o valor afetivo.",
+      "audience": "Millennials e pais que buscam presentear com itens nostálgicos."
+    },
+    {
+      "topic_key": "organizacao de estudo e trabalho",
+      "title": "Foco Pessoal e Produtividade",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Planner modular de mesa",
+        "Organizador de cabos para estação de trabalho",
+        "Suporte para notas adesivas (post-its)",
+        "Base para notebook ergonômica",
+        "Caixa organizadora de itens de escrita"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://divulgamaisbrasil.com/tendencias-tiktok-2026-16",
+      "source": "divulgamaisbrasil.com",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "Produtos funcionais de alta rotatividade que resolvem problemas reais de organização.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://divulgamaisbrasil.com/tendencias-tiktok-2026-16",
+          "source": "divulgamaisbrasil.com",
+          "quote": "aumento de 648 mil postagens sobre foco pessoal, como hábitos de estudo e metas de saúde"
+        }
+      ],
+      "description": "A busca por produtividade e hábitos de estudo gerou uma demanda massiva por ferramentas de organização física.",
+      "audience": "Estudantes e profissionais em home office."
+    },
+    {
+      "topic_key": "decoracao personalizada",
+      "title": "Artesanato e Esculturas Criativas",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Esculturas abstratas modulares",
+        "Busto decorativo minimalista",
+        "Suporte decorativo para headfone",
+        "Vaso de parede modular para plantas",
+        "Suporte para joias e acessórios"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://internetpasoapaso.com/pt/melhores-memes-do-tiktok",
+      "source": "internetpasoapaso.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Permite diferenciação através de design próprio e customização estética na FDM.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://internetpasoapaso.com/pt/melhores-memes-do-tiktok",
+          "source": "internetpasoapaso.com",
+          "quote": "fazendo esculturas e muitas outras obras que demonstram as incríveis habilidades de quem pratica esse tipo de artesanato"
+        }
+      ],
+      "description": "O artesanato manual ganhou força como forma de expressão individual nas redes sociais.",
+      "audience": "Entusiastas de decoração e criadores de conteúdo."
+    },
+    {
+      "topic_key": "produtos baseados em cultura pop",
+      "title": "Cultura de Memes",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [
+        "Porta-canetas com formato de meme popular",
+        "Chaveiro temático com gírias virais",
+        "Suporte para foto com design de rede social",
+        "Ímãs de geladeira baseados em reações de memes",
+        "Mini displays de mesa com frases virais"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://olavosampaio.com.br/tendencias-virais-nas-redes-sociais-memes-cultura-pop-e-movimentos-online-no-brasil",
+      "source": "olavosampaio.com.br",
+      "category": "Cultura",
+      "horizon": "curta",
+      "relevance": "O alto engajamento em memes torna produtos físicos baseados neles altamente virais e atraentes.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://olavosampaio.com.br/tendencias-virais-nas-redes-sociais-memes-cultura-pop-e-movimentos-online-no-brasil",
+          "source": "olavosampaio.com.br",
+          "quote": "Memes, hashtags e movimentos culturais dominam as conversas diárias"
+        }
+      ],
+      "description": "Memes como linguagem social brasileira que impulsionam o interesse por produtos divertidos e compartilháveis.",
+      "audience": "Público jovem ativo em redes sociais."
+    },
+    {
+      "topic_key": "draft5",
+      "title": "draft5",
+      "region": "Brasil",
+      "date": "2026-12-02",
+      "ideas": [],
+      "category": "Outros",
+      "horizon": "desconhecida",
+      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
+      "source": "Google Trends",
+      "url": "https://trends.google.com/trending/rss?geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://trends.google.com/trending/rss?geo=BR",
+          "source": "Google Trends",
+          "traffic": "100+"
+        }
+      ],
+      "search_volume_label": "100+"
     },
     {
       "topic_key": "games",
@@ -1527,10 +1925,10 @@
   ],
   "coverage": {
     "queries_planned": 16,
-    "indexed_results": 509,
-    "rss_results": 204,
+    "indexed_results": 498,
+    "rss_results": 200,
     "rss_feeds_ok": 7,
-    "new_evidence": 2,
+    "new_evidence": 1,
     "niches": [
       "expositores comércio restaurantes",
       "cosméticos maquiagem salão",
