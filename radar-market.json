@@ -902,6 +902,27 @@
       "search_volume_label": "200+"
     },
     {
+      "topic_key": "al jazira x al ain",
+      "title": "al-jazira x al ain",
+      "region": "Brasil",
+      "date": "2026-12-03",
+      "ideas": [],
+      "category": "Outros",
+      "horizon": "desconhecida",
+      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
+      "source": "Google Trends",
+      "url": "https://trends.google.com/trending/rss?geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://trends.google.com/trending/rss?geo=BR",
+          "source": "Google Trends",
+          "traffic": "200+"
+        }
+      ],
+      "search_volume_label": "200+"
+    },
+    {
       "topic_key": "decoracao sustentavel",
       "title": "Decoração Sustentável de Natal",
       "region": "Brasil",
@@ -2427,10 +2448,10 @@
   ],
   "coverage": {
     "queries_planned": 16,
-    "indexed_results": 488,
-    "rss_results": 194,
+    "indexed_results": 483,
+    "rss_results": 197,
     "rss_feeds_ok": 7,
-    "new_evidence": 2,
+    "new_evidence": 0,
     "niches": [
       "escritório papelaria",
       "ferramentas gabaritos oficina",
