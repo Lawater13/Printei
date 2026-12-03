@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "products": [
     {
       "id": "mps5",
@@ -288,6 +288,36 @@
           "url": "https://www.olx.com.br/para-a-sua-casa/estado-am/regiao-de-manaus/manaus/mauazinho",
           "date": "2026-12-02",
           "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original."
+        }
+      ]
+    },
+    {
+      "id": "mgc54b3da645ddbab",
+      "name": "Suporte para violão",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "offer",
+          "source": "www.olx.com.br",
+          "url": "https://www.olx.com.br/instrumentos-musicais/baterias-e-pratos/estado-am/regiao-de-manaus/manaus/cidade-nova",
+          "date": "2026-12-03",
+          "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original.",
+          "price": 30.0
+        }
+      ]
+    },
+    {
+      "id": "mg27ce14129545a23",
+      "name": "Pedestal para partitura",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "offer",
+          "source": "www.olx.com.br",
+          "url": "https://www.olx.com.br/instrumentos-musicais/acessorios/estado-am/regiao-de-manaus/manaus/sao-jorge",
+          "date": "2026-12-03",
+          "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original.",
+          "price": 50.0
         }
       ]
     }
@@ -821,6 +851,55 @@
           "quote": "56% dos entrevistados pretendem se presentear"
         }
       ]
+    },
+    {
+      "topic_key": "instrumentos musicais",
+      "title": "Crescimento de mercado para iniciantes em música",
+      "region": "Brasil",
+      "date": "2026-12-03",
+      "ideas": [
+        "Suporte de parede para violão",
+        "Adaptador de palhetas para microfone",
+        "Bloco de notas para escalas musicais (impresso/modular)",
+        "Organizador de cabos para pedalboard"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.hubempreendedor.com.br/calculadora-mercadolivre/instrumentos-musicais",
+      "source": "www.hubempreendedor.com.br",
+      "category": "Cultura",
+      "horizon": "contínua",
+      "relevance": "O mercado de entrada é constante, permitindo a venda de acessórios de apoio fabricados em FDM.",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.hubempreendedor.com.br/calculadora-mercadolivre/instrumentos-musicais",
+          "source": "www.hubempreendedor.com.br",
+          "quote": "Violão iniciante (R$ 150–350) é o instrumento mais vendido — enorme mercado de iniciantes."
+        }
+      ],
+      "description": "Alta demanda por instrumentos de entrada e acessórios que facilitam o aprendizado e a organização de equipamentos de música.",
+      "audience": "Músicos iniciantes e estudantes de música"
+    },
+    {
+      "topic_key": "jogo aberto",
+      "title": "jogo aberto",
+      "region": "Brasil",
+      "date": "2026-12-03",
+      "ideas": [],
+      "category": "Outros",
+      "horizon": "desconhecida",
+      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
+      "source": "Google Trends",
+      "url": "https://trends.google.com/trending/rss?geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://trends.google.com/trending/rss?geo=BR",
+          "source": "Google Trends",
+          "traffic": "200+"
+        }
+      ],
+      "search_volume_label": "200+"
     },
     {
       "topic_key": "decoracao sustentavel",
@@ -2348,17 +2427,17 @@
   ],
   "coverage": {
     "queries_planned": 16,
-    "indexed_results": 498,
-    "rss_results": 200,
+    "indexed_results": 488,
+    "rss_results": 194,
     "rss_feeds_ok": 7,
-    "new_evidence": 1,
+    "new_evidence": 2,
     "niches": [
-      "expositores comércio restaurantes",
-      "cosméticos maquiagem salão",
-      "jardinagem vasos irrigação",
-      "pets acessórios não alimentares",
-      "festas brindes personalizados"
+      "escritório papelaria",
+      "ferramentas gabaritos oficina",
+      "artesanato costura moldes",
+      "fotografia acessórios",
+      "instrumentos musicais acessórios"
     ],
-    "date": "2026-12-02"
+    "date": "2026-12-03"
   }
 }
