@@ -273,7 +273,7 @@
           "url": "https://www.olx.com.br/festas-e-casamentos/lembrancinhas-e-brindes/estado-am/regiao-de-manaus/manaus",
           "date": "2026-12-02",
           "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original.",
-          "price": 6.0
+          "price": 6
         }
       ]
     },
@@ -294,48 +294,533 @@
   ],
   "opportunities": [
     {
-      "id": "natalmanaus2026",
-      "title": "Natal e programação cultural de Manaus",
-      "region": "Manaus",
-      "date": "2026-12-25",
-      "observed": "2026-11-30",
-      "source": "Prefeitura de Manaus",
-      "url": "https://www.manaus.am.gov.br/semcom/programacao-especial-do-um-sonho-magico-de-natal/",
-      "ideas": [
-        "Enfeites personalizados com nomes",
-        "Porta-retratos natalinos",
-        "Miniaturas decorativas originais",
-        "Brindes para feiras e empresas"
-      ],
-      "note": "Programação municipal de novembro a dezembro confirmada; hipótese sazonal, não volume de compras.",
-      "action": "Testar catálogo personalizado e encomendas com prazo."
-    },
-    {
       "topic_key": "feiras de artesanato",
-      "title": "Feira Encantada de Natal 2026",
+      "title": "Feira Encantada de Natal",
       "region": "Manaus",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "ideas": [
+        "Porta-PIX",
+        "Expositor modular",
         "Enfeites de árvore personalizados",
         "Presépios modulares em escala",
-        "Suportes para doces temáticos"
+        "Suportes para doces temáticos",
+        "Porta-PIX natalino",
+        "Enfeites autorais",
+        "Expositores de balcão"
       ],
       "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlNSQ25Tbk5LZWthLTU2QS00azc0dEZrUWhGX2xvMlVmUlIzR01RaXZsZEpXc2xBMmotQlJJUXJkVmtCdmRoT0RlM3FCZkhoUHY5NkxsNTFNSVplMTdzXzVHWkx1YjE4Q1N5N0Y5OGlwRXdDMlFxQklPMlBYX3VRaHZEQXhyRjVqZVFraC1QT3hsQ2FXcGJmNVhRYTFYb0FfWC1EdURUdGotUEh0aXBuV1pUeVhLdHU1TlhsMVBuWUROY1hUeWhfVVdFV3E?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Oportunidade para criadores imprimirem itens de decoração exclusivos e brindes temáticos com alta demanda.",
+      "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
+      "source": "Prefeitura de Manaus",
+      "category": "Comércio",
+      "horizon": "Até janeiro; hipótese de prospecção",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
       "observations": [
         {
           "date": "2026-12-02",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlNSQ25Tbk5LZWthLTU2QS00azc0dEZrUWhGX2xvMlVmUlIzR01RaXZsZEpXc2xBMmotQlJJUXJkVmtCdmRoT0RlM3FCZkhoUHY5NkxsNTFNSVplMTdzXzVHWkx1YjE4Q1N5N0Y5OGlwRXdDMlFxQklPMlBYX3VRaHZEQXhyRjVqZVFraC1QT3hsQ2FXcGJmNVhRYTFYb0FfWC1EdURUdGotUEh0aXBuV1pUeVhLdHU1TlhsMVBuWUROY1hUeWhfVVdFV3E?oc=5",
           "source": "news.google.com",
           "quote": "Prefeitura de Manaus capacita mais de 80 empreendedores para a ‘Feira Encantada de Natal 2026’"
+        },
+        {
+          "date": "2026-11-30",
+          "source": "manaus.am.gov.br",
+          "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/"
+        },
+        {
+          "date": "2026-12-03",
+          "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
+          "source": "Prefeitura de Manaus",
+          "quote": "Complexo turístico Ponta Negra – 3/12/2026 a 13/1/2027"
         }
       ],
       "description": "Evento de capacitação e venda de produtos artesanais organizado pela prefeitura local para o período natalino.",
       "audience": "Turistas e moradores de Manaus"
+    },
+    {
+      "title": "Mostra pedagógica de dança",
+      "topic_key": "mostra de dança",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-03",
+      "ideas": [
+        "Porta-medalhas",
+        "Chaveiro de dança autoral"
+      ],
+      "horizon": "Imediato",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "Agenda Cultural de Manaus",
+      "url": "https://www.agendaculturaldemanaus.com.br/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "MOSTRA PEDAGÓGICA DE DANÇA"
+        }
+      ]
+    },
+    {
+      "title": "Exposição de arte Tukano",
+      "topic_key": "arte tukano",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-03",
+      "ideas": [
+        "Suporte neutro para obras",
+        "Porta-etiquetas de exposição"
+      ],
+      "horizon": "Dezembro; sem copiar grafismos indígenas",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "Agenda Cultural de Manaus",
+      "url": "https://www.agendaculturaldemanaus.com.br/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "OS TRAÇOS COSMOLÓGICOS ETNIA TUKANO"
+        }
+      ]
+    },
+    {
+      "title": "Curta regional O que vamos comer hoje?",
+      "topic_key": "cinema regional",
+      "region": "Manaus",
+      "category": "Cinema",
+      "date": "2026-12-03",
+      "ideas": [
+        "Suporte de celular para filmagem",
+        "Organizador de cartões SD"
+      ],
+      "horizon": "Imediato",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "Agenda Cultural de Manaus",
+      "url": "https://www.agendaculturaldemanaus.com.br/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "O QUE VAMOS COMER HOJE?"
+        }
+      ]
+    },
+    {
+      "title": "Circuito Sankofa de Capoeira",
+      "topic_key": "capoeira sankofa",
+      "region": "Manaus",
+      "category": "Esporte",
+      "date": "2026-12-03",
+      "ideas": [
+        "Porta-medalhas",
+        "Chaveiro esportivo autoral"
+      ],
+      "horizon": "Até 5/12",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "Agenda Cultural de Manaus",
+      "url": "https://www.agendaculturaldemanaus.com.br/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "CIRCUITO SANKOFA DE CAPOEIRA"
+        }
+      ]
+    },
+    {
+      "title": "Amazonas na final da Taça das Favelas",
+      "topic_key": "taça das favelas",
+      "region": "Manaus",
+      "category": "Esporte",
+      "date": "2026-12-03",
+      "ideas": [
+        "Expositor de medalhas",
+        "Mini troféu genérico"
+      ],
+      "horizon": "Até 5/12",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "Agenda Cultural de Manaus",
+      "url": "https://www.agendaculturaldemanaus.com.br/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "FINAL TAÇA DAS FAVELAS: AMAZONAS X PARANÁ"
+        }
+      ]
+    },
+    {
+      "title": "O Mundo Encantado do Natal",
+      "topic_key": "musical natalino",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-03",
+      "ideas": [
+        "Enfeite musical autoral",
+        "Porta-foto"
+      ],
+      "horizon": "Até 5/12",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "Agenda Cultural de Manaus",
+      "url": "https://www.agendaculturaldemanaus.com.br/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "O MUNDO ENCANTADO DO NATAL"
+        }
+      ]
+    },
+    {
+      "title": "O Som da Magia na Ponta Negra",
+      "topic_key": "show som da magia",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-03",
+      "ideas": [
+        "Enfeites de notas musicais",
+        "Porta-foto"
+      ],
+      "horizon": "Até 19/12",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "Prefeitura de Manaus",
+      "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/",
+          "source": "Prefeitura de Manaus",
+          "quote": "Show “O Som da Magia”"
+        }
+      ]
+    },
+    {
+      "title": "Marvel Day na CCXP",
+      "topic_key": "marvel day",
+      "region": "Brasil",
+      "category": "Cultura pop",
+      "date": "2026-12-03",
+      "ideas": [
+        "Base universal de colecionáveis",
+        "Suporte de quadrinhos"
+      ],
+      "horizon": "Até 6/12",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "CCXP",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP",
+          "quote": "Vingadores: Ultimato Encore"
+        }
+      ]
+    },
+    {
+      "title": "Painel Vingadores Doutor Destino",
+      "topic_key": "vingadores doutor destino",
+      "region": "Brasil",
+      "category": "Cinema",
+      "date": "2026-12-03",
+      "ideas": [
+        "Expositor universal",
+        "Base modular"
+      ],
+      "horizon": "Curto prazo",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "CCXP",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP",
+          "quote": "VINGADORES – DOUTOR DESTINO"
+        }
+      ]
+    },
+    {
+      "title": "Mangás de Inio Asano",
+      "topic_key": "in io asano",
+      "region": "Brasil",
+      "category": "Mangá",
+      "date": "2026-12-03",
+      "ideas": [
+        "Suporte de mangás",
+        "Marcador autoral"
+      ],
+      "horizon": "Curto prazo",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "CCXP",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP",
+          "quote": "Banzai JBC - Novidades e um Encontro com Inio Asano"
+        }
+      ]
+    },
+    {
+      "title": "Tolkien e Silmarillion",
+      "topic_key": "tolkien",
+      "region": "Brasil",
+      "category": "Literatura",
+      "date": "2026-12-03",
+      "ideas": [
+        "Aparador modular de livros",
+        "Marcador medieval autoral"
+      ],
+      "horizon": "Dezembro",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "CCXP",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP",
+          "quote": "Celebre os 50 anos de O Silmarillion"
+        }
+      ]
+    },
+    {
+      "title": "LitRPG na CCXP",
+      "topic_key": "litrpg",
+      "region": "Brasil",
+      "category": "Literatura",
+      "date": "2026-12-03",
+      "ideas": [
+        "Bandeja de dados",
+        "Organizador de fichas"
+      ],
+      "horizon": "Curto prazo",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "CCXP",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP",
+          "quote": "Saga Dungeon Crawler Carl"
+        }
+      ]
+    },
+    {
+      "title": "Fluxo W7M na CCXP",
+      "topic_key": "fluxo w7m",
+      "region": "Brasil",
+      "category": "Esports",
+      "date": "2026-12-03",
+      "ideas": [
+        "Suporte de headset",
+        "Organizador de controles"
+      ],
+      "horizon": "Até 6/12",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "LiveMarketing",
+      "url": "https://livemarketing.com.br/banco-do-brasil-e-fluxo-w7m-tem-experiencias-e-desafios-na-ccxp26",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://livemarketing.com.br/banco-do-brasil-e-fluxo-w7m-tem-experiencias-e-desafios-na-ccxp26",
+          "source": "LiveMarketing",
+          "quote": "Estande reúne tabuleiros gigantes"
+        }
+      ]
+    },
+    {
+      "title": "Zelda Ocarina of Time na CCXP",
+      "topic_key": "zelda",
+      "region": "Brasil",
+      "category": "Games",
+      "date": "2026-12-03",
+      "ideas": [
+        "Suporte universal de controle",
+        "Expositor de cartuchos"
+      ],
+      "horizon": "Até 6/12",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "Guaira News",
+      "url": "https://www.guairanews.com/2026/11/30/zelda-ocarina-of-time-nintendo-ccxp26/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.guairanews.com/2026/11/30/zelda-ocarina-of-time-nintendo-ccxp26/",
+          "source": "Guaira News",
+          "quote": "Zelda: Ocarina of Time será destaque"
+        }
+      ]
+    },
+    {
+      "title": "Cards Topps na CCXP",
+      "topic_key": "cards colecionáveis",
+      "region": "Brasil",
+      "category": "Colecionáveis",
+      "date": "2026-12-03",
+      "ideas": [
+        "Expositor de cards",
+        "Separadores de coleção"
+      ],
+      "horizon": "Curto prazo",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "NãoSeiNada",
+      "url": "https://naoseinada.com.br/2026/12/01/topps-estreia-na-ccxp26-com-cards-de-disney-marvel-star-wars-e-experiencias-para-colecionadores/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://naoseinada.com.br/2026/12/01/topps-estreia-na-ccxp26-com-cards-de-disney-marvel-star-wars-e-experiencias-para-colecionadores/",
+          "source": "NãoSeiNada",
+          "quote": "experiências para colecionadores"
+        }
+      ]
+    },
+    {
+      "title": "One Piece Grand Showcase",
+      "topic_key": "one piece",
+      "region": "Brasil",
+      "category": "Anime",
+      "date": "2026-12-03",
+      "ideas": [
+        "Base universal de figuras",
+        "Expositor escalonado"
+      ],
+      "horizon": "Até 6/12",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "LiveMarketing",
+      "url": "https://livemarketing.com.br/one-piece-grand-showcase-toei-animation-ccxp26",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://livemarketing.com.br/one-piece-grand-showcase-toei-animation-ccxp26",
+          "source": "LiveMarketing",
+          "quote": "One Piece na CCXP26"
+        }
+      ]
+    },
+    {
+      "title": "Harry Potter em ação comercial na CCXP",
+      "topic_key": "harry potter",
+      "region": "Brasil",
+      "category": "Cultura pop",
+      "date": "2026-12-03",
+      "ideas": [
+        "Marcador de fantasia autoral",
+        "Suporte de livros"
+      ],
+      "horizon": "Até 6/12",
+      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
+      "source": "JWave",
+      "url": "https://www.jwave.com.br/2026/12/ccxp26-krispy-kreme-festival-donuts-harry-potter/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://www.jwave.com.br/2026/12/ccxp26-krispy-kreme-festival-donuts-harry-potter/",
+          "source": "JWave",
+          "quote": "coleção de donuts inspirada no universo de Harry Potter"
+        }
+      ]
+    },
+    {
+      "topic_key": "natal",
+      "title": "Compras de Natal",
+      "region": "Brasil",
+      "date": "2026-12-03",
+      "ideas": [
+        "Enfeites com nomes",
+        "Organizadores de jogos",
+        "Enfeites de árvore natalina impressos em PLA",
+        "Miniaturas de renas e ursos para desktop",
+        "Cortadores de biscoito temáticos de Natal"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://site.cndl.org.br/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-estimam-cndl-spc-brasil/",
+      "source": "CNDL/SPC Brasil",
+      "category": "Sazonal",
+      "horizon": "Até 25/12",
+      "relevance": "Pesquisa de intenção de compra da categoria; não comprova vendas de impressão 3D.",
+      "observations": [
+        {
+          "date": "2026-12-01",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMF9uNlhvMUkyX2VoWkFCdE9PSVVQY2xDbllONk1LR0ViUlFjXzgteVRtdzA4amVlLUVuY0dmN1FpeWxKUkJZeE42YjhKWHJ3MkZ3VUhsbUNNaDVsM1ZxTUJEZHlaZTlCRTV0TTg4bHFsSGRBQ1hkcHFlUWI4VnBQX0tTOVNydE1sWE9DTno0elY4bEJWWE9QX3FTVVR6a3dCZjhLN05paHpTMlR6YTNiYkNSNkZSMlFpM0RkZ3BxQzZjLUtyT0JEX1RONkFHWjJsUmYxeGpHS1M2U1h6T2xRSW5BcnR0SlpyRF85RjFmMGxrT2RjeGlJZFRqUEg?oc=5",
+          "source": "news.google.com",
+          "quote": "Decoração de Natal em SP: prefeitura aluga urso cenográfico por R$ 55 mil e seis árvores natalinas por R$ 70 mil"
+        },
+        {
+          "date": "2026-12-03",
+          "url": "https://site.cndl.org.br/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-estimam-cndl-spc-brasil/",
+          "source": "CNDL/SPC Brasil",
+          "quote": "brinquedos, jogos e videogames (35%)"
+        }
+      ],
+      "description": "O alto custo de decorações natalinas em São Paulo gerou debates, evidenciando o interesse público em itens decorativos.",
+      "audience": "Famílias e entusiastas de decoração"
+    },
+    {
+      "topic_key": "consumo de beleza",
+      "title": "Cosméticos nas compras de Natal",
+      "region": "Brasil",
+      "date": "2026-12-03",
+      "ideas": [
+        "Expositor de batons",
+        "Organizador modular",
+        "Organizador de pincéis modular",
+        "Suporte de mesa para batons",
+        "Espelho de bancada com nichos",
+        "Pote para pads de algodão reutilizáveis",
+        "Suporte vertical para paletas de sombras"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://site.cndl.org.br/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-estimam-cndl-spc-brasil/",
+      "source": "CNDL/SPC Brasil",
+      "category": "Beleza",
+      "horizon": "Até 25/12",
+      "relevance": "Pesquisa de intenção de compra da categoria; não comprova vendas de impressão 3D.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://blog.arcosscale.com.br/top-15-produtos-de-beleza-para-vender-na-shopee",
+          "source": "blog.arcosscale.com.br",
+          "quote": "Itens de skincare, como limpadores faciais e patches para acne, também têm uma demanda extremamente alta e consistente na plataforma."
+        },
+        {
+          "date": "2026-12-03",
+          "url": "https://site.cndl.org.br/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-estimam-cndl-spc-brasil/",
+          "source": "CNDL/SPC Brasil",
+          "quote": "perfumes e cosméticos (15%)"
+        }
+      ],
+      "description": "Crescente demanda por organização e praticidade na rotina de cuidados pessoais em marketplaces.",
+      "audience": "Consumidores de cosméticos e entusiastas de skincare"
+    },
+    {
+      "title": "Autopresente de Natal",
+      "topic_key": "autopresente",
+      "region": "Brasil",
+      "category": "Consumo",
+      "date": "2026-12-03",
+      "ideas": [
+        "Organizador de mesa personalizado",
+        "Suporte de celular"
+      ],
+      "horizon": "Até 25/12",
+      "relevance": "Pesquisa de intenção de compra da categoria; não comprova vendas de impressão 3D.",
+      "source": "CNDL/SPC Brasil",
+      "url": "https://site.cndl.org.br/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-estimam-cndl-spc-brasil/",
+      "observations": [
+        {
+          "date": "2026-12-03",
+          "url": "https://site.cndl.org.br/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-estimam-cndl-spc-brasil/",
+          "source": "CNDL/SPC Brasil",
+          "quote": "56% dos entrevistados pretendem se presentear"
+        }
+      ]
     },
     {
       "topic_key": "decoracao sustentavel",
@@ -990,35 +1475,6 @@
       "audience": "Consumidores de moda e tecnologia"
     },
     {
-      "topic_key": "consumo de beleza",
-      "title": "Tendência de Skincare e Maquiagem",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Organizador de pincéis modular",
-        "Suporte de mesa para batons",
-        "Espelho de bancada com nichos",
-        "Pote para pads de algodão reutilizáveis",
-        "Suporte vertical para paletas de sombras"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://blog.arcosscale.com.br/top-15-produtos-de-beleza-para-vender-na-shopee",
-      "source": "blog.arcosscale.com.br",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Produtos de organização doméstica facilitam a rotina de uso e armazenamento de itens de beleza.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://blog.arcosscale.com.br/top-15-produtos-de-beleza-para-vender-na-shopee",
-          "source": "blog.arcosscale.com.br",
-          "quote": "Itens de skincare, como limpadores faciais e patches para acne, também têm uma demanda extremamente alta e consistente na plataforma."
-        }
-      ],
-      "description": "Crescente demanda por organização e praticidade na rotina de cuidados pessoais em marketplaces.",
-      "audience": "Consumidores de cosméticos e entusiastas de skincare"
-    },
-    {
       "topic_key": "mercado pet",
       "title": "Crescimento de produtos Pet",
       "region": "Brasil",
@@ -1318,33 +1774,6 @@
       ],
       "description": "O Brasil se prepara para receber a Copa do Mundo Feminina, com venda de ingressos já iniciada.",
       "audience": "Entusiastas do futebol"
-    },
-    {
-      "topic_key": "natal",
-      "title": "Controvérsia e Tendência em Decoração de Natal",
-      "region": "Brasil",
-      "date": "2026-12-01",
-      "ideas": [
-        "Enfeites de árvore natalina impressos em PLA",
-        "Miniaturas de renas e ursos para desktop",
-        "Cortadores de biscoito temáticos de Natal"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMF9uNlhvMUkyX2VoWkFCdE9PSVVQY2xDbllONk1LR0ViUlFjXzgteVRtdzA4amVlLUVuY0dmN1FpeWxKUkJZeE42YjhKWHJ3MkZ3VUhsbUNNaDVsM1ZxTUJEZHlaZTlCRTV0TTg4bHFsSGRBQ1hkcHFlUWI4VnBQX0tTOVNydE1sWE9DTno0elY4bEJWWE9QX3FTVVR6a3dCZjhLN05paHpTMlR6YTNiYkNSNkZSMlFpM0RkZ3BxQzZjLUtyT0JEX1RONkFHWjJsUmYxeGpHS1M2U1h6T2xRSW5BcnR0SlpyRF85RjFmMGxrT2RjeGlJZFRqUEg?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Demanda por soluções decorativas acessíveis e DIY para o período festivo.",
-      "observations": [
-        {
-          "date": "2026-12-01",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMF9uNlhvMUkyX2VoWkFCdE9PSVVQY2xDbllONk1LR0ViUlFjXzgteVRtdzA4amVlLUVuY0dmN1FpeWxKUkJZeE42YjhKWHJ3MkZ3VUhsbUNNaDVsM1ZxTUJEZHlaZTlCRTV0TTg4bHFsSGRBQ1hkcHFlUWI4VnBQX0tTOVNydE1sWE9DTno0elY4bEJWWE9QX3FTVVR6a3dCZjhLN05paHpTMlR6YTNiYkNSNkZSMlFpM0RkZ3BxQzZjLUtyT0JEX1RONkFHWjJsUmYxeGpHS1M2U1h6T2xRSW5BcnR0SlpyRF85RjFmMGxrT2RjeGlJZFRqUEg?oc=5",
-          "source": "news.google.com",
-          "quote": "Decoração de Natal em SP: prefeitura aluga urso cenográfico por R$ 55 mil e seis árvores natalinas por R$ 70 mil"
-        }
-      ],
-      "description": "O alto custo de decorações natalinas em São Paulo gerou debates, evidenciando o interesse público em itens decorativos.",
-      "audience": "Famílias e entusiastas de decoração"
     },
     {
       "topic_key": "saude publica",
@@ -1787,6 +2216,24 @@
       "search_volume_label": "500+"
     },
     {
+      "id": "natalmanaus2026",
+      "title": "Natal e programação cultural de Manaus",
+      "region": "Manaus",
+      "date": "2026-11-30",
+      "observed": "2026-11-30",
+      "source": "Prefeitura de Manaus",
+      "url": "https://www.manaus.am.gov.br/semcom/programacao-especial-do-um-sonho-magico-de-natal/",
+      "ideas": [
+        "Enfeites personalizados com nomes",
+        "Porta-retratos natalinos",
+        "Miniaturas decorativas originais",
+        "Brindes para feiras e empresas"
+      ],
+      "note": "Programação municipal de novembro a dezembro confirmada; hipótese sazonal, não volume de compras.",
+      "action": "Testar catálogo personalizado e encomendas com prazo.",
+      "event_date": "2026-12-25"
+    },
+    {
       "topic_key": "feira d",
       "title": "Feira D — edição de dezembro",
       "region": "Manaus",
@@ -1878,30 +2325,6 @@
           "date": "2026-11-30",
           "source": "nossocla.com.br",
           "url": "https://nossocla.com.br/trends/edicao/2026-11-29"
-        }
-      ],
-      "action": "Testar procura antes de produzir estoque."
-    },
-    {
-      "topic_key": "feira encantada",
-      "title": "Feira Encantada de Natal",
-      "region": "Manaus",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "source": "manaus.am.gov.br",
-      "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/",
-      "ideas": [
-        "Porta-PIX natalino",
-        "Enfeites autorais",
-        "Expositores de balcão"
-      ],
-      "relevance": "Prefeitura anunciou programação com empreendedorismo nas zonas da cidade.",
-      "date": "2026-11-30",
-      "observations": [
-        {
-          "date": "2026-11-30",
-          "source": "manaus.am.gov.br",
-          "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/"
         }
       ],
       "action": "Testar procura antes de produzir estoque."
