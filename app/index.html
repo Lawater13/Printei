@@ -2780,4 +2780,61 @@ async function refresh(){rows=await api().list()||[];draw()}
 window.renderShowcase=async()=>{e('scProject').replaceChildren(new Option('Selecionar projeto…',''),...data.projects.map(p=>new Option(p.name,p.id)));try{await refresh()}catch(err){status(err.message)}};
 e('scCopy').onclick=async()=>{try{await navigator.clipboard.writeText(link());status('Link copiado: '+link())}catch(err){status(err.message)}};
 form.onsubmit=async ev=>{ev.preventDefault();if(busy)return;busy=true;try{const price=Number(f.price.value),promo=f.promo.value===''?null:Number(f.promo.value),phone=f.whatsapp.value.replace(/\D/g,'');if(!f.name.value.trim()||f.price.value.trim()===''||!Number.isFinite(price)||price<0||promo!==null&&(promo<0||promo>price))throw Error('Confira o nome e valores.');if(phone&&![10,11,12,13].includes(phone.length))throw Error('Confira o WhatsApp com DDD.');const published=ev.submitter?.value==='publish';await api().put({...(editing?{id:editing}:{}),name:f.name.value.trim(),category:f.category.value.trim(),description:f.description.value.trim(),price,promo,lead_time:getLead(),dimensions:f.dimensions.value.trim(),whatsapp:phone.length===10||phone.length===11?'55'+phone:phone,photos:[...photos],show_price:f.show_price.checked,available:f.available.checked,published});reset();await refresh();status(published?'Produto publicado!':'Produto salvo oculto.')}catch(err){status(err.message)}finally{busy=false}};
+})();</script>
+<style id="desktopCompact190">
+html.printei-entered.premium-layout #calc:not(.layout-editing) #calculator:not(.layout-editing) .calc-layout{gap:10px!important;grid-template-columns:minmax(170px,.65fr) minmax(0,1.65fr) minmax(250px,1fr)}
+html.printei-entered.premium-layout #calc:not(.layout-editing) :is(.order-panel,.items-head,.calc-inputs,.order-col){padding:12px!important;border-radius:12px!important;box-shadow:none!important;min-width:0}
+#calc:not(.layout-editing) .order-top-fields{align-items:start!important;gap:12px!important}
+#calc:not(.layout-editing) .order-top-fields .grid{align-items:start!important;gap:10px!important}
+#calc:not(.layout-editing) :is(.calc-inputs,.order-panel) label{margin:6px 0 4px!important;line-height:1.35}
+#calc:not(.layout-editing) :is(.calc-inputs,.order-panel) :is(input:not([type=checkbox]):not([type=file]),select,textarea){min-height:34px;padding:7px 9px!important;border-radius:8px!important}
+#calc:not(.layout-editing) .calc-inputs textarea{min-height:52px;resize:vertical}
+#calc:not(.layout-editing) .piece-photo-actions{display:flex!important;align-items:stretch!important;gap:8px!important}
+#calc:not(.layout-editing) .piece-photo-actions .photo-label{flex:1;min-height:38px!important;margin:0!important;display:flex!important;align-items:center;justify-content:center}
+#calc:not(.layout-editing) .piece-photo-actions button{margin:0!important;min-height:38px}
+#calc:not(.layout-editing) .quote-item-tools{gap:6px!important;padding-top:8px!important}
+#calc:not(.layout-editing) .quote-item-tools button{min-height:42px;padding:8px!important}
+#calc:not(.layout-editing) #itemTabs button{min-height:48px!important;padding:8px!important}
+#calc:not(.layout-editing) .calc-hero{padding:16px!important;border-radius:12px!important;box-shadow:none!important}
+#calc:not(.layout-editing) .calc-breakdown{padding:10px!important}
+#calc:not(.layout-editing) .calc-line{padding-block:4px!important;align-items:baseline;gap:8px!important}
+#calc:not(.layout-editing) .calc-line strong{text-align:right;white-space:normal!important}
+#calc:not(.layout-editing) #calcCapacity{margin:8px 0!important;padding:10px!important}
+#calc:not(.layout-editing) .quote-actions{position:sticky;bottom:0;z-index:8;background:var(--ui-panel);border:1px solid var(--ui-line);border-radius:12px;padding:9px!important;margin:10px 0!important;gap:8px!important;box-shadow:0 -4px 16px #0002}
+#calc:not(.layout-editing) .quote-actions button{min-height:36px;margin:0!important;white-space:normal}
+#calc:not(.layout-editing) .quote-actions :is(.quote-tools,.quote-finish){display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#calc:not(.layout-editing) .desktop-fold190{border:1px solid var(--ui-line);border-radius:9px;padding:8px 10px;margin:8px 0;background:var(--ui-soft)}
+.desktop-fold190>summary{cursor:pointer;font-weight:650;line-height:1.5}
+#calc:not(.layout-editing) .desktop-fold190 #pieceExtras{margin:8px 0 0!important;padding:8px!important;border:0!important}
+#projects:not(.layout-editing) #drivePanel{padding:10px 12px!important;margin-bottom:8px!important;border-radius:12px!important;box-shadow:none!important}
+#projects:not(.layout-editing) #drivePanel #driveStatus{margin:3px 0!important;overflow-wrap:anywhere}
+#projects:not(.layout-editing) #drivePanel button{min-height:34px;margin:0!important;padding:7px 10px!important}
+#projects:not(.layout-editing) #driveQuotaDetails{margin-top:5px!important}
+#projects:not(.layout-editing) #driveQuotaDetails #driveFreePercent{font-size:13px!important}
+#projects:not(.layout-editing) #driveQuotaDetails #driveQuota{height:5px!important}
+#projects:not(.layout-editing) #drivePanel .desktop-fold190{margin-top:5px;font-size:12px;color:var(--ui-muted)}
+#projects:not(.layout-editing) #project{padding:12px!important;border-radius:12px!important;margin:8px 0!important}
+#projects:not(.layout-editing) .project-library-toolbar{gap:10px!important;padding:10px!important;margin:8px 0!important;align-items:end!important}
+#projects:not(.layout-editing) #libraryViewControls{gap:8px!important;padding:8px!important;margin:0 0 10px!important}
+html.printei-entered.premium-layout #projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-category-grid{display:grid!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,195px),1fr))!important;gap:10px!important;align-items:stretch!important}
+html.printei-entered.premium-layout #projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-premium{max-width:none!important;padding:10px!important;gap:6px!important;border-radius:12px!important;min-width:0;box-shadow:none!important}
+html.printei-entered.premium-layout #projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-cover{height:clamp(116px,10vw,155px)!important;flex:none}
+#projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-premium h3{min-height:2.7em;font-size:13px!important;line-height:1.35!important;margin:0!important;overflow-wrap:anywhere}
+#projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-premium p{margin:0!important;line-height:1.4;overflow-wrap:anywhere}
+#projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-buttons{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5px!important;margin-top:auto!important}
+#projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-buttons .project-primary{grid-column:1/-1}
+#projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-buttons button{width:100%!important;min-height:32px;margin:0!important;white-space:normal!important;padding:6px!important}
+#projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-profile-picker{padding:6px!important;margin:0!important;min-width:0}
+#projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-profile-picker select{max-width:100%;min-width:0}
+#projects:not(.layout-editing) #projectList[data-library-mode="gallery"] .project-more{margin:0!important}
+@media(max-width:1150px){html.printei-entered.premium-layout #calc:not(.layout-editing) #calculator:not(.layout-editing) .calc-layout{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr)}}
+@media(max-width:780px){html.printei-entered.premium-layout #calc:not(.layout-editing) #calculator:not(.layout-editing) .calc-layout{grid-template-columns:1fr}#calc:not(.layout-editing) .quote-actions{position:static}#calc:not(.layout-editing) .piece-photo-actions{flex-wrap:wrap}}
+</style><script id="desktopCompact190Script">(()=>{
+const e=id=>document.getElementById(id);
+function fold(nodes,label){const first=nodes[0];if(!first||nodes.some(n=>!n))return;const d=document.createElement('details');d.className='desktop-fold190';const title=document.createElement('summary');title.textContent=label;d.append(title);first.before(d);for(const n of nodes)d.append(n);return d}
+const desc=e('itemDescription'),descLabel=document.querySelector('label[for="itemDescription"]');const descFold=fold([descLabel,desc],'Descrição da peça (opcional)');
+if(descFold){desc.addEventListener('focus',()=>descFold.open=true);descFold.addEventListener('toggle',()=>{});}
+const extras=e('pieceExtras'),extraFold=fold([extras],'Adicionais e pintura manual');if(extraFold){const paint=e('paint'),rows=e('extraRows');const refresh=()=>{extraFold.firstChild.textContent='Adicionais e pintura manual'+((paint.checked||rows.children.length)?' · configurados':'')};paint.addEventListener('change',refresh);new MutationObserver(refresh).observe(rows,{childList:true,subtree:true});refresh()}
+const drive=e('drivePanel'),note=drive?.querySelector(':scope > p');if(note)fold([note],'Detalhes do armazenamento');
+const project=e('project'),bar=document.querySelector('button.premium-focus-bar[aria-controls="project"]');if(project&&bar){bar.firstElementChild.textContent='Novo projeto / arquivo';bar.title='Abrir ou recolher o cadastro de projetos';const header=document.querySelector('#projects > .dashboard-title');if(header){const b=document.createElement('button');b.type='button';b.textContent='+ Novo projeto';b.onclick=()=>{e('makerLibraryTab')?.click();window.printeiRevealFocusPanel?.('project');project.scrollIntoView({block:'start',behavior:'smooth'});project.elements.name?.focus({preventScroll:true})};header.append(b)}}
 })();</script></html>
