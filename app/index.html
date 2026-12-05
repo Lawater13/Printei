@@ -3006,4 +3006,55 @@ function refreshSelectors(){for(const {select,b} of selectors){const old=select.
 window.printeiUnifiedRefresh=()=>{refreshSelectors();enhance();if(dlg.open&&!busy)draw(false)};
 for(const name of ['agendaPlans','agendaDayList','orderList','plannerTimeline']){const node=e(name);if(node)new MutationObserver(()=>{enhance();refreshSelectors()}).observe(node,{childList:true})}
 refreshSelectors();enhance();
-})();</script></html>
+})();</script><style id="desktopHome198">
+#home{--home198-accent:#7136b5}body.dark #home{--home198-accent:#c4a1ff}
+html.printei-entered.premium-layout #home:not(.layout-editing).active{grid-template-columns:minmax(0,3fr) minmax(0,2fr)!important;gap:12px!important;align-items:start!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) :is(#printerOverview,.workspace-priorities,.workspace-finance,#homeTitheCard,#printeiProfitDashboardCard){padding:12px!important;margin:0!important;border-radius:12px!important;min-width:0;min-height:0!important;box-shadow:none!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .dashboard-title{margin:0!important;padding:0 0 2px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) :is(.panel-heading,.printer-heading){gap:8px!important;margin-bottom:8px!important;align-items:center}
+html.printei-entered.premium-layout #home:not(.layout-editing) :is(.panel-heading h3,.printer-heading h3,#homeTitheCard h3,#printeiProfitDashboardCard h3){color:var(--home198-accent)!important;font-size:14px!important;font-weight:750!important;margin:0 0 4px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) :is(.panel-heading p,#printerStatus,#homeTitheCard p,#printeiProfitDashboardCard p){margin:4px 0!important;font-size:12px!important;line-height:1.4}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeKpiStrip{gap:10px!important;grid-row:2!important;grid-column:1/-1!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeKpiStrip .home-kpi{padding:12px!important;min-height:76px!important;gap:10px!important;border-radius:11px!important;transition:border-color .15s,background .15s}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeKpiStrip .home-kpi:hover{border-color:#a855f7!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .home-kpi-copy strong{font-size:24px!important;font-variant-numeric:tabular-nums;line-height:1.15!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .home-kpi-copy .muted{font-size:11px!important;line-height:1.3!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .home-kpi-icon{width:38px!important;height:38px!important;border-radius:10px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerOverview{grid-row:3!important;grid-column:1!important;gap:12px!important;align-self:start!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-priorities{grid-row:3!important;grid-column:2!important;align-self:start!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .printer-portrait{padding:8px!important;align-self:start!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .printer-portrait img{max-height:132px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .printer-job{margin:6px 0!important;gap:4px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerMetrics{gap:6px!important;margin:8px 0!important;grid-template-columns:repeat(auto-fit,minmax(105px,1fr))!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerMetrics>div{padding:8px!important;border-radius:8px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerChannels{gap:6px!important;margin:5px 0 8px!important;grid-template-columns:repeat(auto-fit,minmax(105px,1fr))!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerChannels li{padding:7px!important;min-height:0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .printer-channel-heading h4{font-size:12px!important;margin:0!important;color:var(--home198-accent)!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerOverview details{margin:6px 0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #upcoming p{padding:10px!important;margin:6px 0!important;border-radius:9px!important;min-height:0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #upcoming p strong{font-size:13px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #upcoming p small{font-size:11px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-finance{grid-row:4!important;grid-column:1!important;align-self:stretch!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheCard{grid-row:4!important;grid-column:2!important;align-self:stretch!important;justify-content:flex-start!important;gap:7px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .dashboard-balance{padding:12px 14px!important;border-radius:10px!important;margin:6px 0 8px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .dashboard-balance strong{font-size:29px!important;font-variant-numeric:tabular-nums;line-height:1.2!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .dashline{padding:8px 0!important;font-size:13px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .dashline strong{font-variant-numeric:tabular-nums;font-size:15px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheDue{font-size:29px!important;font-variant-numeric:tabular-nums;line-height:1.2!important;margin:8px 0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheCard .tithe-main{gap:6px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheCard .tithe-bar{height:7px!important;margin:4px 0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheCard .tithe-info{gap:6px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheCard .tithe-info>span{padding:6px!important;border-radius:7px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitDashboardCard{grid-column:1/-1!important;grid-row:5!important;align-self:start!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs{grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:8px!important;margin:10px 0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs>div{padding:12px!important;background:var(--ui-soft)!important;border:1px solid var(--ui-line)!important;border-radius:9px!important;min-width:0}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs .metric{font-size:23px!important;line-height:1.25!important;font-variant-numeric:tabular-nums;overflow-wrap:anywhere;color:var(--ui-text)!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs>div:nth-child(3) .metric{color:var(--home198-accent)!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitPeriod{min-height:34px!important;padding:6px 9px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-backup{grid-row:6!important;grid-column:1/-1!important;margin:0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) :is(.printer-actions,.panel-heading) button{min-height:34px!important;padding:6px 10px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) :is(button,select):focus-visible{outline:2px solid var(--home198-accent)!important;outline-offset:2px}
+@media(max-width:1100px){html.printei-entered.premium-layout #home:not(.layout-editing).active{grid-template-columns:1fr!important}html.printei-entered.premium-layout #home:not(.layout-editing) :is(#printerOverview,.workspace-priorities,#homeKpiStrip,.workspace-finance,#homeTitheCard,#printeiProfitDashboardCard,.workspace-backup){grid-column:1!important;grid-row:auto!important}html.printei-entered.premium-layout #home:not(.layout-editing) #homeKpiStrip{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))!important}}
+@media(max-width:650px){html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs{grid-template-columns:repeat(2,minmax(0,1fr))!important}html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitDashboardCard>.item{flex-wrap:wrap!important}}
+@media(prefers-reduced-motion:reduce){html.printei-entered.premium-layout #home:not(.layout-editing) .home-kpi{transition:none!important}}
+</style></html>
