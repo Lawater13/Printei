@@ -61,7 +61,7 @@ var client = &http.Client{Timeout:90*time.Second,CheckRedirect:func(r *http.Requ
  return nil
 }}
 func get(u string,max int64)([]byte,error){
- req,e:=http.NewRequest("GET",u,nil);if e!=nil{return nil,e};req.Header.Set("Cache-Control","no-cache")
+ req,e:=http.NewRequest("GET",u,nil);if e!=nil{return nil,e};req.Header.Set("Cache-Control","no-cache, no-store, max-age=0");req.Header.Set("Pragma","no-cache")
  r,e:=client.Do(req);if e!=nil{return nil,e};defer r.Body.Close()
  if r.StatusCode!=200{return nil,fmt.Errorf("HTTP %d",r.StatusCode)}
  b,e:=io.ReadAll(io.LimitReader(r.Body,max+1));if int64(len(b))>max{return nil,errors.New("Arquivo grande demais")};return b,e
@@ -75,7 +75,7 @@ func valid(m manifest) error {
 }
 func check()(manifest,error){
  var m manifest
- b,e:=get(feed+"?t="+strconv.FormatInt(time.Now().Unix(),10),16384);if e!=nil{return m,e}
+ b,e:=get(feed+"?t="+strconv.FormatInt(time.Now().UnixNano(),10),16384);if e!=nil{return m,e}
  if e=json.Unmarshal(b,&m);e!=nil{return m,e}
  if !verPattern.MatchString(m.Version){return m,errors.New("Versão inválida")}
  if newer(m.Version,version){e=valid(m)}
@@ -107,9 +107,9 @@ func loadUI(){
 func uiVersion()string{uiMu.RLock();defer uiMu.RUnlock();if uiCurrent.Version!=""{return uiCurrent.Version};return version}
 func checkUI()(uiPackage,error){
  var p uiPackage
- b,e:=get(uiFeed+"?t="+strconv.FormatInt(time.Now().Unix(),10),16384);if e!=nil{return p,e}
+ b,e:=get(uiFeed+"?t="+strconv.FormatInt(time.Now().UnixNano(),10),16384);if e!=nil{return p,e}
  if e=json.Unmarshal(b,&p);e!=nil{return p,e}
- if !uiValid(p){return uiPackage{},nil};return p,nil
+ if verPattern.MatchString(p.Version)&&!newer(p.Version,uiVersion()){return uiPackage{},nil};if !uiValid(p){return uiPackage{},fmt.Errorf("Interface %s incompatível com o executável %s (requer %s), ou manifesto inválido",p.Version,version,p.Core)};return p,nil
 }
 func installUI(p uiPackage)error{
  if !uiValid(p)||!newer(p.Version,uiVersion()){return errors.New("Interface incompatível")}
@@ -185,7 +185,7 @@ const buttonScript = `<script>(function(){
 const buttons=[];const mainButton=document.getElementById('updateCheck');if(mainButton)buttons.push(mainButton);
 const gate=document.getElementById('cloudGate');if(gate){const card=gate.querySelector('.cg-card');if(card){const b=document.createElement('button');b.type='button';b.id='loginUpdateCheck';b.textContent='↻ Atualizar Printei Hub';b.style.cssText='width:100%;margin-top:14px;background:#332544;border:1px solid #a855f7;color:#e9d5ff;border-radius:9px;padding:12px';const note=card.querySelector('.cg-note');if(note)card.insertBefore(b,note);else card.append(b);buttons.push(b)}}
 let busy=false;
-async function request(path){const r=await fetch(path,{method:'POST',headers:{'X-Printei-Update':'1'},cache:'no-store'});const d=await r.json();if(!r.ok||d.error)throw Error(d.error||'Falha na atualização');return d}
+async function request(path){const r=await fetch(path,{method:'POST',headers:{'X-Printei-Update':'1'},cache:'no-store'});const raw=await r.text();let d;try{d=JSON.parse(raw)}catch{throw Error("Resposta inválida do atualizador (HTTP "+r.status+")")}if(!r.ok||d.error)throw Error(d.error||("Falha na atualização (HTTP "+r.status+")"));return d}
 function state(label,disabled){for(const b of buttons){b.disabled=disabled;b.textContent=label|| (b===mainButton?'↻ Atualizar':'↻ Atualizar Printei Hub')}}
 function updateDialog(title,message,question=false){return new Promise(resolve=>{const d=document.createElement('dialog');d.style.cssText='width:min(440px,90vw);box-sizing:border-box;background:#211d2b;color:#f7f0ff;border:1px solid #a855f7;border-radius:18px;padding:26px;box-shadow:0 20px 70px #0009;font:15px system-ui';const icon=document.createElement('div');icon.textContent='↻';icon.style.cssText='display:grid;place-items:center;width:46px;height:46px;border-radius:13px;background:#9333ea33;color:#c084fc;font-size:28px;margin-bottom:16px';const h=document.createElement('h2');h.textContent=title;h.style.cssText='margin:0 0 12px;font-size:22px';const p=document.createElement('p');p.textContent=message;p.style.cssText='margin:0 0 22px;color:#d4c6e5;line-height:1.6';const row=document.createElement('div');row.style.cssText='display:flex;justify-content:flex-end;gap:10px';function button(label,primary,value){const b=document.createElement('button');b.type='button';b.textContent=label;b.style.cssText='padding:11px 18px;border-radius:9px;border:1px solid #a855f755;color:white;background:'+(primary?'#9333ea':'#393043')+';font-weight:700;cursor:pointer';b.onclick=()=>d.close(value?'ok':'cancel');row.append(b)}if(question)button('Agora não',false,false);button(question?'Atualizar agora':'OK',true,true);d.append(icon,h,p,row);document.body.append(d);d.addEventListener('close',()=>{const ok=d.returnValue==='ok';d.remove();resolve(ok)},{once:true});d.showModal()})}
 async function update(){if(busy)return;busy=true;state('Verificando…',true);try{const m=await request('/update/check');if(!m.available){await updateDialog('Printei Hub atualizado','Você já está na versão '+m.current+'.');return}const message='Printei Hub '+m.version+' disponível. Deseja atualizar agora?';if(!await updateDialog('Nova atualização disponível',message,true))return;state('Baixando…',true);const result=await request('/update/install');if(result.light){window.location.reload();return}state('Reiniciando…',true);try{window.close()}catch{}}catch(e){await updateDialog('Não foi possível atualizar',e.message)}finally{busy=false;state('',false)}}
@@ -320,14 +320,14 @@ func serve(w http.ResponseWriter,r *http.Request){
   if !authorized(r,"X-Printei-Update"){http.Error(w,"Acesso negado",403);return}
   if r.URL.Path=="/update/install"&&!updating.CompareAndSwap(false,true){fail(w,errors.New("Atualização em andamento"));return}
   m,e:=check()
-  if e==nil&&!newer(m.Version,version){
+  if e!=nil||!newer(m.Version,version){
    p,ue:=checkUI()
-   if ue!=nil{e=ue}else if newer(p.Version,uiVersion()){
+   if ue!=nil{if e!=nil{e=fmt.Errorf("Executável: %v; interface: %v",e,ue)}else{e=ue}}else if newer(p.Version,uiVersion()){
     if r.URL.Path=="/update/check"{reply(w,map[string]any{"current":uiVersion(),"version":p.Version,"available":true,"light":true});return}
     e=installUI(p);updating.Store(false);if e!=nil{fail(w,e);return};reply(w,map[string]bool{"ok":true,"light":true});return
    }
   }
-  if r.URL.Path=="/update/check"{if e!=nil{fail(w,e);return};reply(w,map[string]any{"current":uiVersion(),"version":m.Version,"available":newer(m.Version,version)});return}
+  if r.URL.Path=="/update/check"{if e!=nil{fail(w,e);return};reply(w,map[string]any{"current":uiVersion(),"version":uiVersion(),"core":version,"available":false});return}
   if e==nil{e=install(m)}
   if e!=nil{updating.Store(false);fail(w,e);return}
   reply(w,map[string]bool{"ok":true});if f,ok:=w.(http.Flusher);ok{f.Flush()};go func(){time.Sleep(2*time.Second);os.Exit(0)}();return
