@@ -3057,4 +3057,37 @@ html.printei-entered.premium-layout #home:not(.layout-editing) :is(button,select
 @media(max-width:1100px){html.printei-entered.premium-layout #home:not(.layout-editing).active{grid-template-columns:1fr!important}html.printei-entered.premium-layout #home:not(.layout-editing) :is(#printerOverview,.workspace-priorities,#homeKpiStrip,.workspace-finance,#homeTitheCard,#printeiProfitDashboardCard,.workspace-backup){grid-column:1!important;grid-row:auto!important}html.printei-entered.premium-layout #home:not(.layout-editing) #homeKpiStrip{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))!important}}
 @media(max-width:650px){html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs{grid-template-columns:repeat(2,minmax(0,1fr))!important}html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitDashboardCard>.item{flex-wrap:wrap!important}}
 @media(prefers-reduced-motion:reduce){html.printei-entered.premium-layout #home:not(.layout-editing) .home-kpi{transition:none!important}}
+</style><style id="desktopHome199">
+html.printei-entered.premium-layout #home:not(.layout-editing).active{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)!important;grid-template-rows:auto auto auto auto auto auto!important;gap:12px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerOverview{grid-column:1!important;grid-row:3 / span 2!important;align-self:stretch!important;grid-template-columns:100px minmax(0,1fr)!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-priorities{grid-column:2!important;grid-row:3!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheCard{grid-column:2!important;grid-row:4!important;align-self:start!important;text-align:left!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-finance{grid-column:1/-1!important;grid-row:5!important;display:grid!important;grid-template-columns:minmax(200px,1.25fr) repeat(3,minmax(0,1fr));gap:10px!important;align-items:stretch!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-finance>.panel-heading{grid-column:1/-1;margin:0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-finance>.dashboard-balance{margin:0!important;display:flex;flex-direction:column;justify-content:center;min-height:82px}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-finance>.dashline{display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:6px!important;padding:12px!important;background:var(--ui-soft);border:1px solid var(--ui-line)!important;border-radius:9px}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-finance>.dashline>span{font-size:12px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-finance>.dashline>strong{font-size:24px!important;line-height:1.25;overflow-wrap:anywhere}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitDashboardCard{grid-row:6!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-backup{grid-row:7!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerOverview .printer-content{min-width:0;display:flex;flex-direction:column;justify-content:center}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerOverview .printer-job{padding:8px 10px;background:var(--ui-soft);border-radius:8px}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerJob{font-size:17px!important;font-weight:700}
+html.printei-entered.premium-layout #home:not(.layout-editing) .printer-portrait img{max-height:118px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerMetrics>div{min-width:0;padding:8px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printerMetrics dd{font-size:13px!important;font-weight:700}
+html.printei-entered.premium-layout #home:not(.layout-editing) .premium-printer-toggle{align-self:flex-start;min-height:28px!important;font-size:11px!important;padding:4px 9px!important;margin:4px 0 0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheCard .tithe-main{display:grid!important;grid-template-columns:minmax(0,1fr) auto;align-items:center!important;text-align:left!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheCard .tithe-main>div{text-align:left!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheReturn{width:auto!important;min-width:100px;min-height:34px!important;margin:0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheDue{margin:3px 0!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheLast{text-align:left!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs>div{padding:12px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs .metric{font-size:26px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs>div:nth-child(n+3){border-color:#a855f755!important;background:color-mix(in srgb,var(--ui-soft) 94%,#a855f7)!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) #printeiProfitKPIs>div:nth-child(n+3) .metric{color:var(--home198-accent)!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .home-kpi-copy strong{font-size:26px!important}
+html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-backup>.workspace-fold{padding:9px 12px!important}
+@media(max-width:1100px){html.printei-entered.premium-layout #home:not(.layout-editing).active{grid-template-columns:1fr!important;grid-template-rows:none!important}html.printei-entered.premium-layout #home:not(.layout-editing) :is(#printerOverview,.workspace-priorities,#homeTitheCard,.workspace-finance,#printeiProfitDashboardCard,.workspace-backup,#homeKpiStrip){grid-column:1!important;grid-row:auto!important}html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-finance{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:650px){html.printei-entered.premium-layout #home:not(.layout-editing) .workspace-finance{grid-template-columns:1fr!important}html.printei-entered.premium-layout #home:not(.layout-editing) #printerOverview{grid-template-columns:1fr!important}html.printei-entered.premium-layout #home:not(.layout-editing) #homeTitheCard .tithe-main{grid-template-columns:1fr!important}}
 </style></html>
