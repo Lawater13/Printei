@@ -389,7 +389,7 @@
           "url": "https://www.olx.com.br/escritorio/papelaria/estado-am/leste-do-amazonas",
           "date": "2026-12-04",
           "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original.",
-          "price": 90.0
+          "price": 90
         }
       ]
     }
@@ -400,14 +400,14 @@
       "topic_key": "capoeira sankofa",
       "region": "Manaus",
       "category": "Esportes",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "ideas": [
         "Porta-medalhas",
         "Chaveiro esportivo autoral",
         "Porta-medalhas personalizados"
       ],
       "horizon": "curta",
-      "relevance": "Sinal de programação ou exposição pública; demanda e vendas de impressão 3D não verificadas.",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
       "source": "Agenda Cultural de Manaus",
       "url": "https://www.agendaculturaldemanaus.com.br/",
       "observations": [
@@ -422,6 +422,12 @@
           "url": "https://www.agendaculturaldemanaus.com.br/",
           "source": "Agenda Cultural de Manaus",
           "quote": "CIRCUITO SANKOFA DE CAPOEIRA"
+        },
+        {
+          "date": "2026-12-05",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "CIRCUITO SANKOFA DE CAPOEIRA"
         }
       ]
     },
@@ -430,14 +436,15 @@
       "topic_key": "taça das favelas",
       "region": "Manaus",
       "category": "Esportes",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "ideas": [
         "Expositor de medalhas",
         "Mini troféu genérico",
-        "Troféus sob encomenda"
+        "Troféus sob encomenda",
+        "Troféus genéricos personalizados"
       ],
       "horizon": "curta",
-      "relevance": "Sinal de programação ou exposição pública; demanda e vendas de impressão 3D não verificadas.",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
       "source": "Agenda Cultural de Manaus",
       "url": "https://www.agendaculturaldemanaus.com.br/",
       "observations": [
@@ -452,6 +459,474 @@
           "url": "https://www.agendaculturaldemanaus.com.br/",
           "source": "Agenda Cultural de Manaus",
           "quote": "FINAL TAÇA DAS FAVELAS"
+        },
+        {
+          "date": "2026-12-05",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "FINAL TAÇA DAS FAVELAS: AMAZONAS X PARANÁ"
+        }
+      ]
+    },
+    {
+      "topic_key": "gastronomia",
+      "title": "Chef Urbano",
+      "region": "Manaus",
+      "date": "2026-12-05",
+      "ideas": [
+        "Organizadores de temperos modulares",
+        "Suportes para aventais ou utensílios",
+        "Placas de sinalização decorativas para cozinha",
+        "Porta-QR de cardápio"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://noarportal.com.br/chef-urbano-continua-nos-dias-4-5-e-6-de-dezembro-no-shopping-ponta-negra/",
+      "source": "No Ar Portal",
+      "category": "Comércio",
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmRLNTdIY19Ld0NQaFlJd09Td2tUUTFEMmlia3NGbUNsaHFpajlad2FoMzkzQ292XzFxU3hCT0lkazRuT09KVkpwdUk5N0twY2lpdDF5X2wwVEFJZTJ2Skszc09odGJyR0RsRXZVWVhRMVl1OERsUnJXeUtlcG9EemZQUV83VHlyS3RKOGlBc0VsSUxWT3JmQU4wdlROUURwLTQ3a0l4U1JvQ2RZd0ZqeFlYYk45TFdjcFZoU2lSZw?oc=5",
+          "source": "news.google.com",
+          "quote": "‘Chef Urbano’: Festival Gastromusical une diferentes culturas e sabores em Manaus"
+        },
+        {
+          "date": "2026-12-04",
+          "url": "https://noarportal.com.br/chef-urbano-continua-nos-dias-4-5-e-6-de-dezembro-no-shopping-ponta-negra/",
+          "source": "No Ar Portal",
+          "quote": "Chef Urbano – Volta ao Mundo"
+        },
+        {
+          "date": "2026-12-05",
+          "url": "https://noarportal.com.br/chef-urbano-continua-nos-dias-4-5-e-6-de-dezembro-no-shopping-ponta-negra/",
+          "source": "No Ar Portal",
+          "quote": "Chef Urbano – Volta ao Mundo"
+        }
+      ],
+      "description": "Evento gastronômico itinerante realizado em Manaus unindo culinária e música.",
+      "audience": "Entusiastas de gastronomia e frequentadores de eventos"
+    },
+    {
+      "topic_key": "festival vinil",
+      "title": "Festival do Vinil",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-05",
+      "ideas": [
+        "Expositor de capas de discos",
+        "Suporte modular para capas de discos"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "Agenda Cultural de Manaus",
+      "url": "https://www.agendaculturaldemanaus.com.br/",
+      "observations": [
+        {
+          "date": "2026-12-04",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "17 FESSTIVAL DO VINIL 2026"
+        },
+        {
+          "date": "2026-12-05",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "17º FESTIVAL DO VINIL 2026"
+        }
+      ]
+    },
+    {
+      "topic_key": "wicked musical",
+      "title": "Musical Wicked",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-05",
+      "ideas": [
+        "Marcadores de livros de fantasia autorais",
+        "Marcadores de livros autorais"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "Agenda Cultural de Manaus",
+      "url": "https://www.agendaculturaldemanaus.com.br/",
+      "observations": [
+        {
+          "date": "2026-12-04",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "MUSICAL WICKED"
+        },
+        {
+          "date": "2026-12-05",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "MUSICAL WICKED"
+        }
+      ]
+    },
+    {
+      "topic_key": "parada natalina",
+      "title": "Parada natalina",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-05",
+      "ideas": [
+        "Enfeites com nomes"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "Agenda Cultural de Manaus",
+      "url": "https://www.agendaculturaldemanaus.com.br/",
+      "observations": [
+        {
+          "date": "2026-12-04",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "PARADA NATALINA E CANTATA DE NATAL"
+        },
+        {
+          "date": "2026-12-05",
+          "url": "https://www.agendaculturaldemanaus.com.br/",
+          "source": "Agenda Cultural de Manaus",
+          "quote": "PARADA NATALINA E CANTATA DE NATAL"
+        }
+      ]
+    },
+    {
+      "topic_key": "feiras de artesanato",
+      "title": "Feira Encantada de Natal",
+      "region": "Manaus",
+      "date": "2026-12-05",
+      "ideas": [
+        "Porta-PIX",
+        "Expositor modular",
+        "Enfeites de árvore personalizados",
+        "Presépios modulares em escala",
+        "Suportes para doces temáticos",
+        "Porta-PIX natalino",
+        "Enfeites autorais",
+        "Expositores de balcão",
+        "Porta-PIX e expositores"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
+      "source": "Prefeitura de Manaus",
+      "category": "Comércio",
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "observations": [
+        {
+          "date": "2026-12-02",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlNSQ25Tbk5LZWthLTU2QS00azc0dEZrUWhGX2xvMlVmUlIzR01RaXZsZEpXc2xBMmotQlJJUXJkVmtCdmRoT0RlM3FCZkhoUHY5NkxsNTFNSVplMTdzXzVHWkx1YjE4Q1N5N0Y5OGlwRXdDMlFxQklPMlBYX3VRaHZEQXhyRjVqZVFraC1QT3hsQ2FXcGJmNVhRYTFYb0FfWC1EdURUdGotUEh0aXBuV1pUeVhLdHU1TlhsMVBuWUROY1hUeWhfVVdFV3E?oc=5",
+          "source": "news.google.com",
+          "quote": "Prefeitura de Manaus capacita mais de 80 empreendedores para a ‘Feira Encantada de Natal 2026’"
+        },
+        {
+          "date": "2026-11-30",
+          "source": "manaus.am.gov.br",
+          "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/"
+        },
+        {
+          "date": "2026-12-03",
+          "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
+          "source": "Prefeitura de Manaus",
+          "quote": "Complexo turístico Ponta Negra – 3/12/2026 a 13/1/2027"
+        },
+        {
+          "date": "2026-12-05",
+          "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
+          "source": "Prefeitura de Manaus",
+          "quote": "Economia Criativa"
+        }
+      ],
+      "description": "Evento de capacitação e venda de produtos artesanais organizado pela prefeitura local para o período natalino.",
+      "audience": "Turistas e moradores de Manaus"
+    },
+    {
+      "title": "Espetáculo Rapunzel",
+      "topic_key": "rapunzel",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-05",
+      "ideas": [
+        "Marcadores de contos de fadas autorais"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "Prefeitura de Manaus",
+      "url": "https://www.manaus.am.gov.br/semcom/sugestao-de-pautas/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.manaus.am.gov.br/semcom/sugestao-de-pautas/",
+          "source": "Prefeitura de Manaus",
+          "quote": "espetáculo ‘Rapunzel’"
+        }
+      ]
+    },
+    {
+      "title": "Show de drones em Manaus",
+      "topic_key": "show de drones",
+      "region": "Manaus",
+      "category": "Tecnologia",
+      "date": "2026-12-05",
+      "ideas": [
+        "Organizador de acessórios de drones"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "Portal Muito Mais Positivo",
+      "url": "https://www.portalmuitomaispositivo.com.br/o-que-fazer-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.portalmuitomaispositivo.com.br/o-que-fazer-em-manaus/",
+          "source": "Portal Muito Mais Positivo",
+          "quote": "show de drones"
+        }
+      ]
+    },
+    {
+      "title": "Natal no parque Cidade da Criança",
+      "topic_key": "natal cidade da criança",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-05",
+      "ideas": [
+        "Enfeites familiares personalizados"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "Prefeitura de Manaus",
+      "url": "https://www.manaus.am.gov.br/semcom/sugestao-de-pautas/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.manaus.am.gov.br/semcom/sugestao-de-pautas/",
+          "source": "Prefeitura de Manaus",
+          "quote": "‘Natal Encantado’"
+        }
+      ]
+    },
+    {
+      "title": "Free Fire na CCXP",
+      "topic_key": "free fire",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-05",
+      "ideas": [
+        "Suporte universal para celular"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "CCXP26",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP26",
+          "quote": "Free Fire"
+        }
+      ]
+    },
+    {
+      "title": "Lançamentos Globoplay",
+      "topic_key": "globoplay",
+      "region": "Brasil",
+      "category": "Cultura",
+      "date": "2026-12-05",
+      "ideas": [
+        "Organizador de controles remotos"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "CCXP26",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP26",
+          "quote": "lançamentos de 2027"
+        }
+      ]
+    },
+    {
+      "title": "Matador de Aluguel 2",
+      "topic_key": "road house",
+      "region": "Brasil",
+      "category": "Cinema",
+      "date": "2026-12-05",
+      "ideas": [
+        "Base universal para memorabilia"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "CCXP26",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP26",
+          "quote": "Matador de Aluguel 2"
+        }
+      ]
+    },
+    {
+      "title": "Vought Rising",
+      "topic_key": "vought rising",
+      "region": "Brasil",
+      "category": "Cultura",
+      "date": "2026-12-05",
+      "ideas": [
+        "Expositor universal para figuras"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "CCXP26",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP26",
+          "quote": "Vought: A Origem"
+        }
+      ]
+    },
+    {
+      "title": "Quadrinhos Panini",
+      "topic_key": "quadrinhos panini",
+      "region": "Brasil",
+      "category": "Colecionismo",
+      "date": "2026-12-05",
+      "ideas": [
+        "Suporte de HQ modular"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "CCXP26",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP26",
+          "quote": "Universo Panini"
+        }
+      ]
+    },
+    {
+      "title": "Hadestown no Brasil",
+      "topic_key": "hadestown",
+      "region": "Brasil",
+      "category": "Cultura",
+      "date": "2026-12-05",
+      "ideas": [
+        "Porta-ingressos personalizado"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "CCXP26",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP26",
+          "quote": "Hadestown"
+        }
+      ]
+    },
+    {
+      "title": "Speedrun na CCXP",
+      "topic_key": "speedrun",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-05",
+      "ideas": [
+        "Suporte para cronômetro e controle"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "CCXP26",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP26",
+          "quote": "Save Manual: Speedrun"
+        }
+      ]
+    },
+    {
+      "title": "Absolute DC",
+      "topic_key": "absolute dc",
+      "region": "Brasil",
+      "category": "Quadrinhos",
+      "date": "2026-12-05",
+      "ideas": [
+        "Expositor de quadrinhos"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "CCXP26",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP26",
+          "quote": "Absolute DC"
+        }
+      ]
+    },
+    {
+      "title": "Planeta Biê",
+      "topic_key": "planeta bie",
+      "region": "Brasil",
+      "category": "Cultura",
+      "date": "2026-12-05",
+      "ideas": [
+        "Organizador de materiais de desenho"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "CCXP26",
+      "url": "https://www.ccxp.com.br/programacao/",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.ccxp.com.br/programacao/",
+          "source": "CCXP26",
+          "quote": "Planeta Biê"
+        }
+      ]
+    },
+    {
+      "title": "Patinação no Natal Iluminado",
+      "topic_key": "patinacao natalina",
+      "region": "Brasil",
+      "category": "Esportes",
+      "date": "2026-12-05",
+      "ideas": [
+        "Porta-medalhas personalizado"
+      ],
+      "horizon": "curta",
+      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
+      "source": "Prefeitura de São Paulo",
+      "url": "https://prefeitura.sp.gov.br/web/prefeitura-de-sao-paulo/w/espet%C3%A1culos-oficinas-cortejos-e-patina%C3%A7%C3%A3o-no-gelo-confira-as-atra%C3%A7%C3%B5es-do-primeiro-final-de-semana-do-natal-iluminado-2026-no-centro-de-s%C3%A3o-paulo",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://prefeitura.sp.gov.br/web/prefeitura-de-sao-paulo/w/espet%C3%A1culos-oficinas-cortejos-e-patina%C3%A7%C3%A3o-no-gelo-confira-as-atra%C3%A7%C3%B5es-do-primeiro-final-de-semana-do-natal-iluminado-2026-no-centro-de-s%C3%A3o-paulo",
+          "source": "Prefeitura de São Paulo",
+          "quote": "patinação no gelo"
         }
       ]
     },
@@ -546,40 +1021,6 @@
       ]
     },
     {
-      "topic_key": "gastronomia",
-      "title": "Chef Urbano Volta ao Mundo",
-      "region": "Manaus",
-      "date": "2026-12-04",
-      "ideas": [
-        "Organizadores de temperos modulares",
-        "Suportes para aventais ou utensílios",
-        "Placas de sinalização decorativas para cozinha",
-        "Porta-QR de cardápio"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://noarportal.com.br/chef-urbano-continua-nos-dias-4-5-e-6-de-dezembro-no-shopping-ponta-negra/",
-      "source": "No Ar Portal",
-      "category": "Gastronomia",
-      "horizon": "curta",
-      "relevance": "Sinal de programação ou exposição pública; demanda e vendas de impressão 3D não verificadas.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmRLNTdIY19Ld0NQaFlJd09Td2tUUTFEMmlia3NGbUNsaHFpajlad2FoMzkzQ292XzFxU3hCT0lkazRuT09KVkpwdUk5N0twY2lpdDF5X2wwVEFJZTJ2Skszc09odGJyR0RsRXZVWVhRMVl1OERsUnJXeUtlcG9EemZQUV83VHlyS3RKOGlBc0VsSUxWT3JmQU4wdlROUURwLTQ3a0l4U1JvQ2RZd0ZqeFlYYk45TFdjcFZoU2lSZw?oc=5",
-          "source": "news.google.com",
-          "quote": "‘Chef Urbano’: Festival Gastromusical une diferentes culturas e sabores em Manaus"
-        },
-        {
-          "date": "2026-12-04",
-          "url": "https://noarportal.com.br/chef-urbano-continua-nos-dias-4-5-e-6-de-dezembro-no-shopping-ponta-negra/",
-          "source": "No Ar Portal",
-          "quote": "Chef Urbano – Volta ao Mundo"
-        }
-      ],
-      "description": "Evento gastronômico itinerante realizado em Manaus unindo culinária e música.",
-      "audience": "Entusiastas de gastronomia e frequentadores de eventos"
-    },
-    {
       "topic_key": "documentario amazonida",
       "title": "Documentário Subjetividades Amazônidas",
       "region": "Manaus",
@@ -598,72 +1039,6 @@
           "url": "https://www.agendaculturaldemanaus.com.br/",
           "source": "Agenda Cultural de Manaus",
           "quote": "SUBJETIVIDADES AMAZÔNIDAS"
-        }
-      ]
-    },
-    {
-      "topic_key": "festival vinil",
-      "title": "Festival do Vinil",
-      "region": "Manaus",
-      "category": "Música",
-      "date": "2026-12-04",
-      "ideas": [
-        "Expositor de capas de discos"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação ou exposição pública; demanda e vendas de impressão 3D não verificadas.",
-      "source": "Agenda Cultural de Manaus",
-      "url": "https://www.agendaculturaldemanaus.com.br/",
-      "observations": [
-        {
-          "date": "2026-12-04",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "17 FESSTIVAL DO VINIL 2026"
-        }
-      ]
-    },
-    {
-      "topic_key": "wicked musical",
-      "title": "Musical Wicked",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-04",
-      "ideas": [
-        "Marcadores de livros de fantasia autorais"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação ou exposição pública; demanda e vendas de impressão 3D não verificadas.",
-      "source": "Agenda Cultural de Manaus",
-      "url": "https://www.agendaculturaldemanaus.com.br/",
-      "observations": [
-        {
-          "date": "2026-12-04",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "MUSICAL WICKED"
-        }
-      ]
-    },
-    {
-      "topic_key": "parada natalina",
-      "title": "Parada e cantata de Natal",
-      "region": "Manaus",
-      "category": "Eventos",
-      "date": "2026-12-04",
-      "ideas": [
-        "Enfeites com nomes"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação ou exposição pública; demanda e vendas de impressão 3D não verificadas.",
-      "source": "Agenda Cultural de Manaus",
-      "url": "https://www.agendaculturaldemanaus.com.br/",
-      "observations": [
-        {
-          "date": "2026-12-04",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "PARADA NATALINA E CANTATA DE NATAL"
         }
       ]
     },
@@ -1990,49 +2365,6 @@
       "search_volume_label": "2000+"
     },
     {
-      "topic_key": "feiras de artesanato",
-      "title": "Feira Encantada de Natal",
-      "region": "Manaus",
-      "date": "2026-12-03",
-      "ideas": [
-        "Porta-PIX",
-        "Expositor modular",
-        "Enfeites de árvore personalizados",
-        "Presépios modulares em escala",
-        "Suportes para doces temáticos",
-        "Porta-PIX natalino",
-        "Enfeites autorais",
-        "Expositores de balcão"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
-      "source": "Prefeitura de Manaus",
-      "category": "Comércio",
-      "horizon": "Até janeiro; hipótese de prospecção",
-      "relevance": "Evento ou exposição cultural documentada; hipótese comercial, sem métricas de vendas.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlNSQ25Tbk5LZWthLTU2QS00azc0dEZrUWhGX2xvMlVmUlIzR01RaXZsZEpXc2xBMmotQlJJUXJkVmtCdmRoT0RlM3FCZkhoUHY5NkxsNTFNSVplMTdzXzVHWkx1YjE4Q1N5N0Y5OGlwRXdDMlFxQklPMlBYX3VRaHZEQXhyRjVqZVFraC1QT3hsQ2FXcGJmNVhRYTFYb0FfWC1EdURUdGotUEh0aXBuV1pUeVhLdHU1TlhsMVBuWUROY1hUeWhfVVdFV3E?oc=5",
-          "source": "news.google.com",
-          "quote": "Prefeitura de Manaus capacita mais de 80 empreendedores para a ‘Feira Encantada de Natal 2026’"
-        },
-        {
-          "date": "2026-11-30",
-          "source": "manaus.am.gov.br",
-          "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/"
-        },
-        {
-          "date": "2026-12-03",
-          "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
-          "source": "Prefeitura de Manaus",
-          "quote": "Complexo turístico Ponta Negra – 3/12/2026 a 13/1/2027"
-        }
-      ],
-      "description": "Evento de capacitação e venda de produtos artesanais organizado pela prefeitura local para o período natalino.",
-      "audience": "Turistas e moradores de Manaus"
-    },
-    {
       "title": "Mostra pedagógica de dança",
       "topic_key": "mostra de dança",
       "region": "Manaus",
@@ -2694,355 +3026,6 @@
       ],
       "description": "Evento temático dedicado à cultura coreana em Manaus, com foco nas festividades natalinas.",
       "audience": "Fãs de cultura coreana (K-Pop/Dramas)"
-    },
-    {
-      "topic_key": "shows e musica",
-      "title": "Turnê Sandy e Junior",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Capas para celular com arte da turnê",
-        "Acessórios para cabos (earphone wrappers)",
-        "Suporte de mesa personalizado para ingressos ou fotos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhDUTdVN0pyTlBtRHI2ZHUtYXJ0b19FSzN2Si1Nc1V3RHFtUFoxVTBaWW1NQ1RBRVB2aWtGMjBkZm9TWXYyRGN0aDZGWmhnUDZ1OGNHNlFFc0RicjVDN2N6VHVsX3VFWEdEbDQ4YXRMUUpNLVE1cTNZcEF5LV9wZ1Z6bjdqRk9Nbm05X2pBNllUUQ?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "Produto de merchandising afetivo com alto volume de interessados.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhDUTdVN0pyTlBtRHI2ZHUtYXJ0b19FSzN2Si1Nc1V3RHFtUFoxVTBaWW1NQ1RBRVB2aWtGMjBkZm9TWXYyRGN0aDZGWmhnUDZ1OGNHNlFFc0RicjVDN2N6VHVsX3VFWEdEbDQ4YXRMUUpNLVE1cTNZcEF5LV9wZ1Z6bjdqRk9Nbm05X2pBNllUUQ?oc=5",
-          "source": "news.google.com",
-          "quote": "Sandy e Junior esgotam pré-venda de seis shows após adiamento na abertura das vendas"
-        }
-      ],
-      "description": "A alta demanda por ingressos para o retorno da dupla demonstra forte apelo nostálgico.",
-      "audience": "Fãs da dupla"
-    },
-    {
-      "topic_key": "educacao e ciencia",
-      "title": "Megafauna Pré-Histórica da Amazônia",
-      "region": "Manaus",
-      "date": "2026-12-02",
-      "ideas": [
-        "Miniaturas de animais da megafauna amazônica",
-        "Quebra-cabeças 3D de fósseis",
-        "Marcadores de página com temática de animais pré-históricos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGhwbmk2b01pZnFNRllCXzF6Umx0bGZhZVB2VWhkOXFFSktzbjZ5UUpoQ04ya0lBOHFOMmVyamZOOTB3WU9seEJSRVN2NFhYVDhoNGU2N0dNWEZxbHAwU0Vub3VHcjMtbTVIUjhFTm1ZdzZLMlhKbDhxYXZVWERObndSblBSR1MtTUN4aV8yY244RW1zV0dpSENCZDJneHFHR2c4R1NodVlkSENVTlVpQi1XdU02c19tQmhOeFhCOXpBYi1USmtjZVd3?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Potencial educacional para o mercado de brinquedos pedagógicos.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGhwbmk2b01pZnFNRllCXzF6Umx0bGZhZVB2VWhkOXFFSktzbjZ5UUpoQ04ya0lBOHFOMmVyamZOOTB3WU9seEJSRVN2NFhYVDhoNGU2N0dNWEZxbHAwU0Vub3VHcjMtbTVIUjhFTm1ZdzZLMlhKbDhxYXZVWERObndSblBSR1MtTUN4aV8yY244RW1zV0dpSENCZDJneHFHR2c4R1NodVlkSENVTlVpQi1XdU02c19tQmhOeFhCOXpBYi1USmtjZVd3?oc=5",
-          "source": "news.google.com",
-          "quote": "Livro infantil sobre a megafauna pré-histórica da Amazônia será lançado em Manaus"
-        }
-      ],
-      "description": "Lançamento de material educativo sobre a fauna histórica da região amazônica.",
-      "audience": "Público infantil e estudantes"
-    },
-    {
-      "topic_key": "musica e arte",
-      "title": "Festival de Violoncelos Sesc AM",
-      "region": "Manaus",
-      "date": "2026-12-02",
-      "ideas": [
-        "Suporte para metrônomo portátil",
-        "Suporte de parede para instrumentos musicais de corda",
-        "Acessório organizador de partituras (estante de mesa)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUMtWU1hWERxeHNRakNrYjZMdGUyRXc4OU5ZLWJiQUNwMmdQbGRhTFdsU0p3bHVodzAtc3d0ODlORXE4RUxLLXVmenNwWGg4cUh6enl1bGlPdHdQRE1YWERqMmxFVktYNEpvYlRpcU13OTZCbWtIMTVaWFNJTkJDb0dqazc5R1RLckxaRkF5bGVETzY4QzF5S0QwTTJyd2RHRWRyaW4xc3ZHRVlhRy1HdlZLWGNHY216Zm1sRmZ1d1o0SF9BalhsLWtuUjBvaXJqaS1J?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "curta",
-      "relevance": "Nicho de músicos profissionais e amadores busca acessórios de organização e suporte.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMUMtWU1hWERxeHNRakNrYjZMdGUyRXc4OU5ZLWJiQUNwMmdQbGRhTFdsU0p3bHVodzAtc3d0ODlORXE4RUxLLXVmenNwWGg4cUh6enl1bGlPdHdQRE1YWERqMmxFVktYNEpvYlRpcU13OTZCbWtIMTVaWFNJTkJDb0dqazc5R1RLckxaRkF5bGVETzY4QzF5S0QwTTJyd2RHRWRyaW4xc3ZHRVlhRy1HdlZLWGNHY216Zm1sRmZ1d1o0SF9BalhsLWtuUjBvaXJqaS1J?oc=5",
-          "source": "news.google.com",
-          "quote": "'Festival de Violoncelos Sesc AM' tem programação com oficinas, concertos e convidados em Manaus"
-        }
-      ],
-      "description": "Evento focado em música erudita e instrumental com foco em violoncelos.",
-      "audience": "Músicos e estudantes de música"
-    },
-    {
-      "topic_key": "acessorios magneticos modulares",
-      "title": "Suporte Magnético Mag Pal",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Suporte magnético para cabos organizadores",
-        "Base modular de mesa com sistema de encaixe magnético",
-        "Suporte magnético para ferramentas de bancada"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0piRWdaV2FraDhaS1J4cm1URUlZdW9jdF8tMnlFS2Vlb2xrbnpQWURHM1BsWUxMTU84MHNmRUFzeXpKZGJ5eVRnZWZYcUlpMmxrSzJkSEd5V3g5RUtSNzVCd1RENEdGY2VFUklfeXdLRUd4Wk50cElTY3NDS0FuOGJkQnQ5ZFVGSFBaUzBiTktEd3Y0bzNXTGY3V1JKSXFINnV3bkR6YXVYN21FdTJFR3d4NjJRR3FWUS1EbTA1aG9pVi1iSkg2anBTZFk2SUdQVDhXLUJR?oc=5",
-      "source": "news.google.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por organização de espaço de trabalho.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPc0piRWdaV2FraDhaS1J4cm1URUlZdW9jdF8tMnlFS2Vlb2xrbnpQWURHM1BsWUxMTU84MHNmRUFzeXpKZGJ5eVRnZWZYcUlpMmxrSzJkSEd5V3g5RUtSNzVCd1RENEdGY2VFUklfeXdLRUd4Wk50cElTY3NDS0FuOGJkQnQ5ZFVGSFBaUzBiTktEd3Y0bzNXTGY3V1JKSXFINnV3bkR6YXVYN21FdTJFR3d4NjJRR3FWUS1EbTA1aG9pVi1iSkg2anBTZFk2SUdQVDhXLUJR?oc=5",
-          "source": "news.google.com",
-          "quote": "Concurso Printables: suporte magnético Mag Pal impresso em 3D poderá tornar-se um produto de série em metal"
-        }
-      ],
-      "description": "O sucesso de um design impresso em 3D em concursos de modelagem destaca a viabilidade comercial de acessórios magnéticos modulares.",
-      "audience": "Entusiastas de setup, profissionais e makers"
-    },
-    {
-      "topic_key": "customizacao estetica de hardware",
-      "title": "Customização de Consoles e Gadgets",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Faceplates personalizadas para consoles",
-        "Suportes de parede estilizados para controles",
-        "Cases decorativos modulares para SSDs externos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZSER5TVdLeHh5ei1lNk8zTmhnTXlFVGNvdTJGVUF3eThsZ0pkOGc4WmRONl9mVkMtN3p4QzFyZTJ2QzZaMnBpZXAtMEtLYm9nUmhOYXRjOVZWbjRPTW9weHp1empKakUyZ0ZGTHNpOFFrTjNWdDBMQm13?oc=5",
-      "source": "news.google.com",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "Nicho de mercado com alto valor agregado pela personalização.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZSER5TVdLeHh5ei1lNk8zTmhnTXlFVGNvdTJGVUF3eThsZ0pkOGc4WmRONl9mVkMtN3p4QzFyZTJ2QzZaMnBpZXAtMEtLYm9nUmhOYXRjOVZWbjRPTW9weHp1empKakUyZ0ZGTHNpOFFrTjNWdDBMQm13?oc=5",
-          "source": "news.google.com",
-          "quote": "Gamer transforma visual do PS5 Pro com impressão 3D e cria uma mistura de PS2 com Xbox One"
-        }
-      ],
-      "description": "A tendência de modificar a carcaça de consoles modernos via impressão 3D atrai público entusiasta que busca estética exclusiva.",
-      "audience": "Gamers e colecionadores"
-    },
-    {
-      "topic_key": "acessorios de estimulacao sensorial",
-      "title": "Brinquedos Sensoriais",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Fidget spinners geométricos modulares",
-        "Peças táteis de encaixe para alívio de ansiedade",
-        "Quebra-cabeças articulados de textura variada"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQkNab2VoVFJOcUR4bHRSa2ZiNFdYNE8tTEktWDlkd3NEOGgzYkJ4QnlDUUt6RWZ2WFN3Vy1jS1BRUkxaSEt2V3FuaVFnQ1ViR19XRWZLckxNZ2ctSmgydW1WTmF2VkowbHVYbEUyREV5MlJsTC1wcXpXOGFpbS1rYVFDTUpuUnVYZ1EzNUEzSG9nRFoyY3BhU1JGZ2ZuWkEzbzJ4aklYOGxjQmR6aEdHRkw4eExxSG1KZzZTSGtDYndBQTR2T2JJWXVSYw?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Produto de baixo custo de material com grande impacto social.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQkNab2VoVFJOcUR4bHRSa2ZiNFdYNE8tTEktWDlkd3NEOGgzYkJ4QnlDUUt6RWZ2WFN3Vy1jS1BRUkxaSEt2V3FuaVFnQ1ViR19XRWZLckxNZ2ctSmgydW1WTmF2VkowbHVYbEUyREV5MlJsTC1wcXpXOGFpbS1rYVFDTUpuUnVYZ1EzNUEzSG9nRFoyY3BhU1JGZ2ZuWkEzbzJ4aklYOGxjQmR6aEdHRkw4eExxSG1KZzZTSGtDYndBQTR2T2JJWXVSYw?oc=5",
-          "source": "news.google.com",
-          "quote": "Brinquedos sensoriais podem ampliar as experiências de brincadeira de crianças autistas"
-        }
-      ],
-      "description": "A impressão 3D permite criar objetos sensoriais personalizados que atendem necessidades terapêuticas específicas.",
-      "audience": "Pais de crianças neurodivergentes e terapeutas"
-    },
-    {
-      "topic_key": "acessorios de robotica leve",
-      "title": "Componentes Leves para Drones",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Protetores de hélice leves e aerodinâmicos",
-        "Suportes de câmera modulares de baixo peso",
-        "Landing gear (trens de pouso) personalizados"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNenpZN2N3OUp5dV9QU0kwa05UbzNVYVdvYW5TU2c4WGVyOFRxaW01Q2E3UXVITF9tUzZTZXVQVlRfQ3lwdmVEYl9lX1RBTkxONGtpcU1Ndmk0Uy01MzQ2bmFuS1pzR1lkWHp0Rkt1cUJjWVdxREktMVdwX3NpSDFKV3J1NlVDNDBqWmFPYWFHdHVqUUhPZmlKWHExc05iSWpaQlZMa1ZZY1BYSEZHWVNMYWlrUnFfVlo2MXRnX0ZJOA?oc=5",
-      "source": "news.google.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Mercado técnico crescente com foco em performance.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNenpZN2N3OUp5dV9QU0kwa05UbzNVYVdvYW5TU2c4WGVyOFRxaW01Q2E3UXVITF9tUzZTZXVQVlRfQ3lwdmVEYl9lX1RBTkxONGtpcU1Ndmk0Uy01MzQ2bmFuS1pzR1lkWHp0Rkt1cUJjWVdxREktMVdwX3NpSDFKV3J1NlVDNDBqWmFPYWFHdHVqUUhPZmlKWHExc05iSWpaQlZMa1ZZY1BYSEZHWVNMYWlrUnFfVlo2MXRnX0ZJOA?oc=5",
-          "source": "news.google.com",
-          "quote": "Impressão 3D: filamentos reforçados com fibra de carbono reduzem o peso de drones autónomos"
-        }
-      ],
-      "description": "O uso de novos materiais possibilita a fabricação de componentes otimizados para drones e robótica amadora.",
-      "audience": "Entusiastas de drones e competidores"
-    },
-    {
-      "topic_key": "beleza e cuidados pessoais",
-      "title": "Tendência de Skincare e Acessórios de Beleza",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Organizador de pincéis modular para bancada",
-        "Suporte vertical para paletas de sombras",
-        "Base expositora giratória para batons",
-        "Dispensador de discos de algodão"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://blog.arcosscale.com.br/top-15-produtos-de-beleza-para-vender-na-shopee",
-      "source": "blog.arcosscale.com.br",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Alta rotatividade de produtos de beleza impulsiona a necessidade de acessórios organizadores fabricáveis em FDM.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://blog.arcosscale.com.br/top-15-produtos-de-beleza-para-vender-na-shopee",
-          "source": "blog.arcosscale.com.br",
-          "quote": "Os produtos de beleza mais vendidos na Shopee geralmente incluem itens de alta rotatividade e apelo em massa, como máscaras faciais (especialmente as coreanas), séruns de Vitamina C, protetores solares com cor, esponjas de maquiagem e cílios postiços"
-        }
-      ],
-      "description": "O setor de beleza no e-commerce brasileiro mantém alta demanda por itens de organização e acessórios de suporte para rotinas de skincare e maquiagem.",
-      "audience": "Consumidores entusiastas de maquiagem e profissionais de beleza"
-    },
-    {
-      "topic_key": "eventos e lembrancinhas",
-      "title": "Mercado de Brindes Personalizados",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Chaveiros personalizados com logotipos",
-        "Lembrancinhas decorativas temáticas",
-        "Displays de mesa modulares",
-        "Marcadores de página temáticos",
-        "Suportes para celular de brindes"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://regalloeventos.com.br/anuncios/brindes/manaus-am",
-      "source": "regalloeventos.com.br",
-      "category": "Eventos",
-      "horizon": "sazonal",
-      "relevance": "A capacidade de personalizar peças via FDM oferece um diferencial competitivo para o mercado de brindes locais.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://regalloeventos.com.br/anuncios/brindes/manaus-am",
-          "source": "regalloeventos.com.br",
-          "quote": "Brindes personalizados para festas. A partir de R$5,50."
-        }
-      ],
-      "description": "Há uma busca constante por brindes personalizados para eventos em Manaus, com foco em custo-benefício para festas e corporativo.",
-      "audience": "Organizadores de eventos e clientes em busca de lembrancinhas de baixo custo."
-    },
-    {
-      "topic_key": "utensilios domesticos",
-      "title": "Utilidades Domésticas Práticas",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Suporte dobrável para tablets e smartphones",
-        "Dispensadores de palitos de dente funcionais",
-        "Suportes para latas de bebidas",
-        "Clips e organizadores para cozinha"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.youtube.com/watch?v=VIACrLSTucM",
-      "source": "www.youtube.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Produtos funcionais e de nicho possuem valor percebido imediato em vídeos de demonstração de utilidade.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://www.youtube.com/watch?v=VIACrLSTucM",
-          "source": "www.youtube.com",
-          "quote": "Tri-Angle Phone / Tablet Stand, Can holder, Air Duster, Toothpick Dispenser, Instant Can cooler, Pringles Removal Tray with Lid, Card Shuffler, Scoop 'n Slide"
-        }
-      ],
-      "description": "Objetos que resolvem problemas triviais do dia a dia, como organizar latas na geladeira ou apoiar dispositivos, possuem alto apelo para impressão 3D.",
-      "audience": "Consumidores domésticos focados em praticidade"
-    },
-    {
-      "topic_key": "argentina",
-      "title": "argentina",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [],
-      "category": "Outros",
-      "horizon": "desconhecida",
-      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
-      "source": "Google Trends",
-      "url": "https://trends.google.com/trending/rss?geo=BR",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://trends.google.com/trending/rss?geo=BR",
-          "source": "Google Trends",
-          "traffic": "500+"
-        }
-      ],
-      "search_volume_label": "500+"
-    },
-    {
-      "topic_key": "eventos musicais",
-      "title": "Turnê Sandy e Junior",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Chaveiros personalizados com logo da dupla",
-        "Suporte para celular temático",
-        "Miniatura decorativa de microfone vintage"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhDUTdVN0pyTlBtRHI2ZHUtYXJ0b19FSzN2Si1Nc1V3RHFtUFoxVTBaWW1NQ1RBRVB2aWtGMjBkZm9TWXYyRGN0aDZGWmhnUDZ1OGNHNlFFc0RicjVDN2N6VHVsX3VFWEdEbDQ4YXRMUUpNLVE1cTNZcEF5LV9wZ1Z6bjdqRk9Nbm05X2pBNllUUQ?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "sazonal",
-      "relevance": "Alta procura por produtos relacionados ao tema devido ao impacto nostálgico e popularidade dos artistas.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQjhDUTdVN0pyTlBtRHI2ZHUtYXJ0b19FSzN2Si1Nc1V3RHFtUFoxVTBaWW1NQ1RBRVB2aWtGMjBkZm9TWXYyRGN0aDZGWmhnUDZ1OGNHNlFFc0RicjVDN2N6VHVsX3VFWEdEbDQ4YXRMUUpNLVE1cTNZcEF5LV9wZ1Z6bjdqRk9Nbm05X2pBNllUUQ?oc=5",
-          "source": "news.google.com",
-          "quote": "Sandy e Junior: pré-venda de ingressos reúne 150 mil fãs em fila online"
-        }
-      ],
-      "description": "O anúncio da turnê gerou uma demanda massiva por ingressos, indicando forte engajamento de fãs.",
-      "audience": "Fãs da dupla Sandy e Junior"
-    },
-    {
-      "topic_key": "cinema",
-      "title": "Lançamento The Chosen: Crucificação",
-      "region": "Brasil",
-      "date": "2026-12-02",
-      "ideas": [
-        "Cruz decorativa de mesa articulada",
-        "Estojo temático para bíblias ou livros",
-        "Suporte de parede para quadros bíblicos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzFaR0J5X2ZBWEZBTWtvLU0wZTFkWWtRTl9xM3YyaUNwd2xVNDVYNTl4NFhtNzBsMEhMeFE0MjlzUjcyY2Q2MWFoZHpmVnpNS3hjRzJGTUdqcEtkMmFudVFManRKWVZkS1NnSXBnZklkd0NrNFVKWmJkaFdTRk9PME1ZVWFSUHRCcUg1R0tJVUJnOF9RS01uYktIVV82MTA4SVdrU3VZRDczR1FLZVE?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "Público fiel que valoriza artigos temáticos relacionados à fé e entretenimento.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQzFaR0J5X2ZBWEZBTWtvLU0wZTFkWWtRTl9xM3YyaUNwd2xVNDVYNTl4NFhtNzBsMEhMeFE0MjlzUjcyY2Q2MWFoZHpmVnpNS3hjRzJGTUdqcEtkMmFudVFManRKWVZkS1NnSXBnZklkd0NrNFVKWmJkaFdTRk9PME1ZVWFSUHRCcUg1R0tJVUJnOF9RS01uYktIVV82MTA4SVdrU3VZRDczR1FLZVE?oc=5",
-          "source": "news.google.com",
-          "quote": "‘The Chosen: Crucificação’ ganha data de estreia oficial nos cinemas do Brasil"
-        }
-      ],
-      "description": "Série de sucesso religioso finalizando temporada nos cinemas brasileiros.",
-      "audience": "Público cristão e fãs da série"
     }
   ],
   "coverage": {
