@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "products": [
     {
       "id": "mps5",
@@ -513,6 +513,27 @@
     }
   ],
   "opportunities": [
+    {
+      "topic_key": "premios globo de ouro",
+      "title": "prêmios globo de ouro",
+      "region": "Brasil",
+      "date": "2026-12-07",
+      "ideas": [],
+      "category": "Outros",
+      "horizon": "desconhecida",
+      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
+      "source": "Google Trends",
+      "url": "https://trends.google.com/trending/rss?geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-07",
+          "url": "https://trends.google.com/trending/rss?geo=BR",
+          "source": "Google Trends",
+          "traffic": "200+"
+        }
+      ],
+      "search_volume_label": "200+"
+    },
     {
       "topic_key": "concursos publicos",
       "title": "Concurso Manausprev",
@@ -3299,43 +3320,21 @@
           "quote": "Crunchyroll apresenta: KiniOto"
         }
       ]
-    },
-    {
-      "topic_key": "miraculous",
-      "title": "Miraculous",
-      "region": "Brasil",
-      "category": "Cultura",
-      "date": "2026-12-04",
-      "ideas": [
-        "Bases universais para figuras"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação ou exposição pública; demanda e vendas de impressão 3D não verificadas.",
-      "source": "CCXP26",
-      "url": "https://www.ccxp.com.br/programacao/",
-      "observations": [
-        {
-          "date": "2026-12-04",
-          "url": "https://www.ccxp.com.br/programacao/",
-          "source": "CCXP26",
-          "quote": "Miraculous: Novos Heróis. Novos Poderes. Novos Inimigos."
-        }
-      ]
     }
   ],
   "coverage": {
     "queries_planned": 16,
-    "indexed_results": 486,
-    "rss_results": 205,
+    "indexed_results": 481,
+    "rss_results": 203,
     "rss_feeds_ok": 7,
-    "new_evidence": 3,
+    "new_evidence": 0,
     "niches": [
-      "bebês decoração sem contato",
-      "cafeteria acessórios sem contato alimentar",
-      "organização armários gavetas",
-      "aquarismo acessórios externos",
-      "camping organização"
+      "lojas vitrines etiquetas",
+      "hobbies pintura miniaturas",
+      "informática suportes periféricos",
+      "datas comemorativas presentes",
+      "organizadores de controles remotos"
     ],
-    "date": "2026-12-06"
+    "date": "2026-12-07"
   }
 }
