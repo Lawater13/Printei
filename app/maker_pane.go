@@ -148,13 +148,27 @@ func runMakerPane(root,parentArg,dir string){
  showWindow:=user32.NewProc("ShowWindow");position:=user32.NewProc("SetWindowPos")
  apply:=func(){
   var state makerPaneState
-  if !makerRead(filepath.Join(dir,"command.json"),&state)||state==last{return}
+  if !makerRead(filepath.Join(dir,"command.json"),&state){return}
   if state.Show&&(state.Width<50||state.Height<50||state.Width>20000||state.Height>20000||state.X<0||state.Y<0){return}
-  if state.Show{
-   position.Call(host,0,uintptr(state.X),uintptr(state.Y),uintptr(state.Width),uintptr(state.Height),0x0010)
-   if rect,e:=p.GetController().GetBounds();e==nil{rect.Left=0;rect.Top=0;rect.Right=int32(state.Width);rect.Bottom=int32(state.Height);_=p.GetController().PutBounds(*rect)}
-   _=p.NotifyParentWindowPositionChanged();_=p.Show();showWindow.Call(host,4)
-  }else{_=p.Hide();showWindow.Call(host,0)}
+  // Reconcile native geometry even when the browser's CSS rectangle is unchanged.
+  // Cross-process child windows can move during resize, restore and DPI changes.
+  var client,actual struct{ Left,Top,Right,Bottom int32 }
+  parentOK,_,_:=user32.NewProc("GetClientRect").Call(parent,uintptr(unsafe.Pointer(&client)))
+  minimized,_,_:=user32.NewProc("IsIconic").Call(parent)
+  width,height:=state.Width,state.Height
+  if width>int(client.Right)-state.X{width=int(client.Right)-state.X}
+  if height>int(client.Bottom)-state.Y{height=int(client.Bottom)-state.Y}
+  visible,_,_:=user32.NewProc("IsWindowVisible").Call(host)
+  if state.Show&&parentOK!=0&&minimized==0&&width>=50&&height>=50{
+   got,_,_:=user32.NewProc("GetWindowRect").Call(host,uintptr(unsafe.Pointer(&actual)))
+   // Map both corners to the parent's client coordinate space.
+   user32.NewProc("MapWindowPoints").Call(0,parent,uintptr(unsafe.Pointer(&actual)),2)
+   changed:=got==0||actual.Left!=int32(state.X)||actual.Top!=int32(state.Y)||actual.Right-actual.Left!=int32(width)||actual.Bottom-actual.Top!=int32(height)
+   if changed{position.Call(host,0,uintptr(state.X),uintptr(state.Y),uintptr(width),uintptr(height),0x0014)}
+   if rect,e:=p.GetController().GetBounds();e==nil&&(rect.Left!=0||rect.Top!=0||rect.Right!=int32(width)||rect.Bottom!=int32(height)){rect.Left=0;rect.Top=0;rect.Right=int32(width);rect.Bottom=int32(height);_=p.GetController().PutBounds(*rect)}
+   _=p.NotifyParentWindowPositionChanged()
+   if visible==0||!last.Show{_=p.Show();showWindow.Call(host,4)}
+  }else if visible!=0||last.Show{_=p.Hide();showWindow.Call(host,0)}
   if state.Sequence!=last.Sequence{
    status.Loaded=false;report()
    switch state.Action{
