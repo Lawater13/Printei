@@ -1,4 +1,5 @@
-## Printei V8.180
-- Corrige a recuperação de arquivos MakerWorld usando a rota autenticada de instância e uma alternativa de perfil.
-- Valida a associação do perfil ao modelo e oferece diagnóstico HTTP sem expor credenciais.
-- Afeta abertura no Bambu Studio e adaptação A1 Mini.
+# Printei Hub V8.212
+
+- Correção de posicionamento e visibilidade do painel MakerWorld em redimensionamento, restauração e troca de abas.
+- Inclui as melhorias de interface até V8.211.
+- Sem alterações na autenticação ou no formato dos registros Cloud.
