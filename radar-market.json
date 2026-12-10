@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "products": [
     {
       "id": "mps5",
@@ -552,9 +552,852 @@
           "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original."
         }
       ]
+    },
+    {
+      "id": "mg2cfff6e29e55a23",
+      "name": "Organizador de cabos em sintético",
+      "region": "Brasil",
+      "evidence": [
+        {
+          "kind": "supply",
+          "source": "www.instagram.com",
+          "url": "https://www.instagram.com/reel/DSDqHCZEmcX",
+          "date": "2026-12-09",
+          "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original."
+        }
+      ]
+    },
+    {
+      "id": "mg1ce733306258010",
+      "name": "Plaquinha Instagram NFC + QR Code Personalizada",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "supply",
+          "source": "www.olx.com.br",
+          "url": "https://www.olx.com.br/comercio-e-escritorio/equipamentos/estado-am/regiao-de-manaus/manaus/jorge-teixeira",
+          "date": "2026-12-09",
+          "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original."
+        }
+      ]
     }
   ],
   "opportunities": [
+    {
+      "topic_key": "organizacao domestica",
+      "title": "Tendência de organização residencial",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Organizador de gaveta modular",
+        "Suporte de parede para utensílios",
+        "Divisor de prateleira",
+        "Suporte de esponja autoadesivo",
+        "Suporte para cabos e carregadores",
+        "Suporte para acessórios de maquiagem"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://topachadinhos.com.br/guia/achadinhos-shopee-cozinha",
+      "source": "topachadinhos.com.br",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Alta demanda por produtos de baixo custo e utilidade prática para organização.",
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "url": "https://topachadinhos.com.br/guia/achadinhos-shopee-cozinha",
+          "source": "topachadinhos.com.br",
+          "quote": "A cozinha é onde os achadinhos da Shopee mais fazem diferença no dia a dia: potes que fecham de verdade, utensílios que não riscam a panela e organizadores que liberam espaço na pia."
+        },
+        {
+          "date": "2026-12-09",
+          "url": "https://www.achadinhosdashopeeparacasa.com.br/ofertas/produtos-mais-vendidos-na-shopee",
+          "source": "www.achadinhosdashopeeparacasa.com.br",
+          "quote": "Os organizadores ajudam a manter roupas, acessórios e utensílios organizados, sendo um dos campeões de vendas."
+        }
+      ],
+      "description": "Organizadores de casa e acessórios pessoais figuram como itens de alta rotatividade e demanda constante.",
+      "audience": "Consumidores domésticos e entusiastas de organização"
+    },
+    {
+      "topic_key": "tecnologia",
+      "title": "Organização Residencial (Marketplace)",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Divisórias modulares para gavetas",
+        "Suporte para cabos e fios de mesa",
+        "Ganchos adesivos ou de pressão para parede",
+        "Suporte vertical para utensílios de cozinha",
+        "Base de carregamento de celular decorativa",
+        "Suporte para tablet estilo mascote",
+        "Case para fones sem fio personalizada",
+        "Organizador de cabos minimalista"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://gosmarter.com.br/produtos-mais-vendidos-marketplace-2026",
+      "source": "gosmarter.com.br",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "Tendência de personalização de espaços de trabalho com elementos minimalistas/fofos.",
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "url": "https://gosmarter.com.br/produtos-mais-vendidos-marketplace-2026",
+          "source": "gosmarter.com.br",
+          "quote": "Em 2026, organização e praticidade seguem como motores de compra por impulso"
+        },
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZU5FVWNReVNfWThUQjRnMEZ6UE5LQ251aDM0V3FNZ0owaE9fN2dEazRCaktsY0FDdTVESGwxVDNvZHI3Qkl1MEFCVnd0YktIdjZUOE1yaDVWejJPQmFDNkhBM0ZJRnlnWjI4bDh0bk41WEtYY3RVVG5RcUxva2lfTnBReVpOM21ueDhVOEl2cmNTeVdYS19FOA?oc=5",
+          "source": "news.google.com",
+          "quote": "Google entra na onda de agentes fofinhos e lança Gemini Minis"
+        }
+      ],
+      "description": "Lançamento de agentes de IA com design focado em estética amigável e compacta.",
+      "audience": "Entusiastas de tecnologia e design"
+    },
+    {
+      "topic_key": "cultura gamer",
+      "title": "Cultura Gamer (GTA 6 e Zelda)",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Suporte de controle estilizado inspirado em ícones de jogos",
+        "Display para cartuchos ou mídias físicas",
+        "Luminária de mesa com logo minimalista de jogo",
+        "Organizador de cabos com design de elementos do jogo",
+        "Chaveiros temáticos dos personagens principais",
+        "Suporte de controle com temática urbana",
+        "Display colecionável para edição de colecionador"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.acidadeon.com/campinas/lazer-e-cultura/veja-trends-memes-e-receitas-que-marcaram-2026",
+      "source": "www.acidadeon.com",
+      "category": "Games",
+      "horizon": "contínua",
+      "relevance": "O forte apelo cultural da franquia gera demanda por itens colecionáveis e acessórios de setup gamer temáticos.",
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "url": "https://www.acidadeon.com/campinas/lazer-e-cultura/veja-trends-memes-e-receitas-que-marcaram-2026",
+          "source": "www.acidadeon.com",
+          "quote": "BTS, GTA 6 e Zelda movimentaram a cultura pop"
+        },
+        {
+          "date": "2026-12-09",
+          "url": "https://cut.pro/pt-BR/blog/tiktok-retrospectiva-2026-trends-brasil",
+          "source": "cut.pro",
+          "quote": "GTA VI no topo dos games"
+        }
+      ],
+      "description": "O jogo GTA VI consolidou-se como o título mais popular e aguardado no cenário de games em 2026.",
+      "audience": "Gamers e fãs de cultura pop"
+    },
+    {
+      "topic_key": "cultura pop",
+      "title": "Nostalgia e Retro Aesthetics",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Chaveiros de console de videogame antigo",
+        "Suporte para fone de ouvido estilo retro",
+        "Caixas decorativas com design vintage",
+        "Quadros decorativos vazados com silhuetas icônicas",
+        "Suporte para controle remoto temático",
+        "Organizador de mesa personalizado com bordas estilo novela",
+        "Marcador de página temático de varinha",
+        "Suporte de porta estilo vassoura voadora"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.instagram.com/popular/makerworld-most-downloaded-models-2026",
+      "source": "www.instagram.com",
+      "category": "Cultura",
+      "horizon": "contínua",
+      "relevance": "Base de fãs extremamente fiel e alta procura por itens colecionáveis.",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://www.instagram.com/popular/makerworld-most-downloaded-models-2026",
+          "source": "www.instagram.com",
+          "quote": "Nostalgia, Retro Aesthetics, and Pop Culture Designs"
+        },
+        {
+          "date": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVmlkZVNYWG9sVE82czNiaUJZWUUtNjhfNUJ1b2VEd05pWV9vdUlLWkJlUFAtTlRMYkxpTnIwSDFZZVYzNzBGdDdZQmpxb1ZQa2VqaHNCcjVyOGcxaE14ZzRHSWoxMEw5V0NRWVNTQWczUkpLVHhIa3l0Nm5mbGpWbWg5eFUtcGJiS3pXbmQ0ZF8zdnNWSktPZjc2eTZwQkdyU1VXVmdnTXdXd1p1QTJyOWFsWWNpeW9HRURQV3Ayc3AxTWxw0gHTAUFVX3lxTFB1ZGwyX0VEamt2Qk05cGhFa3o2ZHNVeWlHUW4tZWdRVTlwclhSNnpSMms3ZFZ1STlSTXUyOTRTaHA5TmYyRGhNa1ZQcjctTzJrLUU4SzFRWTktcUJJaXNuNDNPT2Q4WlRrUF9qM1dYOHphM2I1LUlYMlp6WEtOTTEwRHladWNwLWhUZk1UT2xfMjVrcEZONlJBdmxpSmg3RU53RVpYZFl0WDREQlB0QmJNVm5RdElrUl9TX1lwcmN4NGwwYWx6bERab0JSQ3otU0xXVXc?oc=5",
+          "source": "news.google.com",
+          "quote": "Carminha e Nina aparecem em primeiras cenas de Avenida Brasil 2"
+        },
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93VElHZHUxa3lNeEJrNm5veEZ5SERQbEIzZEtaTW9odnVnSWJqd2k0TDl0VVlMb2UtUXl1RFRLLXltX0VWMzcxRFdLYjIyZkZLdmV0QndPSGs4clVIZDMtZEFzYUxabGJMZTBVZ0JCS0rSAXZBVV95cUxNUFBxY2k5NUlKMmJ3QVMwckVKWGlTU3NVMm5DRHE4dGdsWXVuMXRoNTRPRjFyZjlhc21VSC10dzFRa0NjVzNaWkJnbWZmeVZscUVnaFhOM0pHLVBsdGlxT2thSGRmMUR1eU9JTVlUcDF3dkNuckpR?oc=5",
+          "source": "news.google.com",
+          "quote": "Com a estreia na HBO cada vez mais perto, J.K. Rowling dá sua opinião sem filtros sobre a série"
+        }
+      ],
+      "description": "Expectativa pela nova adaptação televisiva do universo de Harry Potter pela HBO.",
+      "audience": "Fãs da saga literária e cinematográfica"
+    },
+    {
+      "topic_key": "eventos esportivos",
+      "title": "Mascote Copa do Mundo Feminina 2027",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Estatueta decorativa da arara-azul Zanara",
+        "Molde para cortador de biscoitos temático",
+        "Suporte de celular decorado com a mascote",
+        "Medalhas comemorativas personalizadas",
+        "Suporte para medalhas de parede",
+        "Figurinos e chaveiros de esportistas"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZnhpdWRUYnhQSnl0TkdueFJNQVhsVzUzUWNBVFkzUkQ3ZzRSMlRodlY3QkxXTnpNdlQ3QjNsREtCdG1RbkhSMFc0aXFnblRJSGRqTGZBYlVVc0x5QkRfcjNLOFgxNmpieDZDNE14Y3QteEdpYWNWWFpYWE5VNFpNVG12cWEtN19ZY2hOOHBZVkdldy1kYUlSYzVpbUQzTTRoMlM2R3FhQnd5MTREc2VZaGszZWpDVVl3N2s2THQ0RVdKSTNQRUprWlVQTF94TGZVVWZGOWVLRXZKZUpiUnVyQW1iT2tMVDBXa0tTOEdEQdIB_gFBVV95cUxPQk1qamtYaTdZY0l3N0JDSHM1dnNMUURUOThYdXM0RG11M2JxRnFwSjM2R09Pc211V1V3WVZOMkJPd2JHaVV2ZDhSUnBERmxPeDNWMmdYUFExMzRiZTBjVWVTdDNaWUlkcEV1eDNuQ3JwODJjOW5XU3kwN2JpUmhYNUdRUFhPWlJUYXh6ZTA1ZHpvaFRic2tXeHBjX2h4UkhNMmlSTkFXc1BLSElNb3I1cTZVUHVHVG1UQXhGQllxdFhfWlE3WU5nUF9vNnA3WFMya0JubjdINXM0Q3JCWW1DNXpzS3BQTXc0V3RuZ0Uxc2ZzOXpFLUZMb0ZVa2dGUQ?oc=5",
+      "source": "news.google.com",
+      "category": "Esportes",
+      "horizon": "sazonal",
+      "relevance": "A conexão emocional com o evento esportivo cria mercado para produtos funcionais de organização e itens colecionáveis.",
+      "observations": [
+        {
+          "date": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZnhpdWRUYnhQSnl0TkdueFJNQVhsVzUzUWNBVFkzUkQ3ZzRSMlRodlY3QkxXTnpNdlQ3QjNsREtCdG1RbkhSMFc0aXFnblRJSGRqTGZBYlVVc0x5QkRfcjNLOFgxNmpieDZDNE14Y3QteEdpYWNWWFpYWE5VNFpNVG12cWEtN19ZY2hOOHBZVkdldy1kYUlSYzVpbUQzTTRoMlM2R3FhQnd5MTREc2VZaGszZWpDVVl3N2s2THQ0RVdKSTNQRUprWlVQTF94TGZVVWZGOWVLRXZKZUpiUnVyQW1iT2tMVDBXa0tTOEdEQdIB_gFBVV95cUxPQk1qamtYaTdZY0l3N0JDSHM1dnNMUURUOThYdXM0RG11M2JxRnFwSjM2R09Pc211V1V3WVZOMkJPd2JHaVV2ZDhSUnBERmxPeDNWMmdYUFExMzRiZTBjVWVTdDNaWUlkcEV1eDNuQ3JwODJjOW5XU3kwN2JpUmhYNUdRUFhPWlJUYXh6ZTA1ZHpvaFRic2tXeHBjX2h4UkhNMmlSTkFXc1BLSElNb3I1cTZVUHVHVG1UQXhGQllxdFhfWlE3WU5nUF9vNnA3WFMya0JubjdINXM0Q3JCWW1DNXpzS3BQTXc0V3RuZ0Uxc2ZzOXpFLUZMb0ZVa2dGUQ?oc=5",
+          "source": "news.google.com",
+          "quote": "Fifa revela mascote da Copa do Mundo Feminina de 2027; conheça a arara-azul Zanara"
+        },
+        {
+          "date": "2026-12-09",
+          "url": "https://www.itatiaia.com.br/brasil/2024/12/10/google-divulga-os-assuntos-mais-buscados-no-brasil-em-2024-veja-lista-com-memes-personalidades-e-assuntos",
+          "source": "www.itatiaia.com.br",
+          "quote": "Entre os acontecimentos, o mais pesquisado foi a Olimpíada de Paris."
+        }
+      ],
+      "description": "O interesse em eventos multiesportivos impulsiona a busca por produtos de recordação e organização de mérito esportivo.",
+      "audience": "Atletas amadores e fãs de esportes"
+    },
+    {
+      "topic_key": "economia criativa",
+      "title": "Artesanato Reciclado em Manaus",
+      "region": "Manaus",
+      "date": "2026-12-09",
+      "ideas": [
+        "Vaso de plantas modular de encaixe rápido",
+        "Enfeite de Natal geométrico impresso",
+        "Base para porta-copos (coaster) com motivos amazônicos",
+        "Brincos e acessórios geométricos leves",
+        "Displays de mesa para exposição de produtos",
+        "Suportes para celulares em design orgânico",
+        "Chaveiros personalizados com logotipos de marcas"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc0c2M0ZiSC1LcC12UDNjbjE4UHJlcFJ1ckxpY3JiZm9HOEJvQ0dmTlE2cHJxb2xiRGRQa2xqOEczN0pUQ1dDVnhaV0dnZUtyR1FQXzRMaTVGVG5rbWZ3LUZqX0hFWWJmb1A5NG45RjBwSm5GcERqMVVLcjlyQlpGcGVvU2wyV1BJbmIwa1N2elF1Z0N3MVE?oc=5",
+      "source": "news.google.com",
+      "category": "Eventos",
+      "horizon": "curta",
+      "relevance": "Espaço ideal para validar produtos impressos em 3D de pequeno porte.",
+      "observations": [
+        {
+          "date": "2026-12-06",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc0c2M0ZiSC1LcC12UDNjbjE4UHJlcFJ1ckxpY3JiZm9HOEJvQ0dmTlE2cHJxb2xiRGRQa2xqOEczN0pUQ1dDVnhaV0dnZUtyR1FQXzRMaTVGVG5rbWZ3LUZqX0hFWWJmb1A5NG45RjBwSm5GcERqMVVLcjlyQlpGcGVvU2wyV1BJbmIwa1N2elF1Z0N3MVE?oc=5",
+          "source": "news.google.com",
+          "quote": "Reciclagem vira renda extra no Natal para artesã em Manaus"
+        },
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYVBlQjI4X3FDNEFQTkZEVVliRERHOXIwWElrTmF5ZFlfamlIeUdIUEx6SG9OOUpNUENELWMyOWJidklONTRid05ZYmZqaUYzcFotV1Y3UjVyVVdKU1FyeXFmYWRyRjRQMDZuSFpITDhyTVY4V2lmc2RrVmZaU1FVQng4WjVrTk5aMy04X3RteXg3VjNBeVJ2Y05uTFpKamRVam9WWnA4dkw4cUl0eU56dU9MM0lNNlZYdFh6WXZRdl9aYUhLSjhrUG9rNWxqWC1VNXpOOC1ZanNJVERtampubi1kOUpkLXFf?oc=5",
+          "source": "news.google.com",
+          "quote": "'Festival Criativa Hub' transforma Ruas do Centro de Manaus em palco de shows, moda e feira criativa"
+        }
+      ],
+      "description": "Evento de rua em Manaus focado em moda, design e cultura, ideal para exposição de produtos manufaturados.",
+      "audience": "Público jovem e interessado em moda e design criativo."
+    },
+    {
+      "topic_key": "impressao 3d",
+      "title": "Popularidade de Impressão 3D de Personagens",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Bonecos articulados modulares customizáveis",
+        "Acessórios para figuras articuladas (mini-ferramentas)",
+        "Suportes temáticos para fones de ouvido",
+        "Displays organizadores para figuras de coleção",
+        "Lithophanes personalizados (fotos em luz)",
+        "Cortadores de biscoito temáticos de Natal",
+        "Toppers para bolos de festa de fim de ano",
+        "Organizadores de mesa personalizados"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://tamotudo3d.com.br/blog/produtos-3d-mais-vendidos-shopee-mercado-livre",
+      "source": "tamotudo3d.com.br",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "Baixo custo de produção e alta margem em itens customizados feitos na A1 Mini.",
+      "observations": [
+        {
+          "date": "2026-12-06",
+          "url": "https://tamotudo3d.com.br/blog/produtos-3d-mais-vendidos-shopee-mercado-livre",
+          "source": "tamotudo3d.com.br",
+          "quote": "Boneco articulado Lucky 13 com acessórios (impressão 3D) | R$24 | +1000 vendidos"
+        },
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPQkFCOTN5cTdqN2p0blVfUUNCSjZUcU1zYXhhazVZc0wtTzBZREVyUTNTYTVRYUtPbmN4N2xmckJVbjBWVm0tS2NzMTVIVzRGYUJncWV1MXJOeXNYQ2dKSzVrN2QzaGdsa2owMlZfS0FKNmNQb1hWTWhXVXUxaEJid0c5eVBzWktJQ0Nlb1cxQkw0M1R1Y25sX0JhMEJ3RERid0Facl9wdThSaVd6Y0JpdHRZOTlDY2NpNUlnbFpMVDlENWlBaGV3Nkd1bm5xTFhyQXlBWWx3MUVLc1dUREpUZ0pyT0I1LThMOXRBYU40UURPOHhkQnfSAfYBQVVfeXFMT0JBQjkzeXE3ajdqdG5VX1FDQko2VHFNc2F4YWs1WXNMLU8wWURFclEzU2E1UWFLT25jeDdsZnJCVW4wVlZtLUtjczE1SFc0RmFCZ3FldTFyTnlzWENnSks1azdkM2hnbGtqMDJWX0tBSjZjUG9YVk1oV1V1MWhCYndHOXlQc1pLSUNDZW9XMUJMNDNUdWNubF9CYTBCd0REYndBWnJfcHU4UmlXemNCaXR0WTk5Q2NjaTVJZ2xaTFQ5RDVpQWhldzZHdW5ucUxYckF5QVlsdzFFS3NXVERKVGdKck9CNS04TDl0QWFONFFETzh4ZEJ3?oc=5",
+          "source": "news.google.com",
+          "quote": "Fotografia e impressão 3D ajudam empreendedores a aumentar renda no Natal"
+        }
+      ],
+      "description": "Utilização da tecnologia de impressão 3D para criação de produtos personalizados que geram renda extra para empreendedores.",
+      "audience": "Empreendedores e criadores de conteúdo para venda de brindes personalizados."
+    },
+    {
+      "topic_key": "sazonalidade natalina",
+      "title": "Bazar de Natal em Manaus",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Enfeites natalinos modulares para montagem sem suporte",
+        "Formas para biscoitos em filamento PLA atóxico",
+        "Miniaturas de Papai Noel articuladas em 180mm",
+        "Suportes decorativos para cartões de Natal"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3VFN0g4RXBmSUhaTWlDbFI0cUNTYy1PMThfbllPdFlWV0RqMldrb3lybkZqRXowQmphTlNfTUhOLUM1SkUwU0RTcV9vSnh6LWZUVnRRYkJxMndsakVJYlJaUXRJRFlRNmYzS1VDSzIxWHl3QVZ5bkRMLU5PLWlzNm9wS2JjT1pjaDdUOEJXSmI?oc=5",
+      "source": "news.google.com",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "Alta demanda por decorações e acessórios personalizados em períodos festivos de fim de ano.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV3VFN0g4RXBmSUhaTWlDbFI0cUNTYy1PMThfbllPdFlWV0RqMldrb3lybkZqRXowQmphTlNfTUhOLUM1SkUwU0RTcV9vSnh6LWZUVnRRYkJxMndsakVJYlJaUXRJRFlRNmYzS1VDSzIxWHl3QVZ5bkRMLU5PLWlzNm9wS2JjT1pjaDdUOEJXSmI?oc=5",
+          "source": "news.google.com",
+          "quote": "Shopping Phelippe Daou recebe ‘Bazar de Natal’ nesta sexta-feira com presença do Papai Noel"
+        }
+      ],
+      "description": "Evento sazonal realizado no Shopping Phelippe Daou, em Manaus, com foco em comércio local e presença temática do Papai Noel.",
+      "audience": "Famílias e consumidores em busca de itens decorativos e presentes"
+    },
+    {
+      "topic_key": "tecnologia espacial",
+      "title": "Acordo NASA e Itália para Habitação Lunar",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Modelos em escala de módulos habitacionais lunares",
+        "Réplicas de telescópios espaciais como o Nancy Grace Roman",
+        "Organizador de mesa em formato de base lunar",
+        "Estojo rígido para componentes eletrônicos estilo sci-fi"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNWxFUEFoanNZTmJzMV80X1lkQkJCSmtuYTlKYVRCdmpUNXlBdldjMEMxSXc4X29DNGtDbUl1b05ZaGRqYm92WWZaWXZ5OG5qYWNIeTdkU29vSng2ZC1BN3BER2J2TGZWdGRObWdSTU5ldGlLVGZDQ2tVRS3SAYsBQVVfeXFMT1J3V2xUUmoxSlZ3cFp2UTZrZW9rZjVZVndwdWVYNU5HZ1F1ZDNKX3ZfcjRHUFE3UkI2VTgzY3BjdW9nTDFDZ0MwSTVOQy1ENHEzQm5OX0d1X2Y3a1ZKdUxxMFRzWm51SndWVnpSaGJnWDJRNWtYUVFGbXRxVTB5cHFuOWtMVVRUUkNFUQ?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "O tema gera curiosidade pública e apelo para itens colecionáveis e de decoração voltados ao espaço.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBpNWxFUEFoanNZTmJzMV80X1lkQkJCSmtuYTlKYVRCdmpUNXlBdldjMEMxSXc4X29DNGtDbUl1b05ZaGRqYm92WWZaWXZ5OG5qYWNIeTdkU29vSng2ZC1BN3BER2J2TGZWdGRObWdSTU5ldGlLVGZDQ2tVRS3SAYsBQVVfeXFMT1J3V2xUUmoxSlZ3cFp2UTZrZW9rZjVZVndwdWVYNU5HZ1F1ZDNKX3ZfcjRHUFE3UkI2VTgzY3BjdW9nTDFDZ0MwSTVOQy1ENHEzQm5OX0d1X2Y3a1ZKdUxxMFRzWm51SndWVnpSaGJnWDJRNWtYUVFGbXRxVTB5cHFuOWtMVVRUUkNFUQ?oc=5",
+          "source": "news.google.com",
+          "quote": "Nasa e Itália firmam acordo para construir primeira 'casa' na Lua"
+        }
+      ],
+      "description": "Colaboração internacional para o desenvolvimento de infraestrutura de moradia humana no ambiente lunar.",
+      "audience": "Entusiastas de ciência, astronomia e tecnologia"
+    },
+    {
+      "topic_key": "eventos de games",
+      "title": "The Game Awards 2026",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Suporte para controle gamer ergonômico",
+        "Chaveiros temáticos de personagens de jogos de destaque",
+        "Dock para carregamento de consoles portáteis",
+        "Placas decorativas personalizadas para setup de PC"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUjRReC1DNkxJVlJQaW84VkxOaTVmam9QakRYU3B2UTB0RmJLZl8xWWNDVGNwcGJ0d2tMRWRWVklqYW9qaEZHTmNJeURCZFFYM2hURkJtN2ZjN0ZJRk1nUndwMUYydkRxTUVaMEJfY2ZpNmxVSU8wdWF6R3UzRjdNREdfNjVmNlk0VWMwUEhZZVk1b0p4Q2JaWF9POXNmdG9aQlU5TWkzYXAyUFE?oc=5",
+      "source": "news.google.com",
+      "category": "Games",
+      "horizon": "contínua",
+      "relevance": "Grande visibilidade de marcas e jogos cria demanda por acessórios físicos licenciáveis ou inspirados no universo gamer.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUjRReC1DNkxJVlJQaW84VkxOaTVmam9QakRYU3B2UTB0RmJLZl8xWWNDVGNwcGJ0d2tMRWRWVklqYW9qaEZHTmNJeURCZFFYM2hURkJtN2ZjN0ZJRk1nUndwMUYydkRxTUVaMEJfY2ZpNmxVSU8wdWF6R3UzRjdNREdfNjVmNlk0VWMwUEhZZVk1b0p4Q2JaWF9POXNmdG9aQlU5TWkzYXAyUFE?oc=5",
+          "source": "news.google.com",
+          "quote": "The Game Awards chega a 2026 com maior exposição e 'GTA 6' roubando atenções"
+        }
+      ],
+      "description": "Principal premiação anual da indústria de jogos eletrônicos, destacando lançamentos e tendências para o ano.",
+      "audience": "Gamer e público jovem"
+    },
+    {
+      "topic_key": "big brother brasil",
+      "title": "BBB 27",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Suporte organizador para controle remoto",
+        "Placa decorativa personalizada com logo do reality",
+        "Suporte de celular para mesa com design temático",
+        "Miniatura decorativa estilo prova do líder"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVzUtWVlEYkM5aXFNZHFjQURvenBjSzBVdnNuRW5WTjVJMFhTdXNQQjNfT29RdG1ZT01LUnd0enB5QmtVaG43dmppanUyUl81Sm05TDhxc0ZZRzhHaTBuM3BneFBLVDdVa2V5YUVZanlKMTR5QlQzR1pKbTJmYWFFVmNobXIwc3N6M21wZmpoLU90ZnNGcC1HaTMwUEFMeFVlT3BxSnRCRndLZUZndnE0b0FRaGtuMk5nUUdxSVBnN2doOHFzQmpCUzYxZEdIcVNCU2ZNeDNFNlNvaDlJOU1xbndPT0g?oc=5",
+      "source": "news.google.com",
+      "category": "Outros",
+      "horizon": "sazonal",
+      "relevance": "Alta visibilidade midiática e engajamento do público durante a exibição do programa.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVzUtWVlEYkM5aXFNZHFjQURvenBjSzBVdnNuRW5WTjVJMFhTdXNQQjNfT29RdG1ZT01LUnd0enB5QmtVaG43dmppanUyUl81Sm05TDhxc0ZZRzhHaTBuM3BneFBLVDdVa2V5YUVZanlKMTR5QlQzR1pKbTJmYWFFVmNobXIwc3N6M21wZmpoLU90ZnNGcC1HaTMwUEFMeFVlT3BxSnRCRndLZUZndnE0b0FRaGtuMk5nUUdxSVBnN2doOHFzQmpCUzYxZEdIcVNCU2ZNeDNFNlNvaDlJOU1xbndPT0g?oc=5",
+          "source": "news.google.com",
+          "quote": "Globo vende 22 patrocínios para o BBB 27 e já arrecada mais de R$ 1 bilhão com reality"
+        }
+      ],
+      "description": "O reality show Big Brother Brasil 27 atingiu alto volume de faturamento com patrocínios antes mesmo da estreia.",
+      "audience": "Fãs e telespectadores do programa"
+    },
+    {
+      "topic_key": "filmes e jogos",
+      "title": "Sonic 4 - O Filme",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Chaveiro estilizado do Sonic ou Metal Sonic",
+        "Suporte de mesa para fone de ouvido",
+        "Enfeite de prateleira articulado",
+        "Suporte magnético para cabos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yQmt0ZDVGd25selNmUkdnXzlkTVBaaUZ6LW03b0VwS3NFTHgzLTFLX0hNVWxjeUtzeVZ0bWdlczBUaVFTd3pDdDdGNnpvMlU4V3pPZjFfRi1HM2pSZ2Y4VnNBaXFlNjZIOUtQUkY5Vy0?oc=5",
+      "source": "news.google.com",
+      "category": "Games",
+      "horizon": "curta",
+      "relevance": "Apelo nostálgico e renovação da marca junto ao público geek.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yQmt0ZDVGd25selNmUkdnXzlkTVBaaUZ6LW03b0VwS3NFTHgzLTFLX0hNVWxjeUtzeVZ0bWdlczBUaVFTd3pDdDdGNnpvMlU4V3pPZjFfRi1HM2pSZ2Y4VnNBaXFlNjZIOUtQUkY5Vy0?oc=5",
+          "source": "news.google.com",
+          "quote": "trailer do filme traz cenas de Amy Rose, Metal Sonic, Robotnik e viagem no tempo"
+        }
+      ],
+      "description": "Lançamento de novo filme da franquia Sonic com personagens icônicos da série de jogos.",
+      "audience": "Gamers e fãs de cultura pop"
+    },
+    {
+      "topic_key": "dispositivos moveis",
+      "title": "Smartphones Premium",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Suporte ergonômico para celular",
+        "Dock para carregamento vertical",
+        "Suporte para tripé de mesa em impressora FDM",
+        "Organizador de mesa para vários dispositivos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOXzg0NXlWVlFrU0d0NUczQWFsSEZ4SkwzS2RXSFR6NjFJUEI5NEpfY1lRakRlTG9MelY4RWI4SDIyU19WSmdXMU05WW9VYlZVaER3eDRUdHBVNWJvWmlVUzVEbWJTaERBQzhOY29SYmFiS21EUHI4OUI2NXA0RVBLMUVuY2NLMF9uZjF4dzd2TW4xVjc2SEpZNEtGRVExeUFaLWIxX0x1WkJkMFBZTV9PT3BLM0l2UFR5MmpTaFhoZEhsajVNNTJxMDhLVFBiU3NVSnVzNU9pbE1mTlBoSWlMbGNDWUFrR0xKUGVnMVF0MNIB_gFBVV95cUxOWUFOTXppeVk5Yl9rb01JLVpCbXhxTkU2S2xaWWN3cndpelF3dDZzeVNOcGZGVFpFYmFfWE5vQVgxQWJ6ZXE5Y2hPWlFCd3JlS3dudWdUeTBia0VSRGhvTE82WkYzXzdCTG1lVEkyX3JSVHZMdkJmNG83LUR0NTBSOEdFUXQ2N2p1UU9sV0U3RUpXd3Z5TWZiVDVUbGxTbkFoUHFHdDEtVkdzckxfSGZlaHlyYkh0OS1SMUMzS0hiVDh0dHo3eDIwQ1h0NXRBdW9TSnAyWWdXUHNUV2hzMVpSb0xhV1V2VlpmMm85TmJRdWRuQTA1UkxzTTJ2NkwtQQ?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "A demanda por acessórios de apoio para smartphones é constante entre compradores de aparelhos premium.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOXzg0NXlWVlFrU0d0NUczQWFsSEZ4SkwzS2RXSFR6NjFJUEI5NEpfY1lRakRlTG9MelY4RWI4SDIyU19WSmdXMU05WW9VYlZVaER3eDRUdHBVNWJvWmlVUzVEbWJTaERBQzhOY29SYmFiS21EUHI4OUI2NXA0RVBLMUVuY2NLMF9uZjF4dzd2TW4xVjc2SEpZNEtGRVExeUFaLWIxX0x1WkJkMFBZTV9PT3BLM0l2UFR5MmpTaFhoZEhsajVNNTJxMDhLVFBiU3NVSnVzNU9pbE1mTlBoSWlMbGNDWUFrR0xKUGVnMVF0MNIB_gFBVV95cUxOWUFOTXppeVk5Yl9rb01JLVpCbXhxTkU2S2xaWWN3cndpelF3dDZzeVNOcGZGVFpFYmFfWE5vQVgxQWJ6ZXE5Y2hPWlFCd3JlS3dudWdUeTBia0VSRGhvTE82WkYzXzdCTG1lVEkyX3JSVHZMdkJmNG83LUR0NTBSOEdFUXQ2N2p1UU9sV0U3RUpXd3Z5TWZiVDVUbGxTbkFoUHFHdDEtVkdzckxfSGZlaHlyYkh0OS1SMUMzS0hiVDh0dHo3eDIwQ1h0NXRBdW9TSnAyWWdXUHNUV2hzMVpSb0xhV1V2VlpmMm85TmJRdWRuQTA1UkxzTTJ2NkwtQQ?oc=5",
+          "source": "news.google.com",
+          "quote": "Qual celular premium comprar? g1 testou iPhone 18 Pro, Galaxy S26 Ultra e Moto Signature 27"
+        }
+      ],
+      "description": "Análise de mercado de celulares topo de linha com foco em novas gerações de dispositivos.",
+      "audience": "Usuários de tecnologia e entusiastas de gadgets"
+    },
+    {
+      "topic_key": "eventos natalinos",
+      "title": "Feira de Natal 2026",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Enfeites de árvore temáticos regionais",
+        "Presépios modulares com estética amazônica",
+        "Suportes para velas decorativos em filamento PLA",
+        "Tag e embalagens personalizadas para presentes"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTdyUDFqYXpjVjZqWllEM285b1RZd3g3Rzh0QklPaHE5ek1FMEZHTTcwUnhBbDJYQV96SUtCdVdaUE82ZFVqUjlTaGdYSTZvUDQwUm5WeXp5d1hGWWJFTXktbjhlM2lzSXEtYm5CZkMzdEhWVkY0OEtDRzFfcDl1d3AtWXVJS1VsSHdMdDA2RDdhZlhESmJndDh3YlMxcmVzN0RZUw?oc=5",
+      "source": "news.google.com",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "Alta demanda por produtos de decoração e presentes durante o período natalino.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTdyUDFqYXpjVjZqWllEM285b1RZd3g3Rzh0QklPaHE5ek1FMEZHTTcwUnhBbDJYQV96SUtCdVdaUE82ZFVqUjlTaGdYSTZvUDQwUm5WeXp5d1hGWWJFTXktbjhlM2lzSXEtYm5CZkMzdEhWVkY0OEtDRzFfcDl1d3AtWXVJS1VsSHdMdDA2RDdhZlhESmJndDh3YlMxcmVzN0RZUw?oc=5",
+          "source": "news.google.com",
+          "quote": "Mercado de Origem da Amazônia recebe a ‘Feira de Natal 2026’"
+        }
+      ],
+      "description": "Feiras de artesanato e produtos criativos ocorrendo no Mercado de Origem da Amazônia em Manaus para as festas de fim de ano.",
+      "audience": "Consumidores locais de Manaus buscando presentes artesanais."
+    },
+    {
+      "topic_key": "mercado automotivo regional",
+      "title": "Demanda por itens automotivos no Norte",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Suporte para celular adaptável para painel",
+        "Tampas de acabamento para parafusos internos",
+        "Clips de fixação para forros de porta",
+        "Suportes para sensores de estacionamento"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://hunterhub.com.br/blog/produtos-mais-vendidos-na-shopee",
+      "source": "hunterhub.com.br",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Alta demanda regional por manutenção automotiva justifica a fabricação local de peças de reposição leves.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://hunterhub.com.br/blog/produtos-mais-vendidos-na-shopee",
+          "source": "hunterhub.com.br",
+          "quote": "Itens automotivos e de manutenção predominam no Norte e no Nordeste"
+        }
+      ],
+      "description": "Dados indicam forte preferência por peças de manutenção e acessórios automotivos na região Norte.",
+      "audience": "Proprietários de veículos e oficinas em Manaus"
+    },
+    {
+      "topic_key": "sazonalidade 3d",
+      "title": "Presentes de Natal impressos em 3D",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Ornamentos decorativos personalizados",
+        "Organizadores de mesa modulares",
+        "Suportes de dispositivos inteligentes",
+        "Acessórios de cozinha customizados"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWhuUHhfLVRUYzI0ZGtySTIxVE1MRllXRi1SVmNqOGJsZlY1X3p2OGdlM0l0UlBrc0Z4aERhOUk3a2RUR1VhamZMNWR6YzRIbkQtT3NUT0Y2bFJmQ21US2d6SF9XbG9TVjZrRTZXT2xsc0lkWWN5VEUtV1dBbkxvdFcyaWZacU5CLUE2S09zQ2M?oc=5",
+      "source": "news.google.com",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "Oportunidade para produção rápida de itens de baixo custo e alto valor agregado antes do Natal.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWhuUHhfLVRUYzI0ZGtySTIxVE1MRllXRi1SVmNqOGJsZlY1X3p2OGdlM0l0UlBrc0Z4aERhOUk3a2RUR1VhamZMNWR6YzRIbkQtT3NUT0Y2bFJmQ21US2d6SF9XbG9TVjZrRTZXT2xsc0lkWWN5VEUtV1dBbkxvdFcyaWZacU5CLUE2S09zQ2M?oc=5",
+          "source": "news.google.com",
+          "quote": "Presentes de Natal para imprimir em 3D: do original ao útil em 2026"
+        }
+      ],
+      "description": "Tendência de fabricação de presentes utilitários ou decorativos para o período natalino.",
+      "audience": "Consumidores finais interessados em presentes criativos"
+    },
+    {
+      "topic_key": "consoles retro portateis",
+      "title": "Acessibilidade no Mercado Retrô",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Case rígida de transporte para console portátil",
+        "Suporte expositor de mesa para console retrô",
+        "Protetor de tela modular",
+        "Grip ergonômico impresso em 3D",
+        "Estojo modular para cartões de memória"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://jogosz.com.br/melhores-consoles-retro-em-2025",
+      "source": "jogosz.com.br",
+      "category": "Games",
+      "horizon": "sazonal",
+      "relevance": "O mercado exige acessórios de proteção e ergonomia para consoles que não possuem embalagens robustas originais.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://jogosz.com.br/melhores-consoles-retro-em-2025",
+          "source": "jogosz.com.br",
+          "quote": "Console que viralizou pela acessibilidade extrema e design inspirado no SNES."
+        }
+      ],
+      "description": "Consoles portáteis como R36S e SF2000 têm alta adesão por preço baixo, criando mercado para acessórios customizados.",
+      "audience": "Entusiastas de emulação e jogos retrô"
+    },
+    {
+      "topic_key": "gestao de cabos",
+      "title": "Gerenciamento de cabos e acessórios",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Passa-cabos de mesa (grommets)",
+        "Organizadores de cabos autoadesivos",
+        "Clip de fixação para cabos HDMI/USB",
+        "Suporte de parede para rolo de cabos",
+        "Identificadores de cabos impressos em 3D"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://am.olx.com.br/regiao-de-manaus/informatica/perifericos-de-computador/bolsa-organizadora-de-cabos-e-acessorios-eletronicos-1552034205",
+      "source": "am.olx.com.br",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "A versatilidade dos cabos vendidos em Manaus cria oportunidade para acessórios de organização impressos.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://am.olx.com.br/regiao-de-manaus/informatica/perifericos-de-computador/bolsa-organizadora-de-cabos-e-acessorios-eletronicos-1552034205",
+          "source": "am.olx.com.br",
+          "quote": "bolsa organizadora de cabos e acessórios eletrônicos"
+        }
+      ],
+      "description": "Existe uma demanda recorrente para organizar fios e cabos de computadores, monitores e consoles.",
+      "audience": "Usuários de home office e setups gamer"
+    },
+    {
+      "topic_key": "skincare e beleza",
+      "title": "Ascensão da Beleza Asiática",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Suporte para máscaras faciais e séruns",
+        "Organizador de bancada para cosméticos",
+        "Espelho de mesa modular com suporte"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.divulganinja.com.br/blog/produtos-mais-vendidos-shopee-2026",
+      "source": "www.divulganinja.com.br",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Nicho com alto valor de compra e necessidade de acessórios organizadores.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://www.divulganinja.com.br/blog/produtos-mais-vendidos-shopee-2026",
+          "source": "www.divulganinja.com.br",
+          "quote": "Nicho em explosão. Máscaras faciais, tônicos, séruns, produtos capilares."
+        }
+      ],
+      "description": "O setor de beleza, especialmente influenciado pela estética asiática, apresenta forte engajamento entre jovens.",
+      "audience": "Jovens e entusiastas de skincare"
+    },
+    {
+      "topic_key": "eventos de tecnologia e games",
+      "title": "Tecnogame AGON BY AOC",
+      "region": "Manaus",
+      "date": "2026-12-09",
+      "ideas": [
+        "Suporte vertical articulado para headset gamer",
+        "Case organizador para cartões de jogos e periféricos",
+        "Display decorativo temático para setup gamer (pixel art)"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://emtempo.com.br/431276/cultura/manaus-sedia-maior-festival-gamer-e-geek-da-amazonia",
+      "source": "emtempo.com.br",
+      "category": "Games",
+      "horizon": "sazonal",
+      "relevance": "Alta visibilidade para acessórios de organização e decoração para setups.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://emtempo.com.br/431276/cultura/manaus-sedia-maior-festival-gamer-e-geek-da-amazonia",
+          "source": "emtempo.com.br",
+          "quote": "Manaus será a capital gamer e geek do País com a realização do Tecnogame AGON BY AOC, de 6 a 9 de novembro."
+        }
+      ],
+      "description": "Evento de grande escala voltado para o público gamer e geek realizado em Manaus.",
+      "audience": "Público jovem, entusiastas de tecnologia e gamers"
+    },
+    {
+      "topic_key": "feiras de utilidades e decoracao",
+      "title": "Feira Tudo Para Casa 2026",
+      "region": "Manaus",
+      "date": "2026-12-09",
+      "ideas": [
+        "Vasos geométricos para plantas de interior",
+        "Suportes para utensílios de cozinha modulares",
+        "Organizadores de mesa personalizados"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.instagram.com/p/DW1nPGbkSnf",
+      "source": "www.instagram.com",
+      "category": "Outros",
+      "horizon": "sazonal",
+      "relevance": "Oportunidade para expor produtos funcionais e decorativos fabricados em FDM.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://www.instagram.com/p/DW1nPGbkSnf",
+          "source": "www.instagram.com",
+          "quote": "A Feira Tudo Para Casa 2026 está chegando para reunir em Manaus grandes marcas, tendências, inovação…"
+        }
+      ],
+      "description": "Evento que reúne marcas de decoração, arquitetura e utilidades para o lar em Manaus.",
+      "audience": "Consumidores domésticos, designers de interiores e arquitetos"
+    },
+    {
+      "topic_key": "tendencia gastronomica viral",
+      "title": "Tendência Morango Cravejado",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Suporte personalizado para doces e morangos",
+        "Display expositor para doces gourmet em festas",
+        "Moldes de silicone para formatação de doces"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+      "source": "iclnoticias.com.br",
+      "category": "Viral",
+      "horizon": "sazonal",
+      "relevance": "Alta demanda por utensílios de apresentação e montagem para empreendedores de confeitaria que buscam capitalizar sobre produtos virais.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+          "source": "iclnoticias.com.br",
+          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar"
+        }
+      ],
+      "description": "A sobremesa composta por morangos, chocolate e caldas cristalizadas tornou-se o principal viral gastronômico no Brasil em 2026.",
+      "audience": "Empreendedores de doces, confeiteiros e público jovem nas redes sociais"
+    },
+    {
+      "topic_key": "sazonalidade de fim de ano",
+      "title": "Decoração de Natal Moderna",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Enfeites geométricos para árvore de natal",
+        "Porta-velas estilo 'Lichterketten' para LED",
+        "Figurinos de Natal minimalistas"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://digcy.co/trending",
+      "source": "digcy.co",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "Permite criar itens exclusivos que agregam valor estético ao ambiente doméstico com baixo custo de produção.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://digcy.co/trending",
+          "source": "digcy.co",
+          "quote": "Modern Christmas Decor Set Tree Reindeer Angel New this week"
+        }
+      ],
+      "description": "A busca por decorações natalinas estilizadas e personalizáveis cresce significativamente ao final do ano.",
+      "audience": "Famílias e entusiastas de decoração de interiores"
+    },
+    {
+      "topic_key": "home improvement",
+      "title": "Faça-você-mesmo (DIY)",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Organizadores modulares para ferramentas pequenas",
+        "Gabartitos de furação e niveladores",
+        "Suportes para bancadas de trabalho"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://sellerando.com.br/blog/o-que-vende-mais-no-mercado-livre-em-2026-e-por-que",
+      "source": "sellerando.com.br",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "Ferramentas auxiliares impressas em 3D resolvem problemas específicos de organização e produtividade em reformas residenciais.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://sellerando.com.br/blog/o-que-vende-mais-no-mercado-livre-em-2026-e-por-que",
+          "source": "sellerando.com.br",
+          "quote": "A tendência de fazer pequenas reformas por conta própria impulsionou a busca por furadeiras, parafusadeiras, kits faça-você-mesmo e produto"
+        }
+      ],
+      "description": "O aumento na busca por pequenas reformas em casa gera demanda por acessórios que auxiliem no trabalho manual e organização.",
+      "audience": "Entusiastas de DIY e marceneiros domésticos"
+    },
+    {
+      "topic_key": "nostalgia retro",
+      "title": "2026 é o novo 2016",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Réplicas de consoles portáteis antigos (case retrô)",
+        "Suportes de mesa com estética geométrica de 2016",
+        "Acessórios de escritório minimalistas estilo vaporwave",
+        "Molduras para fotos com design geométrico retrô"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://charlescorrea.com.br/tiktok-mostra-o-que-mais-fez-sucesso-em-2026-confira-rankings-do-brasil-e-do-mundo-g1",
+      "source": "charlescorrea.com.br",
+      "category": "Cultura",
+      "horizon": "contínua",
+      "relevance": "O apelo emocional pela nostalgia de 2016 gera demanda por decoração e objetos com estética específica da época.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://charlescorrea.com.br/tiktok-mostra-o-que-mais-fez-sucesso-em-2026-confira-rankings-do-brasil-e-do-mundo-g1",
+          "source": "charlescorrea.com.br",
+          "quote": "A brincadeira levou usuários a resgatar músicas, estilos de roupa, memes e referências culturais de dez anos atrás, transformando a nostalgia em um fenômeno global."
+        }
+      ],
+      "description": "Fenômeno cultural global que resgata estética e elementos da cultura pop de 2016.",
+      "audience": "Geração Z e Millennials"
+    },
+    {
+      "topic_key": "acessorios estilo y2k gummy",
+      "title": "Jujuba Joia",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [
+        "Clips de cabelo em formato de gominhas",
+        "Chaveiros translúcidos coloridos de animais",
+        "Organizadores de cosméticos temáticos de jujubas",
+        "Suportes para pincéis de maquiagem em formato de bala"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.meioemensagem.com.br/midia/pinterest-divulga-21-tendencias-para-2026",
+      "source": "www.meioemensagem.com.br",
+      "category": "Cultura",
+      "horizon": "sazonal",
+      "relevance": "Permite criar produtos pequenos de baixo consumo de filamento (PETG transparente ou PLA brilhante) com alto apelo visual.",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://www.meioemensagem.com.br/midia/pinterest-divulga-21-tendencias-para-2026",
+          "source": "www.meioemensagem.com.br",
+          "quote": "millenials e geração Z darão protagonismo à jujubas e gominhas como ursinhos e bala de gelatina, na comida, moda e até maquiagem"
+        }
+      ],
+      "description": "Estética que utiliza o visual de balas de gelatina em acessórios de moda e objetos cotidianos.",
+      "audience": "Geração Z e público jovem feminino"
+    },
+    {
+      "topic_key": "enquete fazenda 18",
+      "title": "enquete fazenda 18",
+      "region": "Brasil",
+      "date": "2026-12-09",
+      "ideas": [],
+      "category": "Outros",
+      "horizon": "desconhecida",
+      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
+      "source": "Google Trends",
+      "url": "https://trends.google.com/trending/rss?geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-09",
+          "url": "https://trends.google.com/trending/rss?geo=BR",
+          "source": "Google Trends",
+          "traffic": "10000+"
+        }
+      ],
+      "search_volume_label": "10000+"
+    },
     {
       "title": "Natal Cidade da Criança",
       "topic_key": "natal cidade da criança",
@@ -1626,34 +2469,6 @@
       "audience": "Colecionadores e fãs de cultura geek"
     },
     {
-      "topic_key": "organizacao domestica",
-      "title": "Tendência de organização residencial",
-      "region": "Brasil",
-      "date": "2026-12-08",
-      "ideas": [
-        "Organizador de gaveta modular",
-        "Suporte de parede para utensílios",
-        "Divisor de prateleira",
-        "Suporte de esponja autoadesivo"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://topachadinhos.com.br/guia/achadinhos-shopee-cozinha",
-      "source": "topachadinhos.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Alta procura comprovada por métricas de e-commerce e baixo custo de produção em FDM.",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://topachadinhos.com.br/guia/achadinhos-shopee-cozinha",
-          "source": "topachadinhos.com.br",
-          "quote": "A cozinha é onde os achadinhos da Shopee mais fazem diferença no dia a dia: potes que fecham de verdade, utensílios que não riscam a panela e organizadores que liberam espaço na pia."
-        }
-      ],
-      "description": "Crescimento da demanda por organizadores modulares para otimização de espaços internos.",
-      "audience": "Consumidores domésticos focados em otimização de espaço"
-    },
-    {
       "topic_key": "decoracao com plantas",
       "title": "Suportes de plantas artesanais e decorativos",
       "region": "Manaus",
@@ -1767,34 +2582,6 @@
       "audience": "Torcedores e frequentadores de bares e residências"
     },
     {
-      "topic_key": "tecnologia",
-      "title": "Organização Residencial (Marketplace)",
-      "region": "Brasil",
-      "date": "2026-12-08",
-      "ideas": [
-        "Divisórias modulares para gavetas",
-        "Suporte para cabos e fios de mesa",
-        "Ganchos adesivos ou de pressão para parede",
-        "Suporte vertical para utensílios de cozinha"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://gosmarter.com.br/produtos-mais-vendidos-marketplace-2026",
-      "source": "gosmarter.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Produtos pequenos, de baixo custo e alta utilidade são ideais para impressão FDM modular.",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://gosmarter.com.br/produtos-mais-vendidos-marketplace-2026",
-          "source": "gosmarter.com.br",
-          "quote": "Em 2026, organização e praticidade seguem como motores de compra por impulso"
-        }
-      ],
-      "description": "Tendência de consumo focada em otimização de espaço para cozinhas, lavanderias e banheiros.",
-      "audience": "Donas de casa e entusiastas de organização"
-    },
-    {
       "topic_key": "tendencia 2026 e o novo 2016",
       "title": "Nostalgia 2026",
       "region": "Brasil",
@@ -1847,34 +2634,6 @@
       ],
       "description": "Crescimento constante do mercado gamer focado em organização e otimização do espaço físico.",
       "audience": "Entusiastas de hardware e jogos"
-    },
-    {
-      "topic_key": "cultura gamer",
-      "title": "Cultura Gamer (GTA 6 e Zelda)",
-      "region": "Brasil",
-      "date": "2026-12-08",
-      "ideas": [
-        "Suporte de controle estilizado inspirado em ícones de jogos",
-        "Display para cartuchos ou mídias físicas",
-        "Luminária de mesa com logo minimalista de jogo",
-        "Organizador de cabos com design de elementos do jogo"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.acidadeon.com/campinas/lazer-e-cultura/veja-trends-memes-e-receitas-que-marcaram-2026",
-      "source": "www.acidadeon.com",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "Jogos AAA possuem bases de fãs fiéis que buscam itens de personalização para seu setup.",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.acidadeon.com/campinas/lazer-e-cultura/veja-trends-memes-e-receitas-que-marcaram-2026",
-          "source": "www.acidadeon.com",
-          "quote": "BTS, GTA 6 e Zelda movimentaram a cultura pop"
-        }
-      ],
-      "description": "O interesse em lançamentos e franquias icônicas de videogames impulsiona o mercado de acessórios geeks.",
-      "audience": "Gamers e fãs de cultura pop"
     },
     {
       "topic_key": "culinaria viral",
@@ -2365,42 +3124,6 @@
       "audience": "Candidatos e profissionais em preparação para concursos"
     },
     {
-      "topic_key": "cultura pop",
-      "title": "Nostalgia e Retro Aesthetics",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Chaveiros de console de videogame antigo",
-        "Suporte para fone de ouvido estilo retro",
-        "Caixas decorativas com design vintage",
-        "Quadros decorativos vazados com silhuetas icônicas",
-        "Suporte para controle remoto temático",
-        "Organizador de mesa personalizado com bordas estilo novela"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.instagram.com/popular/makerworld-most-downloaded-models-2026",
-      "source": "www.instagram.com",
-      "category": "Cultura",
-      "horizon": "sazonal",
-      "relevance": "Grande base de fãs brasileiros cria oportunidade para itens de decoração nostálgicos.",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://www.instagram.com/popular/makerworld-most-downloaded-models-2026",
-          "source": "www.instagram.com",
-          "quote": "Nostalgia, Retro Aesthetics, and Pop Culture Designs"
-        },
-        {
-          "date": "2026-12-06",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVmlkZVNYWG9sVE82czNiaUJZWUUtNjhfNUJ1b2VEd05pWV9vdUlLWkJlUFAtTlRMYkxpTnIwSDFZZVYzNzBGdDdZQmpxb1ZQa2VqaHNCcjVyOGcxaE14ZzRHSWoxMEw5V0NRWVNTQWczUkpLVHhIa3l0Nm5mbGpWbWg5eFUtcGJiS3pXbmQ0ZF8zdnNWSktPZjc2eTZwQkdyU1VXVmdnTXdXd1p1QTJyOWFsWWNpeW9HRURQV3Ayc3AxTWxw0gHTAUFVX3lxTFB1ZGwyX0VEamt2Qk05cGhFa3o2ZHNVeWlHUW4tZWdRVTlwclhSNnpSMms3ZFZ1STlSTXUyOTRTaHA5TmYyRGhNa1ZQcjctTzJrLUU4SzFRWTktcUJJaXNuNDNPT2Q4WlRrUF9qM1dYOHphM2I1LUlYMlp6WEtOTTEwRHladWNwLWhUZk1UT2xfMjVrcEZONlJBdmxpSmg3RU53RVpYZFl0WDREQlB0QmJNVm5RdElrUl9TX1lwcmN4NGwwYWx6bERab0JSQ3otU0xXVXc?oc=5",
-          "source": "news.google.com",
-          "quote": "Carminha e Nina aparecem em primeiras cenas de Avenida Brasil 2"
-        }
-      ],
-      "description": "Expectativa pelo lançamento da sequência de uma das novelas mais populares do Brasil.",
-      "audience": "Fãs de teledramaturgia"
-    },
-    {
       "topic_key": "cultura geek e games",
       "title": "Tecnogame 2026",
       "region": "Brasil",
@@ -2443,60 +3166,6 @@
       ],
       "description": "Evento de grande porte em Manaus focado em tecnologia, games e cultura pop.",
       "audience": "Gamer, público jovem e entusiastas de anime"
-    },
-    {
-      "topic_key": "eventos esportivos",
-      "title": "Mascote Copa do Mundo Feminina 2027",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Estatueta decorativa da arara-azul Zanara",
-        "Molde para cortador de biscoitos temático",
-        "Suporte de celular decorado com a mascote"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZnhpdWRUYnhQSnl0TkdueFJNQVhsVzUzUWNBVFkzUkQ3ZzRSMlRodlY3QkxXTnpNdlQ3QjNsREtCdG1RbkhSMFc0aXFnblRJSGRqTGZBYlVVc0x5QkRfcjNLOFgxNmpieDZDNE14Y3QteEdpYWNWWFpYWE5VNFpNVG12cWEtN19ZY2hOOHBZVkdldy1kYUlSYzVpbUQzTTRoMlM2R3FhQnd5MTREc2VZaGszZWpDVVl3N2s2THQ0RVdKSTNQRUprWlVQTF94TGZVVWZGOWVLRXZKZUpiUnVyQW1iT2tMVDBXa0tTOEdEQdIB_gFBVV95cUxPQk1qamtYaTdZY0l3N0JDSHM1dnNMUURUOThYdXM0RG11M2JxRnFwSjM2R09Pc211V1V3WVZOMkJPd2JHaVV2ZDhSUnBERmxPeDNWMmdYUFExMzRiZTBjVWVTdDNaWUlkcEV1eDNuQ3JwODJjOW5XU3kwN2JpUmhYNUdRUFhPWlJUYXh6ZTA1ZHpvaFRic2tXeHBjX2h4UkhNMmlSTkFXc1BLSElNb3I1cTZVUHVHVG1UQXhGQllxdFhfWlE3WU5nUF9vNnA3WFMya0JubjdINXM0Q3JCWW1DNXpzS3BQTXc0V3RuZ0Uxc2ZzOXpFLUZMb0ZVa2dGUQ?oc=5",
-      "source": "news.google.com",
-      "category": "Esportes",
-      "horizon": "contínua",
-      "relevance": "Potencial de merchandising e itens colecionáveis antes e durante o evento.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZnhpdWRUYnhQSnl0TkdueFJNQVhsVzUzUWNBVFkzUkQ3ZzRSMlRodlY3QkxXTnpNdlQ3QjNsREtCdG1RbkhSMFc0aXFnblRJSGRqTGZBYlVVc0x5QkRfcjNLOFgxNmpieDZDNE14Y3QteEdpYWNWWFpYWE5VNFpNVG12cWEtN19ZY2hOOHBZVkdldy1kYUlSYzVpbUQzTTRoMlM2R3FhQnd5MTREc2VZaGszZWpDVVl3N2s2THQ0RVdKSTNQRUprWlVQTF94TGZVVWZGOWVLRXZKZUpiUnVyQW1iT2tMVDBXa0tTOEdEQdIB_gFBVV95cUxPQk1qamtYaTdZY0l3N0JDSHM1dnNMUURUOThYdXM0RG11M2JxRnFwSjM2R09Pc211V1V3WVZOMkJPd2JHaVV2ZDhSUnBERmxPeDNWMmdYUFExMzRiZTBjVWVTdDNaWUlkcEV1eDNuQ3JwODJjOW5XU3kwN2JpUmhYNUdRUFhPWlJUYXh6ZTA1ZHpvaFRic2tXeHBjX2h4UkhNMmlSTkFXc1BLSElNb3I1cTZVUHVHVG1UQXhGQllxdFhfWlE3WU5nUF9vNnA3WFMya0JubjdINXM0Q3JCWW1DNXpzS3BQTXc0V3RuZ0Uxc2ZzOXpFLUZMb0ZVa2dGUQ?oc=5",
-          "source": "news.google.com",
-          "quote": "Fifa revela mascote da Copa do Mundo Feminina de 2027; conheça a arara-azul Zanara"
-        }
-      ],
-      "description": "Lançamento da mascote Zanara para a Copa do Mundo Feminina de 2027.",
-      "audience": "Fãs de esportes e colecionadores"
-    },
-    {
-      "topic_key": "economia criativa",
-      "title": "Artesanato Reciclado em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-06",
-      "ideas": [
-        "Vaso de plantas modular de encaixe rápido",
-        "Enfeite de Natal geométrico impresso",
-        "Base para porta-copos (coaster) com motivos amazônicos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc0c2M0ZiSC1LcC12UDNjbjE4UHJlcFJ1ckxpY3JiZm9HOEJvQ0dmTlE2cHJxb2xiRGRQa2xqOEczN0pUQ1dDVnhaV0dnZUtyR1FQXzRMaTVGVG5rbWZ3LUZqX0hFWWJmb1A5NG45RjBwSm5GcERqMVVLcjlyQlpGcGVvU2wyV1BJbmIwa1N2elF1Z0N3MVE?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "Oportunidade para criadores oferecerem insumos ou peças prontas para venda local.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc0c2M0ZiSC1LcC12UDNjbjE4UHJlcFJ1ckxpY3JiZm9HOEJvQ0dmTlE2cHJxb2xiRGRQa2xqOEczN0pUQ1dDVnhaV0dnZUtyR1FQXzRMaTVGVG5rbWZ3LUZqX0hFWWJmb1A5NG45RjBwSm5GcERqMVVLcjlyQlpGcGVvU2wyV1BJbmIwa1N2elF1Z0N3MVE?oc=5",
-          "source": "news.google.com",
-          "quote": "Reciclagem vira renda extra no Natal para artesã em Manaus"
-        }
-      ],
-      "description": "Crescimento da busca por fontes de renda extra através de artesanato em Manaus durante o período natalino.",
-      "audience": "Artesãos e pequenos empreendedores"
     },
     {
       "topic_key": "infraestrutura urbana",
@@ -2702,634 +3371,21 @@
       ],
       "description": "O uso de divisórias modulares para otimizar gavetas e armários é uma das tendências de consumo mais estáveis e validadas no e-commerce brasileiro.",
       "audience": "Consumidores domésticos focados em economia de espaço e organização"
-    },
-    {
-      "topic_key": "impressao 3d",
-      "title": "Popularidade de Impressão 3D de Personagens",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Bonecos articulados modulares customizáveis",
-        "Acessórios para figuras articuladas (mini-ferramentas)",
-        "Suportes temáticos para fones de ouvido",
-        "Displays organizadores para figuras de coleção"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://tamotudo3d.com.br/blog/produtos-3d-mais-vendidos-shopee-mercado-livre",
-      "source": "tamotudo3d.com.br",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "Produto de alto giro e facilidade de fabricação modular em impressoras 180mm.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://tamotudo3d.com.br/blog/produtos-3d-mais-vendidos-shopee-mercado-livre",
-          "source": "tamotudo3d.com.br",
-          "quote": "Boneco articulado Lucky 13 com acessórios (impressão 3D) | R$24 | +1000 vendidos"
-        }
-      ],
-      "description": "Modelos digitais de figuras articuladas como Lucky 13 possuem alta demanda em marketplaces devido à sua versatilidade.",
-      "audience": "Colecionadores e makers"
-    },
-    {
-      "topic_key": "aquarismo",
-      "title": "Crescimento do Aquarismo Amador",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Enfeites decorativos impressos em PLA (atóxico)",
-        "Suportes para filtros de aquário (hang-on)",
-        "Comedouros automáticos de precisão",
-        "Abrigos de caverna para peixes de fundo",
-        "Suportes para termômetros"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://shopee.com.br/blog/como-montar-um-aquario-para-peixes-de-agua-doce",
-      "source": "shopee.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Potencial para fabricação de acessórios plásticos personalizados e peças de reposição.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://shopee.com.br/blog/como-montar-um-aquario-para-peixes-de-agua-doce",
-          "source": "shopee.com.br",
-          "quote": "O filtro é responsável por manter a água limpa e saudável para os peixes, retirando as impurezas e os resíduos que se acumulam no fundo do aquário."
-        }
-      ],
-      "description": "O aquarismo exige diversos acessórios para manutenção e decoração, sendo um nicho com alta taxa de recompra de componentes.",
-      "audience": "Entusiastas e iniciantes em aquarismo doméstico"
-    },
-    {
-      "topic_key": "culinaria de air fryer",
-      "title": "Culinária Air Fryer",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Suportes para acessórios de fritadeira",
-        "Moldes para porções individuais na air fryer",
-        "Separadores de alimentos para cesta",
-        "Ganchos de elevação para cestas quentes"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.b9.com.br/google-buscas-do-ano-2025",
-      "source": "www.b9.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "O volume de busca indica necessidade contínua de acessórios para o aparelho.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://www.b9.com.br/google-buscas-do-ano-2025",
-          "source": "www.b9.com.br",
-          "quote": "As receitas revelam o domínio absoluto da air fryer: sete das dez mais buscadas envolvem o eletrodoméstico"
-        }
-      ],
-      "description": "A alta adoção de fritadeiras elétricas no Brasil cria demanda por acessórios práticos.",
-      "audience": "Donas de casa e entusiastas de culinária"
-    },
-    {
-      "topic_key": "gastronomia viral",
-      "title": "Morango Cravejado",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Suporte organizador de morangos para geladeira",
-        "Forma de silicone personalizada para doces gourmet",
-        "Expositor decorativo para balcão de doces",
-        "Display de mesa para venda de kits de confeitaria",
-        "Formas modulares para criação de arranjos de mesa temáticos",
-        "Expositores decorativos para doces com design de frutas",
-        "Placas personalizadas para confeitaria artesanal",
-        "Utensílios de cozinha estilizados com elementos de morango"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://cut.pro/es/blog/resumen-tiktok-tendencias-brasil-2026",
-      "source": "cut.pro",
-      "category": "Viral",
-      "horizon": "curta",
-      "relevance": "Ocupa lugar de destaque nas redes sociais, gerando busca por acessórios de apresentação.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://cut.pro/es/blog/resumen-tiktok-tendencias-brasil-2026",
-          "source": "cut.pro",
-          "quote": "Morango Cravejado | Fresa con brigadeiro blanco (un dulce brasileño parecido al fudge), chocolate blanco y trozos de caramelo rojo, que ganó fuerza desde agosto"
-        },
-        {
-          "date": "2026-12-06",
-          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-          "source": "g1.globo.com",
-          "quote": "a febre do \"morango cravejado\" estão entre os principais destaques do ano no TikTok."
-        }
-      ],
-      "description": "Tendência gastronômica de decoração de doces que se tornou um destaque cultural no TikTok.",
-      "audience": "Confeiteiros artesanais e entusiastas de culinária criativa."
-    },
-    {
-      "topic_key": "cultura pop retro",
-      "title": "Nostalgia 2016 (2026 é o novo 2016)",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Capas de celular com estética retrô 2016",
-        "Suporte de mesa para dispositivos com design minimalista dos anos 2010",
-        "Organizadores de cabos inspirados em tecnologia antiga",
-        "Chaveiros de personagens ou símbolos icônicos da época",
-        "Acessórios de mesa com temática vaporwave",
-        "Capas para dispositivos com design retrô 2016",
-        "Organizadores geométricos minimalistas da era 2016",
-        "Réplicas de objetos icônicos da cultura pop da época"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo",
-      "source": "newsroom.tiktok.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "Potencial de apelo emocional forte para produtos que evocam memórias da década passada.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo",
-          "source": "newsroom.tiktok.com",
-          "quote": "A tendência ‘2026 é o novo 2016’ liderou o ranking global de tendências, com criadores resgatando a moda, a música e os filtros de uma década atrás"
-        },
-        {
-          "date": "2026-12-06",
-          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-          "source": "g1.globo.com",
-          "quote": "A brincadeira levou usuários a resgatar músicas, estilos de roupa, memes e referências culturais de dez anos atrás, transformando a nostalgia em um fenômeno global."
-        }
-      ],
-      "description": "Fenômeno global de resgate cultural e estético de elementos marcantes do ano de 2016.",
-      "audience": "Público jovem nostálgico e colecionadores de cultura pop."
-    },
-    {
-      "topic_key": "utilitarios domesticos",
-      "title": "Organização de Ambientes",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Suporte organizador de cabos modulares",
-        "Ganchos versáteis para organização de parede",
-        "Divisórias de gaveta ajustáveis para cozinha",
-        "Suportes para fones de ouvido e periféricos de jogos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://makerworld.com/cs/collections/29001987-functional-prints",
-      "source": "makerworld.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por produtos que otimizam espaço físico em ambientes compactos, com facilidade de fabricação e alta utilidade.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://makerworld.com/cs/collections/29001987-functional-prints",
-          "source": "makerworld.com",
-          "quote": "Functional 3D printable models for home, office and workshop. Cable management, furniture accessories and useful everyday prints."
-        }
-      ],
-      "description": "A busca por soluções de organização prática para casa e escritório permanece como um dos pilares de uso de impressoras 3D.",
-      "audience": "Pessoas trabalhando remotamente, gamers e donos de casa"
-    },
-    {
-      "topic_key": "barcelona sc x macara",
-      "title": "barcelona sc x macará",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [],
-      "category": "Outros",
-      "horizon": "desconhecida",
-      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
-      "source": "Google Trends",
-      "url": "https://trends.google.com/trending/rss?geo=BR",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://trends.google.com/trending/rss?geo=BR",
-          "source": "Google Trends",
-          "traffic": "500+"
-        }
-      ],
-      "search_volume_label": "500+"
-    },
-    {
-      "title": "Circuito Sankofa de Capoeira",
-      "topic_key": "capoeira sankofa",
-      "region": "Manaus",
-      "category": "Esportes",
-      "date": "2026-12-05",
-      "ideas": [
-        "Porta-medalhas",
-        "Chaveiro esportivo autoral",
-        "Porta-medalhas personalizados"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "Agenda Cultural de Manaus",
-      "url": "https://www.agendaculturaldemanaus.com.br/",
-      "observations": [
-        {
-          "date": "2026-12-03",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "CIRCUITO SANKOFA DE CAPOEIRA"
-        },
-        {
-          "date": "2026-12-04",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "CIRCUITO SANKOFA DE CAPOEIRA"
-        },
-        {
-          "date": "2026-12-05",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "CIRCUITO SANKOFA DE CAPOEIRA"
-        }
-      ]
-    },
-    {
-      "title": "Amazonas na Taça das Favelas",
-      "topic_key": "taça das favelas",
-      "region": "Manaus",
-      "category": "Esportes",
-      "date": "2026-12-05",
-      "ideas": [
-        "Expositor de medalhas",
-        "Mini troféu genérico",
-        "Troféus sob encomenda",
-        "Troféus genéricos personalizados"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "Agenda Cultural de Manaus",
-      "url": "https://www.agendaculturaldemanaus.com.br/",
-      "observations": [
-        {
-          "date": "2026-12-03",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "FINAL TAÇA DAS FAVELAS: AMAZONAS X PARANÁ"
-        },
-        {
-          "date": "2026-12-04",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "FINAL TAÇA DAS FAVELAS"
-        },
-        {
-          "date": "2026-12-05",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "FINAL TAÇA DAS FAVELAS: AMAZONAS X PARANÁ"
-        }
-      ]
-    },
-    {
-      "topic_key": "gastronomia",
-      "title": "Chef Urbano",
-      "region": "Manaus",
-      "date": "2026-12-05",
-      "ideas": [
-        "Organizadores de temperos modulares",
-        "Suportes para aventais ou utensílios",
-        "Placas de sinalização decorativas para cozinha",
-        "Porta-QR de cardápio"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://noarportal.com.br/chef-urbano-continua-nos-dias-4-5-e-6-de-dezembro-no-shopping-ponta-negra/",
-      "source": "No Ar Portal",
-      "category": "Comércio",
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSmRLNTdIY19Ld0NQaFlJd09Td2tUUTFEMmlia3NGbUNsaHFpajlad2FoMzkzQ292XzFxU3hCT0lkazRuT09KVkpwdUk5N0twY2lpdDF5X2wwVEFJZTJ2Skszc09odGJyR0RsRXZVWVhRMVl1OERsUnJXeUtlcG9EemZQUV83VHlyS3RKOGlBc0VsSUxWT3JmQU4wdlROUURwLTQ3a0l4U1JvQ2RZd0ZqeFlYYk45TFdjcFZoU2lSZw?oc=5",
-          "source": "news.google.com",
-          "quote": "‘Chef Urbano’: Festival Gastromusical une diferentes culturas e sabores em Manaus"
-        },
-        {
-          "date": "2026-12-04",
-          "url": "https://noarportal.com.br/chef-urbano-continua-nos-dias-4-5-e-6-de-dezembro-no-shopping-ponta-negra/",
-          "source": "No Ar Portal",
-          "quote": "Chef Urbano – Volta ao Mundo"
-        },
-        {
-          "date": "2026-12-05",
-          "url": "https://noarportal.com.br/chef-urbano-continua-nos-dias-4-5-e-6-de-dezembro-no-shopping-ponta-negra/",
-          "source": "No Ar Portal",
-          "quote": "Chef Urbano – Volta ao Mundo"
-        }
-      ],
-      "description": "Evento gastronômico itinerante realizado em Manaus unindo culinária e música.",
-      "audience": "Entusiastas de gastronomia e frequentadores de eventos"
-    },
-    {
-      "topic_key": "festival vinil",
-      "title": "Festival do Vinil",
-      "region": "Manaus",
-      "category": "Música",
-      "date": "2026-12-05",
-      "ideas": [
-        "Expositor de capas de discos",
-        "Suporte modular para capas de discos"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "Agenda Cultural de Manaus",
-      "url": "https://www.agendaculturaldemanaus.com.br/",
-      "observations": [
-        {
-          "date": "2026-12-04",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "17 FESSTIVAL DO VINIL 2026"
-        },
-        {
-          "date": "2026-12-05",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "17º FESTIVAL DO VINIL 2026"
-        }
-      ]
-    },
-    {
-      "topic_key": "wicked musical",
-      "title": "Musical Wicked",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-05",
-      "ideas": [
-        "Marcadores de livros de fantasia autorais",
-        "Marcadores de livros autorais"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "Agenda Cultural de Manaus",
-      "url": "https://www.agendaculturaldemanaus.com.br/",
-      "observations": [
-        {
-          "date": "2026-12-04",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "MUSICAL WICKED"
-        },
-        {
-          "date": "2026-12-05",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "MUSICAL WICKED"
-        }
-      ]
-    },
-    {
-      "topic_key": "parada natalina",
-      "title": "Parada natalina",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-05",
-      "ideas": [
-        "Enfeites com nomes"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "Agenda Cultural de Manaus",
-      "url": "https://www.agendaculturaldemanaus.com.br/",
-      "observations": [
-        {
-          "date": "2026-12-04",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "PARADA NATALINA E CANTATA DE NATAL"
-        },
-        {
-          "date": "2026-12-05",
-          "url": "https://www.agendaculturaldemanaus.com.br/",
-          "source": "Agenda Cultural de Manaus",
-          "quote": "PARADA NATALINA E CANTATA DE NATAL"
-        }
-      ]
-    },
-    {
-      "topic_key": "feiras de artesanato",
-      "title": "Feira Encantada de Natal",
-      "region": "Manaus",
-      "date": "2026-12-05",
-      "ideas": [
-        "Porta-PIX",
-        "Expositor modular",
-        "Enfeites de árvore personalizados",
-        "Presépios modulares em escala",
-        "Suportes para doces temáticos",
-        "Porta-PIX natalino",
-        "Enfeites autorais",
-        "Expositores de balcão",
-        "Porta-PIX e expositores"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
-      "source": "Prefeitura de Manaus",
-      "category": "Comércio",
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "observations": [
-        {
-          "date": "2026-12-02",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlNSQ25Tbk5LZWthLTU2QS00azc0dEZrUWhGX2xvMlVmUlIzR01RaXZsZEpXc2xBMmotQlJJUXJkVmtCdmRoT0RlM3FCZkhoUHY5NkxsNTFNSVplMTdzXzVHWkx1YjE4Q1N5N0Y5OGlwRXdDMlFxQklPMlBYX3VRaHZEQXhyRjVqZVFraC1QT3hsQ2FXcGJmNVhRYTFYb0FfWC1EdURUdGotUEh0aXBuV1pUeVhLdHU1TlhsMVBuWUROY1hUeWhfVVdFV3E?oc=5",
-          "source": "news.google.com",
-          "quote": "Prefeitura de Manaus capacita mais de 80 empreendedores para a ‘Feira Encantada de Natal 2026’"
-        },
-        {
-          "date": "2026-11-30",
-          "source": "manaus.am.gov.br",
-          "url": "https://www.manaus.am.gov.br/noticia/natal/programacao-especial-do-um-sonho-magico-de-natal/"
-        },
-        {
-          "date": "2026-12-03",
-          "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
-          "source": "Prefeitura de Manaus",
-          "quote": "Complexo turístico Ponta Negra – 3/12/2026 a 13/1/2027"
-        },
-        {
-          "date": "2026-12-05",
-          "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
-          "source": "Prefeitura de Manaus",
-          "quote": "Economia Criativa"
-        }
-      ],
-      "description": "Evento de capacitação e venda de produtos artesanais organizado pela prefeitura local para o período natalino.",
-      "audience": "Turistas e moradores de Manaus"
-    },
-    {
-      "title": "Espetáculo Rapunzel",
-      "topic_key": "rapunzel",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-05",
-      "ideas": [
-        "Marcadores de contos de fadas autorais"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "Prefeitura de Manaus",
-      "url": "https://www.manaus.am.gov.br/semcom/sugestao-de-pautas/",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://www.manaus.am.gov.br/semcom/sugestao-de-pautas/",
-          "source": "Prefeitura de Manaus",
-          "quote": "espetáculo ‘Rapunzel’"
-        }
-      ]
-    },
-    {
-      "title": "Show de drones em Manaus",
-      "topic_key": "show de drones",
-      "region": "Manaus",
-      "category": "Tecnologia",
-      "date": "2026-12-05",
-      "ideas": [
-        "Organizador de acessórios de drones"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "Portal Muito Mais Positivo",
-      "url": "https://www.portalmuitomaispositivo.com.br/o-que-fazer-em-manaus/",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://www.portalmuitomaispositivo.com.br/o-que-fazer-em-manaus/",
-          "source": "Portal Muito Mais Positivo",
-          "quote": "show de drones"
-        }
-      ]
-    },
-    {
-      "title": "Free Fire na CCXP",
-      "topic_key": "free fire",
-      "region": "Brasil",
-      "category": "Jogos",
-      "date": "2026-12-05",
-      "ideas": [
-        "Suporte universal para celular"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "CCXP26",
-      "url": "https://www.ccxp.com.br/programacao/",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://www.ccxp.com.br/programacao/",
-          "source": "CCXP26",
-          "quote": "Free Fire"
-        }
-      ]
-    },
-    {
-      "title": "Lançamentos Globoplay",
-      "topic_key": "globoplay",
-      "region": "Brasil",
-      "category": "Cultura",
-      "date": "2026-12-05",
-      "ideas": [
-        "Organizador de controles remotos"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "CCXP26",
-      "url": "https://www.ccxp.com.br/programacao/",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://www.ccxp.com.br/programacao/",
-          "source": "CCXP26",
-          "quote": "lançamentos de 2027"
-        }
-      ]
-    },
-    {
-      "title": "Matador de Aluguel 2",
-      "topic_key": "road house",
-      "region": "Brasil",
-      "category": "Cinema",
-      "date": "2026-12-05",
-      "ideas": [
-        "Base universal para memorabilia"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "CCXP26",
-      "url": "https://www.ccxp.com.br/programacao/",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://www.ccxp.com.br/programacao/",
-          "source": "CCXP26",
-          "quote": "Matador de Aluguel 2"
-        }
-      ]
-    },
-    {
-      "title": "Vought Rising",
-      "topic_key": "vought rising",
-      "region": "Brasil",
-      "category": "Cultura",
-      "date": "2026-12-05",
-      "ideas": [
-        "Expositor universal para figuras"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "CCXP26",
-      "url": "https://www.ccxp.com.br/programacao/",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://www.ccxp.com.br/programacao/",
-          "source": "CCXP26",
-          "quote": "Vought: A Origem"
-        }
-      ]
-    },
-    {
-      "title": "Quadrinhos Panini",
-      "topic_key": "quadrinhos panini",
-      "region": "Brasil",
-      "category": "Colecionismo",
-      "date": "2026-12-05",
-      "ideas": [
-        "Suporte de HQ modular"
-      ],
-      "horizon": "curta",
-      "relevance": "Sinal de programação pública; interesse comercial hipotético, sem vendas de impressão 3D verificadas.",
-      "source": "CCXP26",
-      "url": "https://www.ccxp.com.br/programacao/",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://www.ccxp.com.br/programacao/",
-          "source": "CCXP26",
-          "quote": "Universo Panini"
-        }
-      ]
     }
   ],
   "coverage": {
     "queries_planned": 16,
-    "indexed_results": 488,
-    "rss_results": 204,
+    "indexed_results": 497,
+    "rss_results": 205,
     "rss_feeds_ok": 7,
-    "new_evidence": 1,
+    "new_evidence": 2,
     "niches": [
-      "acessórios de streaming",
-      "jogos educativos",
-      "organização de ferramentas manicure",
-      "suportes de plantas",
-      "organização cozinha banheiro lavanderia"
+      "acessórios automotivos não críticos",
+      "setup gamer controles consoles",
+      "organização cabos eletrônica",
+      "expositores comércio restaurantes",
+      "cosméticos maquiagem salão"
     ],
-    "date": "2026-12-08"
+    "date": "2026-12-09"
   }
 }
