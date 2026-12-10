@@ -584,6 +584,577 @@
   ],
   "opportunities": [
     {
+      "topic_key": "feira de criatividade e design",
+      "title": "Feira D",
+      "region": "Manaus",
+      "date": "2026-12-10",
+      "ideas": [
+        "Suportes para plantas em design geométrico",
+        "Organizadores de mesa modulares e personalizados",
+        "Chaveiros de identificação para criativos",
+        "Expositores de acessórios (brincos e anéis)",
+        "Expositores modulares",
+        "porta-PIX",
+        "Organizador de ferramentas têxteis"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://rolecultural.com.br/eventos/",
+      "source": "Rolê Cultural",
+      "category": "Cultura",
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (até 13/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1pmTXVnQklMMms4NFNNbENJQkNxclRIQmdaUGhXSlhyLUtOaDFPSHdiRHA0SF9XTDlFMHdLT0FaUWptRmNxb0RJdlc2dzl0enRvMDRnYTRqaG9oSlhnLUpwRTVIREdnMk9ZdFY0NEhleExWSzcxQzJ0OHl6QXJUVFpCc2pVSUVCbGNxOEZvT1ZXTTNiaU41MDNta2RZWkNBVTdxOUIyLWk2eUk?oc=5",
+          "source": "news.google.com",
+          "quote": "Feira D contará com mais de 60 criativos ao longo de 11 dias de evento em Manaus"
+        },
+        {
+          "date": "2026-12-08",
+          "url": "https://mercadizar.com/eventos/feira-d-realiza-ultima-edicao-de-2026-com-11-dias-de-programacao-em-manaus/",
+          "source": "Mercadizar",
+          "quote": "mais de 50 marcas brasileiras"
+        },
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "arte têxtil"
+        }
+      ],
+      "description": "Evento de 11 dias em Manaus focado em empreendedorismo, design e cultura, reunindo mais de 60 expositores.",
+      "audience": "Visitantes da feira, criativos locais e compradores de design autoral"
+    },
+    {
+      "topic_key": "oficina criativa natal",
+      "title": "Oficina Criativa de Natal",
+      "region": "Manaus",
+      "category": "Eventos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Kits de enfeites",
+        "Peças para pintura"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (12/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Vamos Eventos",
+      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
+          "source": "Sympla",
+          "quote": "Oficina Criativa: Enfeites para a Árvore de Natal"
+        },
+        {
+          "date": "2026-12-10",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+          "source": "Vamos Eventos",
+          "quote": "Enfeites para a Árvore de Natal"
+        }
+      ]
+    },
+    {
+      "topic_key": "bloom bar",
+      "title": "Ateliê Bloom Bar",
+      "region": "Manaus",
+      "category": "Eventos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Vasos para arranjos secos",
+        "Vasos para flores secas"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (12/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Vamos Eventos",
+      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
+          "source": "Sympla",
+          "quote": "ARRANJOS DE NATAL"
+        },
+        {
+          "date": "2026-12-10",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+          "source": "Vamos Eventos",
+          "quote": "Arranjos De Natal"
+        }
+      ]
+    },
+    {
+      "topic_key": "orquestrinha natal",
+      "title": "Orquestrinha de Natal",
+      "region": "Manaus",
+      "category": "Eventos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Enfeites musicais"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (13/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Vamos Eventos",
+      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
+          "source": "Sympla",
+          "quote": "Sinos de Natal"
+        },
+        {
+          "date": "2026-12-10",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+          "source": "Vamos Eventos",
+          "quote": "Sinos de Natal"
+        }
+      ]
+    },
+    {
+      "topic_key": "outcity",
+      "title": "Outcity",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Bases modulares para dioramas",
+        "Dioramas urbanos"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Indústria de Jogos",
+      "url": "https://www.industriadejogos.com.br/calendario/",
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "url": "https://www.industriadejogos.com/calendar/",
+          "source": "Indústria de Jogos",
+          "quote": "Outcity"
+        },
+        {
+          "date": "2026-12-10",
+          "url": "https://www.industriadejogos.com.br/calendario/",
+          "source": "Indústria de Jogos",
+          "quote": "Outcity"
+        }
+      ]
+    },
+    {
+      "topic_key": "aether soul",
+      "title": "Aether Soul",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Organizadores gamer",
+        "Suportes gamer universais"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (11/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Indústria de Jogos",
+      "url": "https://www.industriadejogos.com.br/calendario/",
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "url": "https://www.industriadejogos.com/calendar/",
+          "source": "Indústria de Jogos",
+          "quote": "Aether Soul"
+        },
+        {
+          "date": "2026-12-10",
+          "url": "https://www.industriadejogos.com.br/calendario/",
+          "source": "Indústria de Jogos",
+          "quote": "Aether Soul"
+        }
+      ]
+    },
+    {
+      "topic_key": "games guarana",
+      "title": "Games & Guaraná",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Brindes para estúdios",
+        "Organizadores de mesa"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (12/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Indústria de Jogos",
+      "url": "https://www.industriadejogos.com.br/calendario/",
+      "observations": [
+        {
+          "date": "2026-12-08",
+          "url": "https://www.industriadejogos.com/calendar/",
+          "source": "Indústria de Jogos",
+          "quote": "Games & Guaraná - 2ª edição"
+        },
+        {
+          "date": "2026-12-10",
+          "url": "https://www.industriadejogos.com.br/calendario/",
+          "source": "Indústria de Jogos",
+          "quote": "Games & Guaraná"
+        }
+      ]
+    },
+    {
+      "title": "Feiras regionais ADS",
+      "topic_key": "feiras regionais ads",
+      "region": "Manaus",
+      "category": "Eventos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Porta-QR para bancas",
+        "Identificadores de preços"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10–13/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Manaus Atual",
+      "url": "https://manausatual.com.br/agenda-semanal-reune-feiras-regionais-em-seis-enderecos-de-manaus-e-da-am-010/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://manausatual.com.br/agenda-semanal-reune-feiras-regionais-em-seis-enderecos-de-manaus-e-da-am-010/",
+          "source": "Manaus Atual",
+          "quote": "comercialização direta"
+        }
+      ]
+    },
+    {
+      "title": "Festival Até o Tucupi",
+      "topic_key": "festival ate o tucupi",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-10",
+      "ideas": [
+        "Organizador de materiais artísticos"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10–11/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Agite Manaus",
+      "url": "https://www.agitemanaus.com.br/2026/12/07/evento-no-dia-internacional-dos-direitos-humanos-festival-ate-o-tucupi-inicia-vivencias-gratuitas-em-producao-e-comunicacao-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.agitemanaus.com.br/2026/12/07/evento-no-dia-internacional-dos-direitos-humanos-festival-ate-o-tucupi-inicia-vivencias-gratuitas-em-producao-e-comunicacao-em-manaus/",
+          "source": "Agite Manaus",
+          "quote": "vivências gratuitas"
+        }
+      ]
+    },
+    {
+      "title": "Festival Criativa Hub",
+      "topic_key": "festival criativa hub",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-10",
+      "ideas": [
+        "Expositor modular",
+        "Porta-PIX"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (13/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Cultura Amazônica",
+      "url": "https://culturaamazonica.com.br/2026/12/04/arte-que-ocupa-a-cidade-festival-criativa-hub-leva-programacao-cultural-gratuita-ao-centro-de-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://culturaamazonica.com.br/2026/12/04/arte-que-ocupa-a-cidade-festival-criativa-hub-leva-programacao-cultural-gratuita-ao-centro-de-manaus/",
+          "source": "Cultura Amazônica",
+          "quote": "feira criativa e gastronomia"
+        }
+      ]
+    },
+    {
+      "title": "Vaquejada das Vaquejadas",
+      "topic_key": "vaquejada das vaquejadas",
+      "region": "Manaus",
+      "category": "Eventos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Chaveiros equestres autorais"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Vamos Eventos",
+      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+          "source": "Vamos Eventos",
+          "quote": "Vaquejada Das Vaquejadas"
+        }
+      ]
+    },
+    {
+      "title": "Torneio de vôlei de praia",
+      "topic_key": "volei de praia",
+      "region": "Manaus",
+      "category": "Eventos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Porta-medalhas"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (12/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Vamos Eventos",
+      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-07",
+          "source": "Vamos Eventos",
+          "quote": "Torneio Interno de Vôlei de Praia"
+        }
+      ]
+    },
+    {
+      "title": "Coral Claudio Santoro",
+      "topic_key": "coral claudio santoro",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-10",
+      "ideas": [
+        "Lembranças musicais"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/eventos/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "repertório natalino"
+        }
+      ]
+    },
+    {
+      "title": "Feira de Natal no Centro",
+      "topic_key": "feira natal centro",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-10",
+      "ideas": [
+        "Porta-PIX",
+        "Expositor de bijuterias"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (11–20/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/eventos/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "artesanato, moda, gastronomia e música"
+        }
+      ]
+    },
+    {
+      "title": "Jogo das Estrelas",
+      "topic_key": "jogo das estrelas",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-10",
+      "ideas": [
+        "Porta-medalhas de futebol"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (12/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/eventos/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "Jogo das Estrelas"
+        }
+      ]
+    },
+    {
+      "title": "Quebra-Nozes amazônico",
+      "topic_key": "quebra nozes amazonico",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-10",
+      "ideas": [
+        "Lembranças de dança autorais"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (13/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/eventos/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "versão amazônica"
+        }
+      ]
+    },
+    {
+      "title": "Feira Mística de Natal",
+      "topic_key": "feira mistica natal",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-10",
+      "ideas": [
+        "Bandejas decorativas"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (12–13/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/eventos/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "Feira mística de Natal"
+        }
+      ]
+    },
+    {
+      "title": "Demo Day Sebrae Developers",
+      "topic_key": "demo day sebrae developers",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Brindes corporativos"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Indústria de Jogos",
+      "url": "https://www.industriadejogos.com.br/calendario/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.industriadejogos.com.br/calendario/",
+          "source": "Indústria de Jogos",
+          "quote": "Demo Day Sebrae Developers 2026"
+        }
+      ]
+    },
+    {
+      "title": "Sanitarium Enhanced",
+      "topic_key": "sanitarium enhanced",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Bases para colecionáveis"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (15/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "Indústria de Jogos",
+      "url": "https://www.industriadejogos.com.br/calendario/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.industriadejogos.com.br/calendario/",
+          "source": "Indústria de Jogos",
+          "quote": "Sanitarium Enhanced"
+        }
+      ]
+    },
+    {
+      "title": "Aeruta",
+      "topic_key": "aeruta",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Miniaturas de padaria autorais"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "GameAgenda",
+      "url": "https://www.gameagenda.com.br/games/2026/dezembro",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.gameagenda.com.br/games/2026/dezembro",
+          "source": "GameAgenda",
+          "quote": "Aeruta"
+        }
+      ]
+    },
+    {
+      "title": "A-Train 9 Prime Line",
+      "topic_key": "a train 9 prime line",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Dioramas ferroviários"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "GameAgenda",
+      "url": "https://www.gameagenda.com.br/games/2026/dezembro",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.gameagenda.com.br/games/2026/dezembro",
+          "source": "GameAgenda",
+          "quote": "A-Train 9 PRIME LINE"
+        }
+      ]
+    },
+    {
+      "title": "10 Million Pixels",
+      "topic_key": "10 million pixels",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Decoração pixel art autoral"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "GameAgenda",
+      "url": "https://www.gameagenda.com.br/games/2026/dezembro",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.gameagenda.com.br/games/2026/dezembro",
+          "source": "GameAgenda",
+          "quote": "10 Million Pixels"
+        }
+      ]
+    },
+    {
+      "title": "Attack on Titan 3",
+      "topic_key": "attack on titan 3",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-10",
+      "ideas": [
+        "Expositores universais"
+      ],
+      "horizon": "curto prazo para teste; hipótese qualitativa",
+      "relevance": "Agenda pública (10/12); sinal de exposição ou prospecção, não vendas comprovadas.",
+      "source": "GameAgenda",
+      "url": "https://www.gameagenda.com.br/games/2026/dezembro",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://www.gameagenda.com.br/games/2026/dezembro",
+          "source": "GameAgenda",
+          "quote": "Attack on Titan 3"
+        }
+      ]
+    },
+    {
       "topic_key": "organizacao domestica",
       "title": "Tendência de organização residencial",
       "region": "Brasil",
@@ -1428,42 +1999,6 @@
       ]
     },
     {
-      "topic_key": "feira de criatividade e design",
-      "title": "Feira D",
-      "region": "Manaus",
-      "date": "2026-12-08",
-      "ideas": [
-        "Suportes para plantas em design geométrico",
-        "Organizadores de mesa modulares e personalizados",
-        "Chaveiros de identificação para criativos",
-        "Expositores de acessórios (brincos e anéis)",
-        "Expositores modulares",
-        "porta-PIX"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://mercadizar.com/eventos/feira-d-realiza-ultima-edicao-de-2026-com-11-dias-de-programacao-em-manaus/",
-      "source": "Mercadizar",
-      "category": "Comércio",
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1pmTXVnQklMMms4NFNNbENJQkNxclRIQmdaUGhXSlhyLUtOaDFPSHdiRHA0SF9XTDlFMHdLT0FaUWptRmNxb0RJdlc2dzl0enRvMDRnYTRqaG9oSlhnLUpwRTVIREdnMk9ZdFY0NEhleExWSzcxQzJ0OHl6QXJUVFpCc2pVSUVCbGNxOEZvT1ZXTTNiaU41MDNta2RZWkNBVTdxOUIyLWk2eUk?oc=5",
-          "source": "news.google.com",
-          "quote": "Feira D contará com mais de 60 criativos ao longo de 11 dias de evento em Manaus"
-        },
-        {
-          "date": "2026-12-08",
-          "url": "https://mercadizar.com/eventos/feira-d-realiza-ultima-edicao-de-2026-com-11-dias-de-programacao-em-manaus/",
-          "source": "Mercadizar",
-          "quote": "mais de 50 marcas brasileiras"
-        }
-      ],
-      "description": "Evento de 11 dias em Manaus focado em empreendedorismo, design e cultura, reunindo mais de 60 expositores.",
-      "audience": "Visitantes da feira, criativos locais e compradores de design autoral"
-    },
-    {
       "topic_key": "natal gigantes da floresta",
       "title": "Natal Gigantes da Floresta",
       "region": "Manaus",
@@ -1596,50 +2131,6 @@
       ]
     },
     {
-      "topic_key": "oficina criativa natal",
-      "title": "Oficina Criativa de Natal",
-      "region": "Manaus",
-      "category": "Eventos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Kits de enfeites"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Sympla",
-      "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
-          "source": "Sympla",
-          "quote": "Oficina Criativa: Enfeites para a Árvore de Natal"
-        }
-      ]
-    },
-    {
-      "topic_key": "bloom bar",
-      "title": "Ateliê Bloom Bar",
-      "region": "Manaus",
-      "category": "Eventos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Vasos para arranjos secos"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Sympla",
-      "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
-          "source": "Sympla",
-          "quote": "ARRANJOS DE NATAL"
-        }
-      ]
-    },
-    {
       "topic_key": "gastrovet",
       "title": "Imersão Gastrovet",
       "region": "Manaus",
@@ -1658,28 +2149,6 @@
           "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
           "source": "Sympla",
           "quote": "IMERSÃO GASTROVET"
-        }
-      ]
-    },
-    {
-      "topic_key": "orquestrinha natal",
-      "title": "Orquestrinha de Natal",
-      "region": "Manaus",
-      "category": "Eventos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Enfeites musicais"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Sympla",
-      "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
-          "source": "Sympla",
-          "quote": "Sinos de Natal"
         }
       ]
     },
@@ -1794,28 +2263,6 @@
       ]
     },
     {
-      "topic_key": "outcity",
-      "title": "Outcity",
-      "region": "Brasil",
-      "category": "Jogos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Bases modulares para dioramas"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Indústria de Jogos",
-      "url": "https://www.industriadejogos.com/calendar/",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.industriadejogos.com/calendar/",
-          "source": "Indústria de Jogos",
-          "quote": "Outcity"
-        }
-      ]
-    },
-    {
       "topic_key": "the game awards",
       "title": "The Game Awards 2026",
       "region": "Brasil",
@@ -1834,50 +2281,6 @@
           "url": "https://www.industriadejogos.com/calendar/",
           "source": "Indústria de Jogos",
           "quote": "The Game Awards 2026"
-        }
-      ]
-    },
-    {
-      "topic_key": "aether soul",
-      "title": "Aether Soul",
-      "region": "Brasil",
-      "category": "Jogos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Organizadores gamer"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Indústria de Jogos",
-      "url": "https://www.industriadejogos.com/calendar/",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.industriadejogos.com/calendar/",
-          "source": "Indústria de Jogos",
-          "quote": "Aether Soul"
-        }
-      ]
-    },
-    {
-      "topic_key": "games guarana",
-      "title": "Games & Guaraná",
-      "region": "Brasil",
-      "category": "Jogos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Brindes para estúdios"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Indústria de Jogos",
-      "url": "https://www.industriadejogos.com/calendar/",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.industriadejogos.com/calendar/",
-          "source": "Indústria de Jogos",
-          "quote": "Games & Guaraná - 2ª edição"
         }
       ]
     },
@@ -2894,483 +3297,6 @@
       ],
       "description": "Continuação da famosa novela brasileira revelada com novos detalhes na CCXP.",
       "audience": "Público brasileiro fã de teledramaturgia"
-    },
-    {
-      "topic_key": "perifericos e acessorios de computador",
-      "title": "Acessórios de Informática e Gadgets",
-      "region": "Brasil",
-      "date": "2026-12-07",
-      "ideas": [
-        "Suporte ergonômico para notebook (modulável 180mm)",
-        "Organizador de cabos e carregadores estilo minimalista",
-        "Suporte vertical para tablet/smartphone",
-        "Suporte para headset (design minimalista)",
-        "Base para SSD/HD externo com encaixe para cabos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://blog.devrocket.com.br/mercado-livre-ou-shopee-onde-vende-mais-em-2026",
-      "source": "blog.devrocket.com.br",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Produtos pequenos, de alta busca e fácil fabricação em FDM, evitando componentes eletrônicos.",
-      "observations": [
-        {
-          "date": "2026-12-07",
-          "url": "https://blog.devrocket.com.br/mercado-livre-ou-shopee-onde-vende-mais-em-2026",
-          "source": "blog.devrocket.com.br",
-          "quote": "O Mercado Livre costuma ser especialmente interessante para categorias nas quais confiança, disponibilidade, logística e especificação técnica possuem muito peso."
-        }
-      ],
-      "description": "Alta demanda por periféricos e organizadores ergonômicos de baixo custo e alta rotatividade para setup de escritório em casa.",
-      "audience": "Usuários de home office e gamers"
-    },
-    {
-      "topic_key": "casa e organizacao",
-      "title": "Organizadores de Banheiro e Lavabo",
-      "region": "Brasil",
-      "date": "2026-12-07",
-      "ideas": [
-        "Suporte de sabonete líquido modular",
-        "Porta-escovas de dentes com drenagem",
-        "Gancho autoadesivo para toalhas de rosto",
-        "Organizador de nicho para bancada",
-        "Suporte de papel higiênico minimalista"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.youtube.com/watch?v=cyO_N3cwZqY",
-      "source": "www.youtube.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Alta procura por kits de lavabo que podem ser personalizados e fabricados em volumes rápidos.",
-      "observations": [
-        {
-          "date": "2026-12-07",
-          "url": "https://www.youtube.com/watch?v=cyO_N3cwZqY",
-          "source": "www.youtube.com",
-          "quote": "em distribuidores e suportes olha quanta coisa legal kitzinho de lavabo isso aqui vende bastante também"
-        }
-      ],
-      "description": "Itens de organização para o lar são consistentemente os mais vendidos, focando em praticidade e estética.",
-      "audience": "Consumidores domésticos e decoradores"
-    },
-    {
-      "topic_key": "vestuario infantil",
-      "title": "Alta demanda por fantasias infantis",
-      "region": "Brasil",
-      "date": "2026-12-07",
-      "ideas": [
-        "Acessórios para fantasia (espadas, escudos modulares)",
-        "Botões e fivelas decorativas para roupas de personagens",
-        "Máscaras leves de super-heróis modulares",
-        "Medalhas ou emblemas temáticos para fixação em tecido"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.nolyn.ai/pt/case-studies/tendencias-pesquisa-tiktok-brasil",
-      "source": "www.nolyn.ai",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "O volume de busca indica necessidade de complementos para fantasias que podem ser fabricados em pequena escala.",
-      "observations": [
-        {
-          "date": "2026-12-07",
-          "url": "https://www.nolyn.ai/pt/case-studies/tendencias-pesquisa-tiktok-brasil",
-          "source": "www.nolyn.ai",
-          "quote": "\"fantasia infantil menino\" subiu de 71 para 79 em sete pontos"
-        }
-      ],
-      "description": "Crescimento expressivo na procura por fantasias para meninos no Brasil.",
-      "audience": "Pais e responsáveis de crianças em idade escolar"
-    },
-    {
-      "topic_key": "halloween",
-      "title": "Tendência de Dia das Bruxas (Halloween)",
-      "region": "Brasil",
-      "date": "2026-12-07",
-      "ideas": [
-        "Réplicas de objetos de cena de filmes de terror (ex: facas cenográficas rígidas)",
-        "Suportes de mesa para exibição de máscaras",
-        "Miniaturas colecionáveis de personagens de filmes de terror",
-        "Acessórios decorativos macabros para cenários (ex: cabeças decorativas)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.nolyn.ai/pt/case-studies/tendencias-pesquisa-tiktok-brasil",
-      "source": "www.nolyn.ai",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "O aumento de 100% no interesse pela busca por Michael Myers valida o interesse por itens de nicho temáticos.",
-      "observations": [
-        {
-          "date": "2026-12-07",
-          "url": "https://www.nolyn.ai/pt/case-studies/tendencias-pesquisa-tiktok-brasil",
-          "source": "www.nolyn.ai",
-          "quote": "\"máscara michael myers\", o vilão dos filmes Halloween, dobrou de 32 para 66"
-        }
-      ],
-      "description": "O aumento nas buscas por personagens de terror indica alta procura por itens ligados à cultura de Halloween.",
-      "audience": "Fãs de cultura pop e cinema de terror"
-    },
-    {
-      "topic_key": "decoracao e acessorios",
-      "title": "Estética Jujuba Joia",
-      "region": "Brasil",
-      "date": "2026-12-07",
-      "ideas": [
-        "Organizadores de mesa em formato de doces",
-        "Puxadores de gaveta coloridos com design de balas",
-        "Bijuterias de plástico colorido (anéis e pingentes volumosos)",
-        "Vasos modulares de parede em cores pastéis"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://business.pinterest.com/pt-br/blog/pinterest-predicts-2026-turn-trends-into-unlimited-possibilities",
-      "source": "business.pinterest.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "A estética visual citada permite a criação de objetos de decoração vibrantes que utilizam filamentos coloridos em FDM.",
-      "observations": [
-        {
-          "date": "2026-12-07",
-          "url": "https://business.pinterest.com/pt-br/blog/pinterest-predicts-2026-turn-trends-into-unlimited-possibilities",
-          "source": "business.pinterest.com",
-          "quote": "doces coloridos de Jujuba joia"
-        }
-      ],
-      "description": "Tendência baseada em uma estética lúdica e colorida que remete a doces e joias.",
-      "audience": "Público jovem focado em estética decorativa e moda"
-    },
-    {
-      "topic_key": "decoracao tematica",
-      "title": "Estética Terra Mística",
-      "region": "Brasil",
-      "date": "2026-12-07",
-      "ideas": [
-        "Terrários impressos com design naturalista ou fantástico",
-        "Suportes para cristais e itens místicos",
-        "Luminárias com texturas orgânicas e formas complexas",
-        "Marcadores de página em formato de runas ou símbolos místicos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://business.pinterest.com/pt-br/blog/pinterest-predicts-2026-turn-trends-into-unlimited-possibilities",
-      "source": "business.pinterest.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "O tema permite criar peças decorativas com detalhes geométricos ou orgânicos bem adequados à precisão da A1 Mini.",
-      "observations": [
-        {
-          "date": "2026-12-07",
-          "url": "https://business.pinterest.com/pt-br/blog/pinterest-predicts-2026-turn-trends-into-unlimited-possibilities",
-          "source": "business.pinterest.com",
-          "quote": "viagens encantadoras de Terra mística"
-        }
-      ],
-      "description": "Tendência de decoração inspirada em cenários fantásticos, naturais e místicos.",
-      "audience": "Pessoas interessadas em decoração mística e esoterismo"
-    },
-    {
-      "topic_key": "cartao vermelho",
-      "title": "cartão vermelho",
-      "region": "Brasil",
-      "date": "2026-12-07",
-      "ideas": [],
-      "category": "Outros",
-      "horizon": "desconhecida",
-      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
-      "source": "Google Trends",
-      "url": "https://trends.google.com/trending/rss?geo=BR",
-      "observations": [
-        {
-          "date": "2026-12-07",
-          "url": "https://trends.google.com/trending/rss?geo=BR",
-          "source": "Google Trends",
-          "traffic": "200+"
-        }
-      ],
-      "search_volume_label": "200+"
-    },
-    {
-      "topic_key": "concursos publicos",
-      "title": "Concurso Manausprev",
-      "region": "Manaus",
-      "date": "2026-12-06",
-      "ideas": [
-        "Suporte ergonômico para notebook",
-        "Aparador de livros com tema de bibliotecas",
-        "Mini organizador de mesa de plástico",
-        "Capa de proteção para documentos e crachás",
-        "Porta-canetas personalizado para mesa de escritório",
-        "Suporte organizador de cabos de mesa",
-        "Chaveiro personalizado com temas de serviços públicos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTlwTk5LMlVEa1NUNTcxNld0bkMtc2lVWS1IcUpGNlEwbXVJZ2J1V1VFdTlINEpueTNIdUJzWHJwQWRCTnR4NjU4RUhVNzRfTTRjSm11VTIzY1FpXy1XZEhheEhHZFYxS1FjajBoeFpPZUF6VU51YjR1WTRoQjFyT3pfRjdyYTVhTGtaRlhjV2lwQnM?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "curta",
-      "relevance": "Alta demanda por itens de organização e acessórios de mesa entre concurseiros.",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTlwTk5LMlVEa1NUNTcxNld0bkMtc2lVWS1IcUpGNlEwbXVJZ2J1V1VFdTlINEpueTNIdUJzWHJwQWRCTnR4NjU4RUhVNzRfTTRjSm11VTIzY1FpXy1XZEhheEhHZFYxS1FjajBoeFpPZUF6VU51YjR1WTRoQjFyT3pfRjdyYTVhTGtaRlhjV2lwQnM?oc=5",
-          "source": "news.google.com",
-          "quote": "Concurso da Manausprev reúne 18,9 mil candidatos para provas neste domingo"
-        },
-        {
-          "date": "2026-12-06",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOTmdkN05pUmdrRVU5RjJFTkhPaGtDME10bWhvZVp0eHJSWkhlUmxrUGVJbzZHWDlPR1dJMlNZbmg1NTVhU2pRWGxkZ3kwd1NaR3QyT1l5bnFVeW1nUUtoWGtRME9MZ3RSdU5GbEt4Wk9pU0tvbHRQcXBvbE9TUkpfeUUtSQ?oc=5",
-          "source": "news.google.com",
-          "quote": "Prefeitura de Manaus realiza aplicação das provas do concurso público da Manausprev com mais de 18 mil inscritos"
-        }
-      ],
-      "description": "Realização de concurso público para a prefeitura de Manaus com alto volume de inscritos.",
-      "audience": "Candidatos e profissionais em preparação para concursos"
-    },
-    {
-      "topic_key": "cultura geek e games",
-      "title": "Tecnogame 2026",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Suporte de controle (Gamepad stand) estilizado",
-        "Chaveiros temáticos de personagens",
-        "Display para cartões de jogos",
-        "Suporte para controle de console",
-        "Display articulado para figuras de ação",
-        "Organizadores de mesa estilo pixel art",
-        "Suportes para controle de videogame",
-        "Expositores para colecionáveis (action figures)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/07/10/agenda-cultural-do-am-reune-teatro-musica-classica-e-festival-de-games.ghtml",
-      "source": "g1.globo.com",
-      "category": "Games",
-      "horizon": "sazonal",
-      "relevance": "Eventos geeks geram alta procura por acessórios decorativos e funcionais.",
-      "observations": [
-        {
-          "date": "2026-12-04",
-          "url": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/07/10/agenda-cultural-do-am-reune-teatro-musica-classica-e-festival-de-games.ghtml",
-          "source": "g1.globo.com",
-          "quote": "O Tecnogame 2026 ocorre no Centro de Convenções Vasco Vasques até domingo. O festival oferece games, cosplay, e-sports"
-        },
-        {
-          "date": "2026-12-04",
-          "url": "https://edilenemafra.com/festivais/e-hoje-sou-manaus-2026-comeca-nesta-sexta-feira-4-9-veja-programacao",
-          "source": "edilenemafra.com",
-          "quote": "O público também poderá mergulhar no universo da tecnologia e da cultura pop com o #SouGamer #SouGeek, que integra o festival"
-        },
-        {
-          "date": "2026-12-06",
-          "url": "https://g1.globo.com/am/amazonas/role-amazonas/noticia/2026/07/10/agenda-cultural-do-am-reune-teatro-musica-classica-e-festival-de-games.ghtml",
-          "source": "g1.globo.com",
-          "quote": "O Tecnogame 2026 ocorre no Centro de Convenções Vasco Vasques até domingo. O festival oferece games, cosplay, e-sports"
-        }
-      ],
-      "description": "Evento de grande porte em Manaus focado em tecnologia, games e cultura pop.",
-      "audience": "Gamer, público jovem e entusiastas de anime"
-    },
-    {
-      "topic_key": "infraestrutura urbana",
-      "title": "Avanço das obras no Parque Encontro das Águas",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Réplica decorativa em miniatura do monumento",
-        "Chaveiro temático com formato das 'asas'",
-        "Suporte de mesa personalizado com tema arquitetônico"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZkdVdHVFVVdHWUZQd19ad2FESjhVcVgzckxycExBLTVPUW9DNGNKLU1HOWRIZUppRlFldlFqbHdvcENQRENfV1dDc2t6dXZUWWVTRGZMWkhwRVVmQUI3ZkdkclJCZHMxVzJkdXBpUkhMV295S2F1VXNvbXYwcXVWRXMzT2Nzbm15cG1RSEVqRnRZYjVlZzFHZ1E4bTRlclU0TTg0bjg0MXBBTVNvdlhSc1NGQi05YmlzS09fbTBLMTJVeWw0a044SnFn?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "O marco arquitetônico gera interesse local e turístico para produtos comemorativos.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZkdVdHVFVVdHWUZQd19ad2FESjhVcVgzckxycExBLTVPUW9DNGNKLU1HOWRIZUppRlFldlFqbHdvcENQRENfV1dDc2t6dXZUWWVTRGZMWkhwRVVmQUI3ZkdkclJCZHMxVzJkdXBpUkhMV295S2F1VXNvbXYwcXVWRXMzT2Nzbm15cG1RSEVqRnRZYjVlZzFHZ1E4bTRlclU0TTg0bjg0MXBBTVNvdlhSc1NGQi05YmlzS09fbTBLMTJVeWw0a044SnFn?oc=5",
-          "source": "news.google.com",
-          "quote": "Quinta concretagem das ‘asas’ de Niemeyer marca novo avanço no Parque Encontro das Águas"
-        }
-      ],
-      "description": "O projeto arquitetônico do Parque Encontro das Águas em Manaus, baseado em traços de Oscar Niemeyer, atingiu uma nova fase de construção.",
-      "audience": "Turistas, arquitetos e moradores de Manaus"
-    },
-    {
-      "topic_key": "musica e entretenimento",
-      "title": "Festival Primavera Sound",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Palheta de guitarra personalizada impressa",
-        "Suporte de celular para gravação de shows",
-        "Chaveiro de fã clube",
-        "Badge comemorativo do evento"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPejBVelRaeTFJRXJFc2RhOUxiV3Z0OU9WSmhuNDd1X1JHQUxrV1N6VlMxYk1WdW1Fb19DUEhoMXUwNTR6TlR4UHFKWE5iR3lNbmR3dkF6YTVrRVpDNzNnRklya1ZyaHV4b2h2aVd2alFfb1ZFWVViQm1CdTZpYXMyWnplTHNjM3JsUEJoSkpYMW5HZ0ZLcXowa29VSHlaMTUydkxFQUx0SkdtbVYzZndwMk02RUdYaUt6QWNLaWJkSDJMYWlqQldYRw?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "Shows de bandas consagradas permitem a venda de itens 'fan-made' de baixo custo e alta atratividade.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPejBVelRaeTFJRXJFc2RhOUxiV3Z0OU9WSmhuNDd1X1JHQUxrV1N6VlMxYk1WdW1Fb19DUEhoMXUwNTR6TlR4UHFKWE5iR3lNbmR3dkF6YTVrRVpDNzNnRklya1ZyaHV4b2h2aVd2alFfb1ZFWVViQm1CdTZpYXMyWnplTHNjM3JsUEJoSkpYMW5HZ0ZLcXowa29VSHlaMTUydkxFQUx0SkdtbVYzZndwMk02RUdYaUt6QWNLaWJkSDJMYWlqQldYRw?oc=5",
-          "source": "news.google.com",
-          "quote": "The Strokes supera nostalgia indie em show com 'viva Lula' no Primavera Sound"
-        }
-      ],
-      "description": "Festival de música atrai grande público e gera engajamento com bandas de rock e artistas independentes.",
-      "audience": "Jovens e entusiastas de música"
-    },
-    {
-      "topic_key": "artesanato e cultura",
-      "title": "Crescimento da arte amazônica",
-      "region": "Manaus",
-      "date": "2026-12-06",
-      "ideas": [
-        "Vaso geométrico com padrões indígenas em relevo",
-        "Escultura de fauna local (pirarucu ou botos)",
-        "Porta-incenso estilizado com iconografia regional",
-        "Suporte para plantas com design orgânico"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbUY3UTFRMFF6cnVrYzJ5aWlENHFGdEhKUmFUMHUwWkh4Z19wM0F1WjNjZlFta0lmekU2enFGdEowZG1ETGV0d1JOa2kzX2ZMcmpaTThBa2lGVnBrZjdlRUdXV3VrZ3VfeDNsd0hxY19WQ2pKUDVLaVZNV1NlUkFqd0JUa0MyMXY4cEZyUjl0eTRhRi01LWszVEhB?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "O interesse crescente em estética regional permite imprimir objetos decorativos com design autoral amazônico.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbUY3UTFRMFF6cnVrYzJ5aWlENHFGdEhKUmFUMHUwWkh4Z19wM0F1WjNjZlFta0lmekU2enFGdEowZG1ETGV0d1JOa2kzX2ZMcmpaTThBa2lGVnBrZjdlRUdXV3VrZ3VfeDNsd0hxY19WQ2pKUDVLaVZNV1NlUkFqd0JUa0MyMXY4cEZyUjl0eTRhRi01LWszVEhB?oc=5",
-          "source": "news.google.com",
-          "quote": "Galeria virtual de Manaus amplia mercado de arte amazônica e mira colecionadores internacionais"
-        }
-      ],
-      "description": "Expansão da visibilidade da arte produzida na região amazônica via galerias digitais.",
-      "audience": "Colecionadores de arte e turistas"
-    },
-    {
-      "topic_key": "vendas online casa e decor",
-      "title": "Alta demanda em Casa e Decoração",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Organizadores de mesa modulares",
-        "Vasos geométricos para suculentas",
-        "Suportes de prateleira decorativos",
-        "Ganchos de parede personalizados"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://mambadigital.com.br/blog/produtos-mais-vendidos-na-shopee",
-      "source": "mambadigital.com.br",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Setor com maior volume de vendas recorrentes e alta adaptabilidade para manufatura FDM.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://mambadigital.com.br/blog/produtos-mais-vendidos-na-shopee",
-          "source": "mambadigital.com.br",
-          "quote": "Casa e Decoração faturou mais de três vezes o que a segunda colocada"
-        }
-      ],
-      "description": "A categoria de casa e decoração é a líder disparada em faturamento nos marketplaces brasileiros, focada em itens de uso diário e baixo ticket médio.",
-      "audience": "Consumidores finais de marketplaces"
-    },
-    {
-      "topic_key": "mercado de lembrancinhas personalizadas",
-      "title": "Itens personalizados para lembrancinhas",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Topo de bolo personalizado com iniciais",
-        "Chaveiros temáticos para festas",
-        "Caixas organizadoras decorativas para brindes",
-        "Porta-retratos de mesa para eventos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.nuvemshop.com.br/blog/produtos-mais-vendidos-no-mercado-livre",
-      "source": "www.nuvemshop.com.br",
-      "category": "Sazonal",
-      "horizon": "contínua",
-      "relevance": "Alta margem de valor agregado através da personalização, ideal para fabricação sob demanda.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://www.nuvemshop.com.br/blog/produtos-mais-vendidos-no-mercado-livre",
-          "source": "www.nuvemshop.com.br",
-          "quote": "Os itens personalizados para servir de lembrancinha para festas infantis, aniversários, casamentos e outras comemorações também têm destaque"
-        }
-      ],
-      "description": "Produtos personalizados para eventos sociais figuram entre os itens mais buscados, permitindo produção em série com variações mínimas.",
-      "audience": "Organizadores de festas e pais"
-    },
-    {
-      "topic_key": "decoracao infantil diy",
-      "title": "Decoração de quarto de bebê",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Letras decorativas para nome do bebê",
-        "Abajures com design lúdico",
-        "Suportes para móbiles",
-        "Organizadores de nicho para fraldas e pomadas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.youtube.com/watch?v=ruhEphtv33c",
-      "source": "www.youtube.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Produtos leves e seguros, perfeitamente fabricáveis dentro da área de 180mm da A1 Mini.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://www.youtube.com/watch?v=ruhEphtv33c",
-          "source": "www.youtube.com",
-          "quote": "Está montando o quarto do bebê e quer deixar tudo lindo sem gastar muito?"
-        }
-      ],
-      "description": "Busca constante por itens decorativos econômicos e estéticos para quartos de bebês, com grande apelo visual e funcional.",
-      "audience": "Pais e gestantes"
-    },
-    {
-      "topic_key": "organizacao residencial",
-      "title": "Tendência de Organização Residencial",
-      "region": "Brasil",
-      "date": "2026-12-06",
-      "ideas": [
-        "Divisórias modulares para gavetas de talheres",
-        "Suporte de encaixe para prateleiras de armário",
-        "Organizadores de nicho para produtos de limpeza",
-        "Ganchos autoadesivos de parede decorativos",
-        "Divisórias de gaveta modulares em formato colmeia",
-        "Suportes para prateleiras de armários internos",
-        "Organizadores de talheres customizados",
-        "Suportes de parede para acessórios"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://achadosdamy.com.br/organizacao",
-      "source": "achadosdamy.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por produtos que resolvem problemas de espaço de forma barata e modular.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://achadosdamy.com.br/organizacao",
-          "source": "achadosdamy.com.br",
-          "quote": "Gaveta organizadora de armário com preço, vendas e link reais da Shopee. Modelos deslizantes e empilháveis pra organizar cozinha, banheiro e closet."
-        },
-        {
-          "date": "2026-12-06",
-          "url": "https://cesardigitalfacility.com.br/2026/06/30/top-10-produtos-para-organizar-sua-casa-gastando-pouco-em-2026-guia-completo-com-excelente-custo-beneficio",
-          "source": "cesardigitalfacility.com.br",
-          "quote": "As colmeias organizadoras continuam entre os produtos mais vendidos para organização doméstica."
-        }
-      ],
-      "description": "O uso de divisórias modulares para otimizar gavetas e armários é uma das tendências de consumo mais estáveis e validadas no e-commerce brasileiro.",
-      "audience": "Consumidores domésticos focados em economia de espaço e organização"
     }
   ],
   "coverage": {
