@@ -671,6 +671,571 @@
   ],
   "opportunities": [
     {
+      "topic_key": "feira de criatividade e design",
+      "title": "Feira D",
+      "region": "Manaus",
+      "date": "2026-12-11",
+      "ideas": [
+        "Suportes para plantas em design geométrico",
+        "Organizadores de mesa modulares e personalizados",
+        "Chaveiros de identificação para criativos",
+        "Expositores de acessórios (brincos e anéis)",
+        "Expositores modulares",
+        "porta-PIX",
+        "Organizador de ferramentas têxteis",
+        "Expositores de bijuterias"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://mercadizar.com/eventos/feira-d-realiza-ultima-edicao-de-2026-com-11-dias-de-programacao-em-manaus/",
+      "source": "Mercadizar",
+      "category": "Comércio",
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "observations": [
+        {
+          "date": "2026-12-05",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1pmTXVnQklMMms4NFNNbENJQkNxclRIQmdaUGhXSlhyLUtOaDFPSHdiRHA0SF9XTDlFMHdLT0FaUWptRmNxb0RJdlc2dzl0enRvMDRnYTRqaG9oSlhnLUpwRTVIREdnMk9ZdFY0NEhleExWSzcxQzJ0OHl6QXJUVFpCc2pVSUVCbGNxOEZvT1ZXTTNiaU41MDNta2RZWkNBVTdxOUIyLWk2eUk?oc=5",
+          "source": "news.google.com",
+          "quote": "Feira D contará com mais de 60 criativos ao longo de 11 dias de evento em Manaus"
+        },
+        {
+          "date": "2026-12-08",
+          "url": "https://mercadizar.com/eventos/feira-d-realiza-ultima-edicao-de-2026-com-11-dias-de-programacao-em-manaus/",
+          "source": "Mercadizar",
+          "quote": "mais de 50 marcas brasileiras"
+        },
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "arte têxtil"
+        },
+        {
+          "date": "2026-12-11",
+          "url": "https://mercadizar.com/eventos/feira-d-realiza-ultima-edicao-de-2026-com-11-dias-de-programacao-em-manaus/",
+          "source": "Mercadizar",
+          "quote": "mais de 50 marcas brasileiras"
+        }
+      ],
+      "description": "Evento de 11 dias em Manaus focado em empreendedorismo, design e cultura, reunindo mais de 60 expositores.",
+      "audience": "Visitantes da feira, criativos locais e compradores de design autoral"
+    },
+    {
+      "title": "Festival Criativa Hub",
+      "topic_key": "festival criativa hub",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-11",
+      "ideas": [
+        "Expositor modular",
+        "Porta-PIX",
+        "Organizadores artesanais"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "FestivalIndex",
+      "url": "https://festivalindex.com/pt-br/events/83192-festival-criativa-hub-2026",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://culturaamazonica.com.br/2026/12/04/arte-que-ocupa-a-cidade-festival-criativa-hub-leva-programacao-cultural-gratuita-ao-centro-de-manaus/",
+          "source": "Cultura Amazônica",
+          "quote": "feira criativa e gastronomia"
+        },
+        {
+          "date": "2026-12-11",
+          "url": "https://festivalindex.com/pt-br/events/83192-festival-criativa-hub-2026",
+          "source": "FestivalIndex",
+          "quote": "feira criativa e gastronômica"
+        }
+      ]
+    },
+    {
+      "title": "Feira de Natal Mercado de Origem",
+      "topic_key": "feira natal centro",
+      "region": "Manaus",
+      "category": "Comércio",
+      "date": "2026-12-11",
+      "ideas": [
+        "Porta-PIX",
+        "Expositor de bijuterias",
+        "Identificadores de preços"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "A Crítica",
+      "url": "https://www.acritica.com/entretenimento/mercado-de-origem-da-amazonia-recebe-feira-de-natal-2026/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "artesanato, moda, gastronomia e música"
+        },
+        {
+          "date": "2026-12-11",
+          "url": "https://www.acritica.com/entretenimento/mercado-de-origem-da-amazonia-recebe-feira-de-natal-2026/",
+          "source": "A Crítica",
+          "quote": "de 11 a 20 de dezembro"
+        }
+      ]
+    },
+    {
+      "title": "Jogo das Estrelas",
+      "topic_key": "jogo das estrelas",
+      "region": "Manaus",
+      "category": "Esportes",
+      "date": "2026-12-11",
+      "ideas": [
+        "Porta-medalhas de futebol",
+        "Porta-medalhas autorais"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/eventos/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "Jogo das Estrelas"
+        },
+        {
+          "date": "2026-12-11",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "Jogo das Estrelas"
+        }
+      ]
+    },
+    {
+      "title": "Feira Mística de Natal",
+      "topic_key": "feira mistica natal",
+      "region": "Manaus",
+      "category": "Comércio",
+      "date": "2026-12-11",
+      "ideas": [
+        "Bandejas decorativas",
+        "Expositores"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "Cultura Amazônica",
+      "url": "https://culturaamazonica.com.br/2026/12/10/quando-a-criatividade-movimenta-a-cidade-festivais-e-feiras-revelam-a-forca-da-economia-criativa-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-10",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "Feira mística de Natal"
+        },
+        {
+          "date": "2026-12-11",
+          "url": "https://culturaamazonica.com.br/2026/12/10/quando-a-criatividade-movimenta-a-cidade-festivais-e-feiras-revelam-a-forca-da-economia-criativa-em-manaus/",
+          "source": "Cultura Amazônica",
+          "quote": "produtos artesanais"
+        }
+      ]
+    },
+    {
+      "topic_key": "olhai por nos",
+      "title": "Olhai por Nós – fotografia",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-11",
+      "ideas": [
+        "Suportes para fotografias"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "Cultura Amazônica",
+      "url": "https://culturaamazonica.com.br/2026/12/10/agenda-cultural-confira-quatro-exposicoes-para-visitar-neste-fim-de-semana-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://culturaamazonica.com.br/2026/12/10/agenda-cultural-confira-quatro-exposicoes-para-visitar-neste-fim-de-semana-em-manaus/",
+          "source": "Cultura Amazônica",
+          "quote": "Abertura: sexta-feira (11/12)"
+        }
+      ]
+    },
+    {
+      "topic_key": "urucara em exposicao",
+      "title": "Urucará em Exposição",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-11",
+      "ideas": [
+        "Bases para exposição de artesanato"
+      ],
+      "horizon": "médio",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "Cultura Amazônica",
+      "url": "https://culturaamazonica.com.br/2026/12/10/agenda-cultural-confira-quatro-exposicoes-para-visitar-neste-fim-de-semana-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://culturaamazonica.com.br/2026/12/10/agenda-cultural-confira-quatro-exposicoes-para-visitar-neste-fim-de-semana-em-manaus/",
+          "source": "Cultura Amazônica",
+          "quote": "11/12/2026 a 05/03/2027"
+        }
+      ]
+    },
+    {
+      "topic_key": "entre linhas e raizes",
+      "title": "Entre Linhas e Raízes",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-11",
+      "ideas": [
+        "Organizadores de agulhas"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "Cultura Amazônica",
+      "url": "https://culturaamazonica.com.br/2026/12/10/agenda-cultural-confira-quatro-exposicoes-para-visitar-neste-fim-de-semana-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://culturaamazonica.com.br/2026/12/10/agenda-cultural-confira-quatro-exposicoes-para-visitar-neste-fim-de-semana-em-manaus/",
+          "source": "Cultura Amazônica",
+          "quote": "bordado e o tufting"
+        }
+      ]
+    },
+    {
+      "topic_key": "poesias historicas amazonas",
+      "title": "Poesias Históricas do Amazonas",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-11",
+      "ideas": [
+        "Suportes de QR para exposições"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "Cultura Amazônica",
+      "url": "https://culturaamazonica.com.br/2026/12/10/agenda-cultural-confira-quatro-exposicoes-para-visitar-neste-fim-de-semana-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://culturaamazonica.com.br/2026/12/10/agenda-cultural-confira-quatro-exposicoes-para-visitar-neste-fim-de-semana-em-manaus/",
+          "source": "Cultura Amazônica",
+          "quote": "códigos QR"
+        }
+      ]
+    },
+    {
+      "topic_key": "fanfarra em acao",
+      "title": "Som e Movimento – Fanfarra em Ação",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-11",
+      "ideas": [
+        "Identificadores para estojos musicais"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "A Crítica",
+      "url": "https://www.acritica.com/entretenimento/projeto-som-e-movimento-fanfarra-em-acao-celebra-trajetoria-de-educacao-musical-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://www.acritica.com/entretenimento/projeto-som-e-movimento-fanfarra-em-acao-celebra-trajetoria-de-educacao-musical-em-manaus/",
+          "source": "A Crítica",
+          "quote": "dia 11 de dezembro"
+        }
+      ]
+    },
+    {
+      "topic_key": "mostra cinema frances",
+      "title": "Mostra de Cinema Francês",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-11",
+      "ideas": [
+        "Suportes para memorabilia cinematográfica"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "Espaço do Povo",
+      "url": "https://espacodopovo.com.br/agenda/evento/mostra-de-cinema-frances-2026-manaus-manaus-am-2026-12-10/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://espacodopovo.com.br/agenda/evento/mostra-de-cinema-frances-2026-manaus-manaus-am-2026-12-10/",
+          "source": "Espaço do Povo",
+          "quote": "três produções francesas"
+        }
+      ]
+    },
+    {
+      "topic_key": "kpop doramas natal",
+      "title": "Evento natalino K-pop e doramas",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-11",
+      "ideas": [
+        "Suportes para photocards"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento ou atividade pública: hipótese de prospecção local, sem vendas comprovadas.",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/eventos/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://rolecultural.com.br/eventos/",
+          "source": "Rolê Cultural",
+          "quote": "Fãs de K-pop e doramas"
+        }
+      ]
+    },
+    {
+      "topic_key": "gta vi",
+      "title": "Grand Theft Auto VI",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Suportes para controles",
+        "Dioramas urbanos autorais"
+      ],
+      "horizon": "médio",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "Antihype",
+      "url": "https://antihype.com.br/c/games/the-game-awards-2026-todos-os-anuncios-trailers/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://antihype.com.br/c/games/the-game-awards-2026-todos-os-anuncios-trailers/",
+          "source": "Antihype",
+          "quote": "foi o Jogo do Ano"
+        }
+      ]
+    },
+    {
+      "topic_key": "monster hunter wilds ascendance",
+      "title": "Monster Hunter Wilds Ascendance",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Bases universais para miniaturas"
+      ],
+      "horizon": "curto",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "Antihype",
+      "url": "https://antihype.com.br/c/games/the-game-awards-2026-todos-os-anuncios-trailers/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://antihype.com.br/c/games/the-game-awards-2026-todos-os-anuncios-trailers/",
+          "source": "Antihype",
+          "quote": "beta aberto"
+        }
+      ]
+    },
+    {
+      "topic_key": "bioshock memento mori",
+      "title": "BioShock Memento Mori",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Bases decorativas autorais"
+      ],
+      "horizon": "longo",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "VEJA",
+      "url": "https://veja.abril.com.br/tecnologia/confira-os-principais-anuncios-do-the-game-awards-2026/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://veja.abril.com.br/tecnologia/confira-os-principais-anuncios-do-the-game-awards-2026/",
+          "source": "VEJA",
+          "quote": "primeiro teaser"
+        }
+      ]
+    },
+    {
+      "topic_key": "bioshock remake",
+      "title": "BioShock remake",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Expositores de colecionáveis"
+      ],
+      "horizon": "longo",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "VEJA",
+      "url": "https://veja.abril.com.br/tecnologia/confira-os-principais-anuncios-do-the-game-awards-2026/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://veja.abril.com.br/tecnologia/confira-os-principais-anuncios-do-the-game-awards-2026/",
+          "source": "VEJA",
+          "quote": "lançamento previsto para 2028"
+        }
+      ]
+    },
+    {
+      "topic_key": "besiege together",
+      "title": "Besiege Together",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Kits de construção modular autorais"
+      ],
+      "horizon": "médio",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "Conecta Geek",
+      "url": "https://conectageek.com.br/the-game-awards-2026-principais-anuncios/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://conectageek.com.br/the-game-awards-2026-principais-anuncios/",
+          "source": "Conecta Geek",
+          "quote": "Anúncio de Besiege Together"
+        }
+      ]
+    },
+    {
+      "topic_key": "street fighter 6",
+      "title": "Street Fighter 6",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Suportes para controles arcade"
+      ],
+      "horizon": "médio",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "MeuPlayStation",
+      "url": "https://meups.com.br/noticias/todos-os-anuncios-e-trailers-do-the-game-awards-2026/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://meups.com.br/noticias/todos-os-anuncios-e-trailers-do-the-game-awards-2026/",
+          "source": "MeuPlayStation",
+          "quote": "Tifa Lockhart em Street Fighter 6"
+        }
+      ]
+    },
+    {
+      "topic_key": "the witcher 4",
+      "title": "The Witcher 4",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Bandejas de dados de fantasia autoral"
+      ],
+      "horizon": "longo",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "MeuPlayStation",
+      "url": "https://meups.com.br/noticias/todos-os-anuncios-e-trailers-do-the-game-awards-2026/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://meups.com.br/noticias/todos-os-anuncios-e-trailers-do-the-game-awards-2026/",
+          "source": "MeuPlayStation",
+          "quote": "The Witcher 4"
+        }
+      ]
+    },
+    {
+      "topic_key": "kingdom hearts iv",
+      "title": "Kingdom Hearts IV",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Expositores universais"
+      ],
+      "horizon": "longo",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "Repórter Geek",
+      "url": "https://reportergeek.com.br/2026/12/11/the-game-awards-2026-veja-todos-os-anuncios-e-trailers/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://reportergeek.com.br/2026/12/11/the-game-awards-2026-veja-todos-os-anuncios-e-trailers/",
+          "source": "Repórter Geek",
+          "quote": "Kingdom Hearts"
+        }
+      ]
+    },
+    {
+      "topic_key": "persona 6",
+      "title": "Persona 6",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Organizadores de mesa gamer"
+      ],
+      "horizon": "longo",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "Games.gg",
+      "url": "https://games.gg/pt-BR/news/the-game-awards-2026-todos-os-an%C3%BAncios-do-evento/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://games.gg/pt-BR/news/the-game-awards-2026-todos-os-an%C3%BAncios-do-evento/",
+          "source": "Games.gg",
+          "quote": "Persona 6"
+        }
+      ]
+    },
+    {
+      "topic_key": "armored core",
+      "title": "Armored Core",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Bases para modelos robóticos"
+      ],
+      "horizon": "longo",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "Games.gg",
+      "url": "https://games.gg/pt-BR/news/the-game-awards-2026-todos-os-an%C3%BAncios-do-evento/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://games.gg/pt-BR/news/the-game-awards-2026-todos-os-an%C3%BAncios-do-evento/",
+          "source": "Games.gg",
+          "quote": "Armored Core: Prisoner’s Vigil"
+        }
+      ]
+    },
+    {
+      "topic_key": "exodus",
+      "title": "EXODUS",
+      "region": "Brasil",
+      "category": "Jogos",
+      "date": "2026-12-11",
+      "ideas": [
+        "Suportes de headset com design espacial autoral"
+      ],
+      "horizon": "curto",
+      "relevance": "Exposição em notícias de jogos: hipótese de interesse em acessórios universais, sem vendas comprovadas.",
+      "source": "Antihype",
+      "url": "https://antihype.com.br/c/games/the-game-awards-2026-todos-os-anuncios-trailers/",
+      "observations": [
+        {
+          "date": "2026-12-11",
+          "url": "https://antihype.com.br/c/games/the-game-awards-2026-todos-os-anuncios-trailers/",
+          "source": "Antihype",
+          "quote": "A demo de EXODUS saiu"
+        }
+      ]
+    },
+    {
       "topic_key": "organizacao domestica",
       "title": "Tendência de organização residencial",
       "region": "Brasil",
@@ -1011,49 +1576,6 @@
       "search_volume_label": "200+"
     },
     {
-      "topic_key": "feira de criatividade e design",
-      "title": "Feira D",
-      "region": "Manaus",
-      "date": "2026-12-10",
-      "ideas": [
-        "Suportes para plantas em design geométrico",
-        "Organizadores de mesa modulares e personalizados",
-        "Chaveiros de identificação para criativos",
-        "Expositores de acessórios (brincos e anéis)",
-        "Expositores modulares",
-        "porta-PIX",
-        "Organizador de ferramentas têxteis"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://rolecultural.com.br/eventos/",
-      "source": "Rolê Cultural",
-      "category": "Cultura",
-      "horizon": "curto prazo para teste; hipótese qualitativa",
-      "relevance": "Agenda pública (até 13/12); sinal de exposição ou prospecção, não vendas comprovadas.",
-      "observations": [
-        {
-          "date": "2026-12-05",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1pmTXVnQklMMms4NFNNbENJQkNxclRIQmdaUGhXSlhyLUtOaDFPSHdiRHA0SF9XTDlFMHdLT0FaUWptRmNxb0RJdlc2dzl0enRvMDRnYTRqaG9oSlhnLUpwRTVIREdnMk9ZdFY0NEhleExWSzcxQzJ0OHl6QXJUVFpCc2pVSUVCbGNxOEZvT1ZXTTNiaU41MDNta2RZWkNBVTdxOUIyLWk2eUk?oc=5",
-          "source": "news.google.com",
-          "quote": "Feira D contará com mais de 60 criativos ao longo de 11 dias de evento em Manaus"
-        },
-        {
-          "date": "2026-12-08",
-          "url": "https://mercadizar.com/eventos/feira-d-realiza-ultima-edicao-de-2026-com-11-dias-de-programacao-em-manaus/",
-          "source": "Mercadizar",
-          "quote": "mais de 50 marcas brasileiras"
-        },
-        {
-          "date": "2026-12-10",
-          "url": "https://rolecultural.com.br/eventos/",
-          "source": "Rolê Cultural",
-          "quote": "arte têxtil"
-        }
-      ],
-      "description": "Evento de 11 dias em Manaus focado em empreendedorismo, design e cultura, reunindo mais de 60 expositores.",
-      "audience": "Visitantes da feira, criativos locais e compradores de design autoral"
-    },
-    {
       "topic_key": "oficina criativa natal",
       "title": "Oficina Criativa de Natal",
       "region": "Manaus",
@@ -1272,29 +1794,6 @@
       ]
     },
     {
-      "title": "Festival Criativa Hub",
-      "topic_key": "festival criativa hub",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-10",
-      "ideas": [
-        "Expositor modular",
-        "Porta-PIX"
-      ],
-      "horizon": "curto prazo para teste; hipótese qualitativa",
-      "relevance": "Agenda pública (13/12); sinal de exposição ou prospecção, não vendas comprovadas.",
-      "source": "Cultura Amazônica",
-      "url": "https://culturaamazonica.com.br/2026/12/04/arte-que-ocupa-a-cidade-festival-criativa-hub-leva-programacao-cultural-gratuita-ao-centro-de-manaus/",
-      "observations": [
-        {
-          "date": "2026-12-10",
-          "url": "https://culturaamazonica.com.br/2026/12/04/arte-que-ocupa-a-cidade-festival-criativa-hub-leva-programacao-cultural-gratuita-ao-centro-de-manaus/",
-          "source": "Cultura Amazônica",
-          "quote": "feira criativa e gastronomia"
-        }
-      ]
-    },
-    {
       "title": "Vaquejada das Vaquejadas",
       "topic_key": "vaquejada das vaquejadas",
       "region": "Manaus",
@@ -1361,51 +1860,6 @@
       ]
     },
     {
-      "title": "Feira de Natal no Centro",
-      "topic_key": "feira natal centro",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-10",
-      "ideas": [
-        "Porta-PIX",
-        "Expositor de bijuterias"
-      ],
-      "horizon": "curto prazo para teste; hipótese qualitativa",
-      "relevance": "Agenda pública (11–20/12); sinal de exposição ou prospecção, não vendas comprovadas.",
-      "source": "Rolê Cultural",
-      "url": "https://rolecultural.com.br/eventos/",
-      "observations": [
-        {
-          "date": "2026-12-10",
-          "url": "https://rolecultural.com.br/eventos/",
-          "source": "Rolê Cultural",
-          "quote": "artesanato, moda, gastronomia e música"
-        }
-      ]
-    },
-    {
-      "title": "Jogo das Estrelas",
-      "topic_key": "jogo das estrelas",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-10",
-      "ideas": [
-        "Porta-medalhas de futebol"
-      ],
-      "horizon": "curto prazo para teste; hipótese qualitativa",
-      "relevance": "Agenda pública (12/12); sinal de exposição ou prospecção, não vendas comprovadas.",
-      "source": "Rolê Cultural",
-      "url": "https://rolecultural.com.br/eventos/",
-      "observations": [
-        {
-          "date": "2026-12-10",
-          "url": "https://rolecultural.com.br/eventos/",
-          "source": "Rolê Cultural",
-          "quote": "Jogo das Estrelas"
-        }
-      ]
-    },
-    {
       "title": "Quebra-Nozes amazônico",
       "topic_key": "quebra nozes amazonico",
       "region": "Manaus",
@@ -1424,28 +1878,6 @@
           "url": "https://rolecultural.com.br/eventos/",
           "source": "Rolê Cultural",
           "quote": "versão amazônica"
-        }
-      ]
-    },
-    {
-      "title": "Feira Mística de Natal",
-      "topic_key": "feira mistica natal",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-10",
-      "ideas": [
-        "Bandejas decorativas"
-      ],
-      "horizon": "curto prazo para teste; hipótese qualitativa",
-      "relevance": "Agenda pública (12–13/12); sinal de exposição ou prospecção, não vendas comprovadas.",
-      "source": "Rolê Cultural",
-      "url": "https://rolecultural.com.br/eventos/",
-      "observations": [
-        {
-          "date": "2026-12-10",
-          "url": "https://rolecultural.com.br/eventos/",
-          "source": "Rolê Cultural",
-          "quote": "Feira mística de Natal"
         }
       ]
     },
@@ -2936,448 +3368,6 @@
           "quote": "transferido para terça-feira, 8/12"
         }
       ]
-    },
-    {
-      "topic_key": "natal sesc",
-      "title": "Circuitos natalinos Sesc",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-08",
-      "ideas": [
-        "Brindes para comerciantes"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Manaus com Filhos",
-      "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-          "source": "Manaus com Filhos",
-          "quote": "8 a 11 de dezembro"
-        }
-      ]
-    },
-    {
-      "topic_key": "parque jurassico",
-      "title": "Atração de dinossauros",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-08",
-      "ideas": [
-        "Miniaturas autorais de dinossauros"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Manaus com Filhos",
-      "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-          "source": "Manaus com Filhos",
-          "quote": "Parque Jurássico no Amazonas Shopping"
-        }
-      ]
-    },
-    {
-      "topic_key": "oficina pintura 3d",
-      "title": "Oficina de pintura 3D",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-08",
-      "ideas": [
-        "Enfeites sem pintura para oficinas"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Manaus com Filhos",
-      "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-          "source": "Manaus com Filhos",
-          "quote": "Pintura de enfeites natalinos em 3D"
-        }
-      ]
-    },
-    {
-      "topic_key": "magia das luzes",
-      "title": "A Magia das Luzes",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-08",
-      "ideas": [
-        "Lembranças de dança"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Manaus com Filhos",
-      "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-          "source": "Manaus com Filhos",
-          "quote": "11, 12 e 13 de dezembro"
-        }
-      ]
-    },
-    {
-      "topic_key": "baby gym natal",
-      "title": "Oficina Baby Gym",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-08",
-      "ideas": [
-        "Molduras para lembranças familiares"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Manaus com Filhos",
-      "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://blog.manauscomfilhos.com.br/post/agenda-de-dezembro-2026",
-          "source": "Manaus com Filhos",
-          "quote": "impressão da mãozinha da criança"
-        }
-      ]
-    },
-    {
-      "topic_key": "gastrovet",
-      "title": "Imersão Gastrovet",
-      "region": "Manaus",
-      "category": "Eventos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Organizadores de mesa não clínicos"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Sympla",
-      "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.sympla.com.br/eventos/manaus-am/este-fim-de-semana",
-          "source": "Sympla",
-          "quote": "IMERSÃO GASTROVET"
-        }
-      ]
-    },
-    {
-      "topic_key": "festival ginastica uninorte",
-      "title": "Festival de Ginástica Uninorte",
-      "region": "Manaus",
-      "category": "Esportes",
-      "date": "2026-12-08",
-      "ideas": [
-        "Porta-medalhas"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Pystta",
-      "url": "https://www.pystta.com/eventos-em/am/manaus",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.pystta.com/eventos-em/am/manaus",
-          "source": "Pystta",
-          "quote": "2º FESTIVAL DE GINÁSTICA UNINORTE"
-        }
-      ]
-    },
-    {
-      "topic_key": "meia maratona fogo",
-      "title": "Meia Maratona do Fogo",
-      "region": "Manaus",
-      "category": "Esportes",
-      "date": "2026-12-08",
-      "ideas": [
-        "Expositores de medalhas"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Pystta",
-      "url": "https://www.pystta.com/eventos-em/am/manaus",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.pystta.com/eventos-em/am/manaus",
-          "source": "Pystta",
-          "quote": "MEIA MARATONA DO FOGO - 2026"
-        }
-      ]
-    },
-    {
-      "topic_key": "corrida crea",
-      "title": "Corrida CREA-AM",
-      "region": "Manaus",
-      "category": "Esportes",
-      "date": "2026-12-08",
-      "ideas": [
-        "Porta-medalhas personalizados"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Pystta",
-      "url": "https://www.pystta.com/eventos-em/am/manaus",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.pystta.com/eventos-em/am/manaus",
-          "source": "Pystta",
-          "quote": "3ª CORRIDA DO CREA-AM 2026"
-        }
-      ]
-    },
-    {
-      "topic_key": "botvinnik chess",
-      "title": "BOT.VINNIK Chess Masters Academy",
-      "region": "Brasil",
-      "category": "Jogos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Peças de xadrez autorais"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Indústria de Jogos",
-      "url": "https://www.industriadejogos.com/calendar/",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.industriadejogos.com/calendar/",
-          "source": "Indústria de Jogos",
-          "quote": "BOT.VINNIK Chess Masters Academy"
-        }
-      ]
-    },
-    {
-      "topic_key": "hidden streets",
-      "title": "Hidden Streets",
-      "region": "Brasil",
-      "category": "Jogos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Dioramas urbanos autorais"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Indústria de Jogos",
-      "url": "https://www.industriadejogos.com/calendar/",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.industriadejogos.com/calendar/",
-          "source": "Indústria de Jogos",
-          "quote": "Hidden Streets"
-        }
-      ]
-    },
-    {
-      "topic_key": "the game awards",
-      "title": "The Game Awards 2026",
-      "region": "Brasil",
-      "category": "Jogos",
-      "date": "2026-12-08",
-      "ideas": [
-        "Suportes universais para controles"
-      ],
-      "horizon": "curto prazo — hipótese",
-      "relevance": "Evento ou lançamento anunciado; oportunidade de teste, sem vendas comprovadas.",
-      "source": "Indústria de Jogos",
-      "url": "https://www.industriadejogos.com/calendar/",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://www.industriadejogos.com/calendar/",
-          "source": "Indústria de Jogos",
-          "quote": "The Game Awards 2026"
-        }
-      ]
-    },
-    {
-      "topic_key": "estetica glacial",
-      "title": "Vibe Glacial",
-      "region": "Brasil",
-      "date": "2026-12-08",
-      "ideas": [
-        "Porta-copos modulares em degradê azul",
-        "Vasos de mesa com textura de gelo",
-        "Organizadores de cosméticos em azul translúcido",
-        "Suportes para taças com design geométrico angular",
-        "Porta-copos modulares em filamento azul translúcido",
-        "Vaso geométrico para arranjos artificiais com textura de gelo",
-        "Suporte para pincéis de maquiagem minimalista",
-        "Organizadores de mesa modulares em tons de azul glacial"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://exame.com/pop/21-tendencias-que-devem-orientar-a-cultura-e-os-estilos-em-2026-segundo-o-pinterest",
-      "source": "exame.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por itens de decoração e organização que seguem paletas de cores específicas da estação.",
-      "observations": [
-        {
-          "date": "2026-12-06",
-          "url": "https://exame.com/pop/21-tendencias-que-devem-orientar-a-cultura-e-os-estilos-em-2026-segundo-o-pinterest",
-          "source": "exame.com",
-          "quote": "Tons claríssimos de azul, maquiagem com referência ao frio extremo e drinks igualmente azuis têm crescimentos de buscas que vão de 35% a 150%."
-        },
-        {
-          "date": "2026-12-08",
-          "url": "https://exame.com/pop/21-tendencias-que-devem-orientar-a-cultura-e-os-estilos-em-2026-segundo-o-pinterest",
-          "source": "exame.com",
-          "quote": "Tons claríssimos de azul, maquiagem com referência ao frio extremo e drinks igualmente azuis têm crescimentos de buscas que vão de 35% a 150%."
-        }
-      ],
-      "description": "Uma tendência estética focada em tons claros de azul, frescor e visual gélido, impulsionada pelo interesse em experiências sensoriais e visuais.",
-      "audience": "Geração Z e Millennials"
-    },
-    {
-      "topic_key": "fiscalizacao de transito em manaus",
-      "title": "Novos radares de fiscalização eletrônica em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-08",
-      "ideas": [
-        "Suporte para GPS e smartphone para painel de veículos",
-        "Organizador de moedas para console central",
-        "Gancho organizador para encosto de cabeça",
-        "Suporte de óculos escuros para quebra-sol"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQa2gzXzk2T2hISnVZYmoySmV1UE9RSWxEZEtXdkVsSWk0WXN3VUlqQ3lBWUg0bXVrR3d2cEpRdVRCWkw2UDdiT09aNVRDWkRTMWVwdFg5aUZ4cldid0lIaEs2X3ZueEpWLXZZTWZBQ2dUSkF1d21DRkNCZWFNNk80TGtZalhqVGF6M2V5bzZJcFR4Q2tIa09senlpZTExNFBXajNoOTFMT29JVjNJaXdlcDEtX28tNzFjM2x1Z1N3bjVKRzBUUnlTWnlFbURIa2ZVc0xLbS1QSFNDZmtYdmVYYzJndkdRQkktQmZUMHR3b0NtVzZadUJ2NUFfV1NoQWtodGJDUkNZUlpOcS1kU0UtVkZvUm1ZRXJFMUdz0gGqAkFVX3lxTE81QnNmbmU5RFdpejl6RWJjOE5JU1ZnTjBobVFzVE5XZ2p0RGlGYjBoNHZHOFpxWVVWa2RBQW9lX0lHUjVlZ0ZMdm5SQVpDcTlWeDVtUVFzTzFLT1FuaTZ5Ni11NGRENjFwLWItcTdtb0JvMTBJczJtcVE4TktZN0EwNDVFT1Y3WFNPMDVxckxKbGhPdVNCU2lLQzZwRjMtdktPU3FhVUVudTJVNTN2dUZjOU1DRG1ZaC1ZRUR2bjQtcTNpLUxtVjZkb1lzM0F1eERHbVVVc2NtcGw3R1JXZDdjRGJOTWNaRE01VW54aEZXWHdoUEczTkppSUhxc2NCci1LT240dzRzU3BNLUNxWTBqa1AxWUZNNG5XQjdNMzU1bzZYX1ZNT19JWFE?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Aumenta a demanda por acessórios de interior que auxiliam na condução segura e organizada.",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQa2gzXzk2T2hISnVZYmoySmV1UE9RSWxEZEtXdkVsSWk0WXN3VUlqQ3lBWUg0bXVrR3d2cEpRdVRCWkw2UDdiT09aNVRDWkRTMWVwdFg5aUZ4cldid0lIaEs2X3ZueEpWLXZZTWZBQ2dUSkF1d21DRkNCZWFNNk80TGtZalhqVGF6M2V5bzZJcFR4Q2tIa09senlpZTExNFBXajNoOTFMT29JVjNJaXdlcDEtX28tNzFjM2x1Z1N3bjVKRzBUUnlTWnlFbURIa2ZVc0xLbS1QSFNDZmtYdmVYYzJndkdRQkktQmZUMHR3b0NtVzZadUJ2NUFfV1NoQWtodGJDUkNZUlpOcS1kU0UtVkZvUm1ZRXJFMUdz0gGqAkFVX3lxTE81QnNmbmU5RFdpejl6RWJjOE5JU1ZnTjBobVFzVE5XZ2p0RGlGYjBoNHZHOFpxWVVWa2RBQW9lX0lHUjVlZ0ZMdm5SQVpDcTlWeDVtUVFzTzFLT1FuaTZ5Ni11NGRENjFwLWItcTdtb0JvMTBJczJtcVE4TktZN0EwNDVFT1Y3WFNPMDVxckxKbGhPdVNCU2lLQzZwRjMtdktPU3FhVUVudTJVNTN2dUZjOU1DRG1ZaC1ZRUR2bjQtcTNpLUxtVjZkb1lzM0F1eERHbVVVc2NtcGw3R1JXZDdjRGJOTWNaRE01VW54aEZXWHdoUEczTkppSUhxc2NCci1LT240dzRzU3BNLUNxWTBqa1AxWUZNNG5XQjdNMzU1bzZYX1ZNT19JWFE?oc=5",
-          "source": "news.google.com",
-          "quote": "Novos equipamentos de fiscalização eletrônica começam a funcionar nesta terça-feira em Manaus; veja ruas monitoradas"
-        }
-      ],
-      "description": "O início da operação de novos radares de trânsito na capital amazonense aumenta a necessidade de organização interna nos veículos para evitar distrações.",
-      "audience": "Motoristas residentes em Manaus"
-    },
-    {
-      "topic_key": "previsao do tempo em manaus",
-      "title": "Clima de instabilidade em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-08",
-      "ideas": [
-        "Capa protetora para guarda-chuva dobrável",
-        "Suporte de parede para capas de chuva",
-        "Organizador de calçados para entrada de casa (para dias úmidos)",
-        "Suporte para secagem de itens de uso diário"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGZ4bmxtcThVc1lkTFJkQ3BQa1ZjLVNkczNOUElDa0NGVUczY2tUNFhuNFVUQkxPX2dzR190MFM3NXkxUlBwOE84N3k2ZGYwRm93cngwRTBVWEdubnE4LUg0cWVFSXRqZXFQenlnNUNSVVRXcXROaGwyVW1OVnpnalJlenR1WFJnajlrVXhHOVEwNU5HMWxNTEJIOUc0SWQydHZfVG1CVG5SYTRJeHRvV0E4T0hTdzJIVGJpUS03cldxbUtSSEVVdTNCT2xyLU1oeWU2VC1yQ1N5NTZ1?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Utilidade prática elevada para itens de organização e proteção contra umidade.",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaGZ4bmxtcThVc1lkTFJkQ3BQa1ZjLVNkczNOUElDa0NGVUczY2tUNFhuNFVUQkxPX2dzR190MFM3NXkxUlBwOE84N3k2ZGYwRm93cngwRTBVWEdubnE4LUg0cWVFSXRqZXFQenlnNUNSVVRXcXROaGwyVW1OVnpnalJlenR1WFJnajlrVXhHOVEwNU5HMWxNTEJIOUc0SWQydHZfVG1CVG5SYTRJeHRvV0E4T0hTdzJIVGJpUS03cldxbUtSSEVVdTNCT2xyLU1oeWU2VC1yQ1N5NTZ1?oc=5",
-          "source": "news.google.com",
-          "quote": "Entre sol forte e trovoadas da tarde, Manaus tem terça com 85% de chance de chuva e máxima de 32°C"
-        }
-      ],
-      "description": "A ocorrência frequente de chuvas rápidas e intensas na capital amazonense impõe desafios práticos no cotidiano urbano.",
-      "audience": "Moradores de Manaus"
-    },
-    {
-      "topic_key": "prevencao ao cancer de pele",
-      "title": "Campanha Dezembro Laranja",
-      "region": "Brasil",
-      "date": "2026-12-08",
-      "ideas": [
-        "Suporte de mesa para frasco de protetor solar",
-        "Adaptador para fixar protetor solar em espelho ou armário",
-        "Estojo rígido para armazenamento de óculos de sol",
-        "Suporte para acessórios de proteção (chapéus)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXI4QVJvNnZhZ05LYWU0RVZzTXNkbmdpYVh6bG9oMnNodlh5Ul91ZElFYzZyYk4wLWNkMS1sVDVDT0Y4ajBHU0lQLWwwYVJPU1pXMU5qb2V5MU9fM2NVc2pPVUdvTHFXdnZVMDdpZGZLeW1FX2xGS2NGWmZuQzRDQUxtQnRrYWpWZi1xb1d1T0FPWmRrR3ktT0toWkN4V3lkUnp5ckhWRC1lZTdnSEVqeXlnYUFJd1BEYkE?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "Cria oportunidade para organizar e proteger itens de cuidado pessoal.",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPMXI4QVJvNnZhZ05LYWU0RVZzTXNkbmdpYVh6bG9oMnNodlh5Ul91ZElFYzZyYk4wLWNkMS1sVDVDT0Y4ajBHU0lQLWwwYVJPU1pXMU5qb2V5MU9fM2NVc2pPVUdvTHFXdnZVMDdpZGZLeW1FX2xGS2NGWmZuQzRDQUxtQnRrYWpWZi1xb1d1T0FPWmRrR3ktT0toWkN4V3lkUnp5ckhWRC1lZTdnSEVqeXlnYUFJd1BEYkE?oc=5",
-          "source": "news.google.com",
-          "quote": "Dezembro Laranja: ICS incentiva a proteção solar e alerta para os sinais do câncer de pele"
-        }
-      ],
-      "description": "Campanha nacional de conscientização sobre os perigos da exposição solar excessiva.",
-      "audience": "Público geral preocupado com saúde e bem-estar"
-    },
-    {
-      "topic_key": "educacao financeira e tributaria",
-      "title": "Desconto no IPTU através de notas fiscais",
-      "region": "Manaus",
-      "date": "2026-12-08",
-      "ideas": [
-        "Pasta organizadora de documentos para CPF e notas",
-        "Caixa organizadora para arquivos domésticos",
-        "Suporte de cartões para carteiras físicas",
-        "Divisor de gaveta para papéis e comprovantes"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSlE2Y0JkaFlDRTc2U2k2a0lpQ3lVSURiSjA2VmFCRGNrbTQwVXlQb19aSzFCVXVzY1dmY3pYT1MtaVRjeS1EUDdCYjhDWmJCa2loUzYxcVl1aFJCZGJFNGo4dHJSU0R5N2JVcXlyZlYwc1Q4U0ZFVEhFTEVVTkc3UzhEQlhKRmpvZmtpSmcwSVVTNEZiR0xaWG1pV2h5a3VlcnM0T0lsS0JJOWR1WXJnY3M3R3FwUjRWeDlQUlJFNmVRYXVDbmFsM2dTcVU5ZjZXbVpWYXdQcEQ1dFpoNlliNFJ0Sk5NOC0tbU11dHJpV2hDQTdRS3VKQzNHeHkxRFXSAY4CQVVfeXFMTmhGM0Q3U2hneTBmSV9VaTRwVFo3U1l0WHNlanRwYXdZS2xSZld3QlcwY294N0dLUEUxa3pjNVhuR0N5bTh3OUlFb0ZYV2x0Z19JNEp2STZ3TmlwazFxcFR2cXpUdmN0VHdFc3RnTFlQTlQyVlpaRWN3cWt0aUUwa2hhTGtVRzN0RzFfNVhGUHRnUzBSRXowOThrM0tCMDdhYlJ4U1R3V0Z1VWo2amF1TkRuQ1NCNmxSN0ZvRlRKSTZoNHRPTTBLQ1RBb0VoWFgySmVZM3JlbW1wWlY1RVhOQ1ZWc3NPX25rU2RnMGxUZjlDVmZaVF9TSTRPVURIU1dqY01PUndqdkN5bzNOVXln?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "A necessidade de manter registros financeiros organizados para obter benefícios fiscais gera demanda por organização.",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNSlE2Y0JkaFlDRTc2U2k2a0lpQ3lVSURiSjA2VmFCRGNrbTQwVXlQb19aSzFCVXVzY1dmY3pYT1MtaVRjeS1EUDdCYjhDWmJCa2loUzYxcVl1aFJCZGJFNGo4dHJSU0R5N2JVcXlyZlYwc1Q4U0ZFVEhFTEVVTkc3UzhEQlhKRmpvZmtpSmcwSVVTNEZiR0xaWG1pV2h5a3VlcnM0T0lsS0JJOWR1WXJnY3M3R3FwUjRWeDlQUlJFNmVRYXVDbmFsM2dTcVU5ZjZXbVpWYXdQcEQ1dFpoNlliNFJ0Sk5NOC0tbU11dHJpV2hDQTdRS3VKQzNHeHkxRFXSAY4CQVVfeXFMTmhGM0Q3U2hneTBmSV9VaTRwVFo3U1l0WHNlanRwYXdZS2xSZld3QlcwY294N0dLUEUxa3pjNVhuR0N5bTh3OUlFb0ZYV2x0Z19JNEp2STZ3TmlwazFxcFR2cXpUdmN0VHdFc3RnTFlQTlQyVlpaRWN3cWt0aUUwa2hhTGtVRzN0RzFfNVhGUHRnUzBSRXowOThrM0tCMDdhYlJ4U1R3V0Z1VWo2amF1TkRuQ1NCNmxSN0ZvRlRKSTZoNHRPTTBLQ1RBb0VoWFgySmVZM3JlbW1wWlY1RVhOQ1ZWc3NPX25rU2RnMGxUZjlDVmZaVF9TSTRPVURIU1dqY01PUndqdkN5bzNOVXln?oc=5",
-          "source": "news.google.com",
-          "quote": "Tem CPF nas notas fiscais? Veja como conseguir até 50% de desconto no IPTU 2027 em Manaus"
-        }
-      ],
-      "description": "O incentivo fiscal motiva moradores de Manaus a acumular e organizar notas fiscais com CPF.",
-      "audience": "Contribuintes de Manaus"
-    },
-    {
-      "topic_key": "sazonalidade natalina impressao 3d",
-      "title": "Presentes de Natal 3D",
-      "region": "Brasil",
-      "date": "2026-12-08",
-      "ideas": [
-        "Enfeites de árvore personalizados",
-        "Suportes temáticos para eletrônicos",
-        "Organizadores de mesa modulares",
-        "Chaveiros festivos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWhuUHhfLVRUYzI0ZGtySTIxVE1MRllXRi1SVmNqOGJsZlY1X3p2OGdlM0l0UlBrc0Z4aERhOUk3a2RUR1VhamZMNWR6YzRIbkQtT3NUT0Y2bFJmQ21US2d6SF9XbG9TVjZrRTZXT2xsc0lkWWN5VEUtV1dBbkxvdFcyaWZacU5CLUE2S09zQ2M?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por presentes customizados no final do ano em marketplaces e feiras locais.",
-      "observations": [
-        {
-          "date": "2026-12-08",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUWhuUHhfLVRUYzI0ZGtySTIxVE1MRllXRi1SVmNqOGJsZlY1X3p2OGdlM0l0UlBrc0Z4aERhOUk3a2RUR1VhamZMNWR6YzRIbkQtT3NUT0Y2bFJmQ21US2d6SF9XbG9TVjZrRTZXT2xsc0lkWWN5VEUtV1dBbkxvdFcyaWZacU5CLUE2S09zQ2M?oc=5",
-          "source": "news.google.com",
-          "quote": "Presentes de Natal para imprimir em 3D: do original ao útil em 2026"
-        }
-      ],
-      "description": "A busca por presentes de Natal personalizados fabricados via impressão 3D ganha relevância como alternativa de consumo criativo.",
-      "audience": "Consumidores finais que buscam presentes únicos e úteis."
     }
   ],
   "coverage": {
