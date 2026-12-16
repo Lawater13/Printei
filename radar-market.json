@@ -1050,6 +1050,655 @@
   ],
   "opportunities": [
     {
+      "topic_key": "eventos geek cosplay e musica",
+      "title": "Natal Zona Geek",
+      "region": "Manaus",
+      "date": "2026-12-16",
+      "ideas": [
+        "Acessórios para cosplay (tiaras, broches, emblemas)",
+        "Stands de exibição para action figures de artistas de K-pop",
+        "Marcadores de página com temática de animes",
+        "Porta-PIX para feirantes"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+      "source": "Rolê Cultural",
+      "category": "Cultura",
+      "horizon": "curto",
+      "relevance": "Evento 16–20/12; prospecção, não vendas",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHVDY09ieTdFclNGLXdTQktaYlZtX01XUnp4MEdVRjZ3d0lTdFJldmdDSXVlMEFiX0QySHpNbVdXbFBjbmtaUHpCak9KZUF2dkNRUkdjVXFSTmwtRE13Uk9KX2ttblFVR3czZHl4cmJYZGw2QlltQlM4RzhHaS1EbWR6dXNoNW53QW9CdXZDLVpYS3p2YnRKcV9KWlpEYjJsbVJnWG1WQ1VkRUUwY2FXTlhnV0VPYTZTM1BV?oc=5",
+          "source": "news.google.com",
+          "quote": "Em dezembro, Manaus recebe evento geek gratuito com concursos de cosplay e shows de K-pop"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "feirinha aberta das 10h às 21h"
+        }
+      ],
+      "description": "Evento multitemático de cultura asiática e geek realizado em dezembro em Manaus.",
+      "audience": "Comunidade cosplay, fãs de K-pop e cultura asiática"
+    },
+    {
+      "title": "JJ Plaza",
+      "topic_key": "jj-plaza",
+      "region": "Manaus",
+      "category": "Games",
+      "date": "2026-12-16",
+      "ideas": [
+        "Suporte para controles",
+        "Suporte universal de controle",
+        "Suporte de controle"
+      ],
+      "horizon": "curto",
+      "relevance": "Agenda consultada hoje",
+      "source": "Comitê Ultra Nerd",
+      "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+      "observations": [
+        {
+          "date": "2026-12-13",
+          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+          "source": "Comitê Ultra Nerd",
+          "quote": "Evento JJ Plaza"
+        },
+        {
+          "date": "2026-12-14",
+          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+          "source": "Comitê Ultra Nerd",
+          "quote": "Evento JJ Plaza"
+        },
+        {
+          "date": "2026-12-15",
+          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+          "source": "Comitê Ultra Nerd",
+          "quote": "Evento JJ Plaza"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+          "source": "Comitê Ultra Nerd",
+          "quote": "18/12 a 19/12"
+        }
+      ]
+    },
+    {
+      "title": "Old Geek 2026",
+      "topic_key": "old-geek",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-16",
+      "ideas": [
+        "Expositor de colecionáveis",
+        "Bases modulares para colecionáveis",
+        "Base para colecionáveis",
+        "Base modular para colecionáveis"
+      ],
+      "horizon": "curto",
+      "relevance": "Agenda 28/12",
+      "source": "Comitê Ultra Nerd",
+      "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+      "observations": [
+        {
+          "date": "2026-12-13",
+          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+          "source": "Comitê Ultra Nerd",
+          "quote": "Evento Old Geek 2026"
+        },
+        {
+          "date": "2026-12-14",
+          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+          "source": "Comitê Ultra Nerd",
+          "quote": "Evento Old Geek 2026"
+        },
+        {
+          "date": "2026-12-15",
+          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+          "source": "Comitê Ultra Nerd",
+          "quote": "Evento Old Geek 2026"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+          "source": "Comitê Ultra Nerd",
+          "quote": "Evento Old Geek 2026"
+        }
+      ]
+    },
+    {
+      "title": "Leitores eletrônicos",
+      "topic_key": "kindle",
+      "region": "Brasil",
+      "category": "Tecnologia",
+      "date": "2026-12-16",
+      "ideas": [
+        "Suporte de leitor digital",
+        "Suporte universal de leitor",
+        "Suporte ajustável de leitura"
+      ],
+      "horizon": "sazonal",
+      "relevance": "Intenção de compra, não vendas",
+      "source": "Globo/Pinion",
+      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+      "observations": [
+        {
+          "date": "2026-12-13",
+          "url": "https://blog.google/intl/pt-br/do-minecraft-ao-crocs-do-relampago-mcqueen-os-produtos-mais-buscados-de-2026/",
+          "source": "Google Brasil",
+          "quote": "Kindle"
+        },
+        {
+          "date": "2026-12-14",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "38% Leitores eletrônicos"
+        },
+        {
+          "date": "2026-12-15",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Leitores eletrônicos"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Leitores eletrônicos"
+        }
+      ]
+    },
+    {
+      "topic_key": "festa-fas-jao",
+      "title": "Festa de fãs do Jão",
+      "region": "Manaus",
+      "ideas": [
+        "Expositor de pulseiras"
+      ],
+      "observations": [
+        {
+          "date": "2026-12-14",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+          "source": "Vamos Eventos",
+          "quote": "Superfesta De Fãs Do Jão"
+        },
+        {
+          "date": "2026-12-15",
+          "url": "https://www.ohype.com.br/manaus?quando=semana",
+          "source": "O Hype",
+          "quote": "Superfesta de Fãs do Jão"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+          "source": "Vamos Eventos",
+          "quote": "Superfesta De Fãs Do Jão"
+        }
+      ],
+      "date": "2026-12-16",
+      "category": "Música",
+      "source": "Vamos Eventos",
+      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+      "horizon": "curto",
+      "relevance": "Agenda 18/12"
+    },
+    {
+      "topic_key": "artigos-esportivos-natal",
+      "title": "Artigos esportivos",
+      "region": "Brasil",
+      "ideas": [
+        "Porta-medalhas",
+        "Porta-medalhas modular"
+      ],
+      "observations": [
+        {
+          "date": "2026-12-14",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "44% Artigos esportivos"
+        },
+        {
+          "date": "2026-12-15",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Artigos esportivos"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Artigos esportivos"
+        }
+      ],
+      "date": "2026-12-16",
+      "category": "Esportes",
+      "source": "Globo/Pinion",
+      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+      "horizon": "sazonal",
+      "relevance": "Intenção de compra, não vendas"
+    },
+    {
+      "topic_key": "k-pop-natal-geek",
+      "region": "Manaus",
+      "title": "K-pop no Natal Geek",
+      "category": "Música",
+      "date": "2026-12-16",
+      "ideas": [
+        "Expositor de photocards"
+      ],
+      "horizon": "curto",
+      "relevance": "Programação 19/12",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "Random Play Dance"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "apresentações solo de K-pop"
+        }
+      ]
+    },
+    {
+      "topic_key": "cosplay-natal-geek",
+      "region": "Manaus",
+      "title": "Cosplay no Natal Geek",
+      "category": "Cultura",
+      "date": "2026-12-16",
+      "ideas": [
+        "Base para acessórios",
+        "Base universal para acessórios"
+      ],
+      "horizon": "curto",
+      "relevance": "Programação 19/12",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "concurso de cosplay"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "concurso livre"
+        }
+      ]
+    },
+    {
+      "topic_key": "just-dance",
+      "region": "Manaus",
+      "title": "Just Dance",
+      "category": "Games",
+      "date": "2026-12-16",
+      "ideas": [
+        "Troféu autoral"
+      ],
+      "horizon": "curto",
+      "relevance": "Programação 20/12",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "torneio de Just Dance"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "torneio das 15h às 16h"
+        }
+      ]
+    },
+    {
+      "topic_key": "dublagem-natal",
+      "region": "Manaus",
+      "title": "Dublagem natalina",
+      "category": "Cultura",
+      "date": "2026-12-16",
+      "ideas": [
+        "Suporte de microfone de mesa",
+        "Organizador de cabos"
+      ],
+      "horizon": "curto",
+      "relevance": "Programação 19/12",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "batalha de dublagem"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "batalha de dublagem natalina"
+        }
+      ]
+    },
+    {
+      "topic_key": "karaoke-geek",
+      "region": "Manaus",
+      "title": "Karaokê Geek",
+      "category": "Música",
+      "date": "2026-12-16",
+      "ideas": [
+        "Organizador de cabos de áudio",
+        "Suporte de mesa para microfone"
+      ],
+      "horizon": "curto",
+      "relevance": "Programação 20/12",
+      "source": "Rolê Cultural",
+      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "concurso de karaokê natalino"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "concurso de karaokê natalino"
+        }
+      ]
+    },
+    {
+      "topic_key": "smartphones-natal",
+      "region": "Brasil",
+      "title": "Smartphones",
+      "category": "Tecnologia",
+      "date": "2026-12-16",
+      "ideas": [
+        "Suporte universal de celular",
+        "Base universal de celular"
+      ],
+      "horizon": "sazonal",
+      "relevance": "Intenção de compra, não vendas",
+      "source": "Globo/Pinion",
+      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+      "observations": [
+        {
+          "date": "2026-12-15",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Smartphones"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Smartphones"
+        }
+      ]
+    },
+    {
+      "title": "Artigos para casa",
+      "topic_key": "presentes-casa",
+      "region": "Brasil",
+      "category": "Consumo",
+      "date": "2026-12-16",
+      "ideas": [
+        "Organizadores modulares",
+        "Organizador modular"
+      ],
+      "horizon": "sazonal",
+      "relevance": "Intenção de compra, não vendas",
+      "source": "Globo/Pinion",
+      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+      "observations": [
+        {
+          "date": "2026-12-13",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Artigos para casa"
+        },
+        {
+          "date": "2026-12-14",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "58% Artigos para casa"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Artigos para casa"
+        }
+      ]
+    },
+    {
+      "topic_key": "noite-retro",
+      "title": "Noite Retrô",
+      "region": "Manaus",
+      "ideas": [
+        "Organizador de fitas e discos",
+        "Organizador de discos"
+      ],
+      "observations": [
+        {
+          "date": "2026-12-14",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+          "source": "Vamos Eventos",
+          "quote": "Noite Retrô"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+          "source": "Vamos Eventos",
+          "quote": "Noite Retrô"
+        }
+      ],
+      "date": "2026-12-16",
+      "category": "Música",
+      "source": "Vamos Eventos",
+      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+      "horizon": "curto",
+      "relevance": "Agenda 18/12"
+    },
+    {
+      "topic_key": "brinquedos-natal",
+      "title": "Brinquedos no Natal",
+      "region": "Brasil",
+      "ideas": [
+        "Quebra-cabeças autorais para idade adequada",
+        "Quebra-cabeça decorativo autoral"
+      ],
+      "observations": [
+        {
+          "date": "2026-12-14",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "66% Brinquedos"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Brinquedos"
+        }
+      ],
+      "date": "2026-12-16",
+      "category": "Consumo",
+      "source": "Globo/Pinion",
+      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+      "horizon": "sazonal",
+      "relevance": "Intenção de compra, não vendas"
+    },
+    {
+      "topic_key": "retrospectiva-roger",
+      "title": "Retrospectiva 2026",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-16",
+      "ideas": [
+        "Brindes de mesa personalizados"
+      ],
+      "horizon": "curto",
+      "relevance": "Agenda 16/12",
+      "source": "Vamos Eventos",
+      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+          "source": "Vamos Eventos",
+          "quote": "Retrospectiva 2026 Com Roger Siqueira"
+        }
+      ]
+    },
+    {
+      "topic_key": "natal-e-todo-dia",
+      "title": "Natal É Todo Dia",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-16",
+      "ideas": [
+        "Enfeites autorais"
+      ],
+      "horizon": "curto",
+      "relevance": "Agenda 17/12",
+      "source": "Vamos Eventos",
+      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
+          "source": "Vamos Eventos",
+          "quote": "Natal É Todo Dia"
+        }
+      ]
+    },
+    {
+      "topic_key": "vingadores-destino",
+      "title": "Vingadores",
+      "region": "Brasil",
+      "category": "Cinema",
+      "date": "2026-12-16",
+      "ideas": [
+        "Bases universais para figuras"
+      ],
+      "horizon": "experimental",
+      "relevance": "Assunto no X segundo agregador; sem vendas",
+      "source": "Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+          "source": "Nosso Clã",
+          "quote": "vingadores"
+        }
+      ]
+    },
+    {
+      "topic_key": "gatos-brasil",
+      "title": "Gatos Brasil",
+      "region": "Brasil",
+      "category": "Pets",
+      "date": "2026-12-16",
+      "ideas": [
+        "Organizador de acessórios pet"
+      ],
+      "horizon": "experimental",
+      "relevance": "Hashtag destacada por agregador",
+      "source": "Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+          "source": "Nosso Clã",
+          "quote": "#gatosbrasil"
+        }
+      ]
+    },
+    {
+      "topic_key": "desenhos-infantis-natal",
+      "title": "Decoração a partir de desenhos infantis",
+      "region": "Brasil",
+      "category": "Personalização",
+      "date": "2026-12-16",
+      "ideas": [
+        "Enfeites a partir de desenhos autorizados"
+      ],
+      "horizon": "experimental",
+      "relevance": "Relato secundário de viralização",
+      "source": "Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+          "source": "Nosso Clã",
+          "quote": "decoração feita com desenhos de crianças"
+        }
+      ]
+    },
+    {
+      "topic_key": "retrospectiva-social",
+      "title": "Retrospectiva anual",
+      "region": "Brasil",
+      "category": "Redes sociais",
+      "date": "2026-12-16",
+      "ideas": [
+        "Vídeo de evolução de protótipos"
+      ],
+      "horizon": "experimental",
+      "relevance": "Formato social; não demanda de produto",
+      "source": "Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+          "source": "Nosso Clã",
+          "quote": "Acho que não fiz muita coisa este ano"
+        }
+      ]
+    },
+    {
+      "topic_key": "computadores-natal",
+      "title": "Computadores",
+      "region": "Brasil",
+      "category": "Hardware",
+      "date": "2026-12-16",
+      "ideas": [
+        "Organizador de cabos de mesa"
+      ],
+      "horizon": "sazonal",
+      "relevance": "Intenção de compra, não vendas",
+      "source": "Globo/Pinion",
+      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
+          "source": "Globo/Pinion",
+          "quote": "Computadores"
+        }
+      ]
+    },
+    {
       "topic_key": "feiras de artesanato e economia criativa",
       "title": "Feira de Natal 2026",
       "region": "Brasil",
@@ -1260,33 +1909,6 @@
       ],
       "description": "Exposição cultural de presépios em Manaus, resgatando tradições natalinas.",
       "audience": "Público religioso, colecionadores e famílias"
-    },
-    {
-      "topic_key": "eventos geek cosplay e musica",
-      "title": "Evento Geek em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-16",
-      "ideas": [
-        "Acessórios para cosplay (tiaras, broches, emblemas)",
-        "Stands de exibição para action figures de artistas de K-pop",
-        "Marcadores de página com temática de animes"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHVDY09ieTdFclNGLXdTQktaYlZtX01XUnp4MEdVRjZ3d0lTdFJldmdDSXVlMEFiX0QySHpNbVdXbFBjbmtaUHpCak9KZUF2dkNRUkdjVXFSTmwtRE13Uk9KX2ttblFVR3czZHl4cmJYZGw2QlltQlM4RzhHaS1EbWR6dXNoNW53QW9CdXZDLVpYS3p2YnRKcV9KWlpEYjJsbVJnWG1WQ1VkRUUwY2FXTlhnV0VPYTZTM1BV?oc=5",
-      "source": "news.google.com",
-      "category": "Games",
-      "horizon": "sazonal",
-      "relevance": "Forte apelo para a venda de acessórios de vestimenta e itens de colecionismo de baixo custo.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHVDY09ieTdFclNGLXdTQktaYlZtX01XUnp4MEdVRjZ3d0lTdFJldmdDSXVlMEFiX0QySHpNbVdXbFBjbmtaUHpCak9KZUF2dkNRUkdjVXFSTmwtRE13Uk9KX2ttblFVR3czZHl4cmJYZGw2QlltQlM4RzhHaS1EbWR6dXNoNW53QW9CdXZDLVpYS3p2YnRKcV9KWlpEYjJsbVJnWG1WQ1VkRUUwY2FXTlhnV0VPYTZTM1BV?oc=5",
-          "source": "news.google.com",
-          "quote": "Em dezembro, Manaus recebe evento geek gratuito com concursos de cosplay e shows de K-pop"
-        }
-      ],
-      "description": "Evento multitemático de cultura asiática e geek realizado em dezembro em Manaus.",
-      "audience": "Comunidade cosplay, fãs de K-pop e cultura asiática"
     },
     {
       "topic_key": "eventos geek",
@@ -1621,169 +2243,6 @@
       ]
     },
     {
-      "title": "JJ Plaza",
-      "topic_key": "jj-plaza",
-      "region": "Manaus",
-      "category": "Games",
-      "date": "2026-12-15",
-      "ideas": [
-        "Suporte para controles",
-        "Suporte universal de controle",
-        "Suporte de controle"
-      ],
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "source": "Comitê Ultra Nerd",
-      "url": "https://comiteultranerd.com.br/eventos/manaus-am",
-      "observations": [
-        {
-          "date": "2026-12-13",
-          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
-          "source": "Comitê Ultra Nerd",
-          "quote": "Evento JJ Plaza"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
-          "source": "Comitê Ultra Nerd",
-          "quote": "Evento JJ Plaza"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
-          "source": "Comitê Ultra Nerd",
-          "quote": "Evento JJ Plaza"
-        }
-      ]
-    },
-    {
-      "title": "Old Geek 2026",
-      "topic_key": "old-geek",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-15",
-      "ideas": [
-        "Expositor de colecionáveis",
-        "Bases modulares para colecionáveis",
-        "Base para colecionáveis"
-      ],
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "source": "Comitê Ultra Nerd",
-      "url": "https://comiteultranerd.com.br/eventos/manaus-am",
-      "observations": [
-        {
-          "date": "2026-12-13",
-          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
-          "source": "Comitê Ultra Nerd",
-          "quote": "Evento Old Geek 2026"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
-          "source": "Comitê Ultra Nerd",
-          "quote": "Evento Old Geek 2026"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
-          "source": "Comitê Ultra Nerd",
-          "quote": "Evento Old Geek 2026"
-        }
-      ]
-    },
-    {
-      "title": "Kindle",
-      "topic_key": "kindle",
-      "region": "Brasil",
-      "category": "Tecnologia",
-      "date": "2026-12-15",
-      "ideas": [
-        "Suporte de leitor digital",
-        "Suporte universal de leitor"
-      ],
-      "horizon": "contínua",
-      "relevance": "Intenção declarada de compra da categoria; não comprova vendas do produto sugerido.",
-      "source": "Globo/Pinion",
-      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-      "observations": [
-        {
-          "date": "2026-12-13",
-          "url": "https://blog.google/intl/pt-br/do-minecraft-ao-crocs-do-relampago-mcqueen-os-produtos-mais-buscados-de-2026/",
-          "source": "Google Brasil",
-          "quote": "Kindle"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "38% Leitores eletrônicos"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "Leitores eletrônicos"
-        }
-      ]
-    },
-    {
-      "topic_key": "festa-fas-jao",
-      "title": "Festa de fãs do Jão",
-      "region": "Manaus",
-      "ideas": [
-        "Expositor de pulseiras"
-      ],
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
-          "source": "Vamos Eventos",
-          "quote": "Superfesta De Fãs Do Jão"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://www.ohype.com.br/manaus?quando=semana",
-          "source": "O Hype",
-          "quote": "Superfesta de Fãs do Jão"
-        }
-      ],
-      "date": "2026-12-15",
-      "category": "Cultura",
-      "source": "O Hype",
-      "url": "https://www.ohype.com.br/manaus?quando=semana",
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas."
-    },
-    {
-      "topic_key": "artigos-esportivos-natal",
-      "title": "Artigos esportivos no Natal",
-      "region": "Brasil",
-      "ideas": [
-        "Porta-medalhas"
-      ],
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "44% Artigos esportivos"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "Artigos esportivos"
-        }
-      ],
-      "date": "2026-12-15",
-      "category": "Esportes",
-      "source": "Globo/Pinion",
-      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-      "horizon": "sazonal",
-      "relevance": "Intenção declarada de compra da categoria; não comprova vendas do produto sugerido."
-    },
-    {
       "topic_key": "pets-natal",
       "title": "Produtos para pets no Natal",
       "region": "Brasil",
@@ -1887,116 +2346,6 @@
       "audience": "Torcedores de futebol e colecionadores de itens esportivos"
     },
     {
-      "topic_key": "k-pop-natal-geek",
-      "region": "Manaus",
-      "title": "K-pop no Natal Geek",
-      "category": "Cultura",
-      "date": "2026-12-15",
-      "ideas": [
-        "Expositor de photocards"
-      ],
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "source": "Rolê Cultural",
-      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-          "source": "Rolê Cultural",
-          "quote": "Random Play Dance"
-        }
-      ]
-    },
-    {
-      "topic_key": "cosplay-natal-geek",
-      "region": "Manaus",
-      "title": "Cosplay no Natal Geek",
-      "category": "Cultura",
-      "date": "2026-12-15",
-      "ideas": [
-        "Base para acessórios"
-      ],
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "source": "Rolê Cultural",
-      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-          "source": "Rolê Cultural",
-          "quote": "concurso de cosplay"
-        }
-      ]
-    },
-    {
-      "topic_key": "just-dance",
-      "region": "Manaus",
-      "title": "Just Dance",
-      "category": "Games",
-      "date": "2026-12-15",
-      "ideas": [
-        "Troféu autoral"
-      ],
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "source": "Rolê Cultural",
-      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-          "source": "Rolê Cultural",
-          "quote": "torneio de Just Dance"
-        }
-      ]
-    },
-    {
-      "topic_key": "dublagem-natal",
-      "region": "Manaus",
-      "title": "Batalha de dublagem",
-      "category": "Cultura",
-      "date": "2026-12-15",
-      "ideas": [
-        "Suporte de microfone de mesa"
-      ],
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "source": "Rolê Cultural",
-      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-          "source": "Rolê Cultural",
-          "quote": "batalha de dublagem"
-        }
-      ]
-    },
-    {
-      "topic_key": "karaoke-geek",
-      "region": "Manaus",
-      "title": "Karaokê Geek",
-      "category": "Cultura",
-      "date": "2026-12-15",
-      "ideas": [
-        "Organizador de cabos de áudio"
-      ],
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "source": "Rolê Cultural",
-      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-          "source": "Rolê Cultural",
-          "quote": "concurso de karaokê natalino"
-        }
-      ]
-    },
-    {
       "topic_key": "jingle-hell",
       "region": "Manaus",
       "title": "Jingle Hell",
@@ -2037,28 +2386,6 @@
           "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/",
           "source": "Google Brasil",
           "quote": "meme “67”"
-        }
-      ]
-    },
-    {
-      "topic_key": "smartphones-natal",
-      "region": "Brasil",
-      "title": "Smartphones no Natal",
-      "category": "Tecnologia",
-      "date": "2026-12-15",
-      "ideas": [
-        "Suporte universal de celular"
-      ],
-      "horizon": "sazonal",
-      "relevance": "Intenção declarada de compra da categoria; não comprova vendas do produto sugerido.",
-      "source": "Globo/Pinion",
-      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "Smartphones"
         }
       ]
     },
@@ -3619,34 +3946,6 @@
       ]
     },
     {
-      "title": "Presentes para casa",
-      "topic_key": "presentes-casa",
-      "region": "Brasil",
-      "category": "Consumo",
-      "date": "2026-12-14",
-      "ideas": [
-        "Organizadores modulares"
-      ],
-      "horizon": "curto a médio prazo; hipótese",
-      "relevance": "Intenção declarada de compra da categoria, não vendas de peças 3D.",
-      "source": "Globo/Pinion",
-      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-      "observations": [
-        {
-          "date": "2026-12-13",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "Artigos para casa"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "58% Artigos para casa"
-        }
-      ]
-    },
-    {
       "title": "Busca de presentes com IA",
       "topic_key": "ia-presentes",
       "region": "Brasil",
@@ -3674,50 +3973,6 @@
           "quote": "44% dos brasileiros usam ferramentas de inteligência artificial generativa"
         }
       ]
-    },
-    {
-      "topic_key": "noite-retro",
-      "title": "Noite Retrô",
-      "region": "Manaus",
-      "ideas": [
-        "Organizador de fitas e discos"
-      ],
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
-          "source": "Vamos Eventos",
-          "quote": "Noite Retrô"
-        }
-      ],
-      "date": "2026-12-14",
-      "category": "Música",
-      "source": "Vamos Eventos",
-      "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
-      "horizon": "curto prazo (evento); hipótese",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas."
-    },
-    {
-      "topic_key": "brinquedos-natal",
-      "title": "Brinquedos no Natal",
-      "region": "Brasil",
-      "ideas": [
-        "Quebra-cabeças autorais para idade adequada"
-      ],
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "66% Brinquedos"
-        }
-      ],
-      "date": "2026-12-14",
-      "category": "Consumo",
-      "source": "Globo/Pinion",
-      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-      "horizon": "curto a médio prazo; hipótese",
-      "relevance": "Intenção declarada de compra da categoria, não vendas de peças 3D."
     },
     {
       "topic_key": "acessorios-natal",
@@ -3784,199 +4039,6 @@
       "url": "https://agoralitoral.com.br/2026/12/14/disney-lancamentos-da-semana-14-a-20-de-dezembro/",
       "horizon": "curto a médio prazo; hipótese",
       "relevance": "Sinal de exposição ou interesse público, não vendas comprovadas."
-    },
-    {
-      "topic_key": "sazonalidade do calor em manaus",
-      "title": "Verão Recorde em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-14",
-      "ideas": [
-        "Suporte organizador para controle remoto de ar-condicionado",
-        "Defletores de ar para direcionamento de fluxo",
-        "Suporte de parede ventilado para ventiladores de mesa",
-        "Molduras e peças de acabamento para filtros de ar"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ014Rm1HakVIZy1uejZDdmx3YVpCX0xmekRtTkRYMWczRHh6RW1maE0zTERRdzZaTDMxMnRtbDg5V2w0NkdkWTRxUHRMV0wwTzFUU1ZLSE5Ga3pFRlhYOHFMZHZudzRBVmNtc2pfS0lfUS1NUkhmTmRWRzdXV205bC1IUzhtM042VWVKS2R0UFZUNFVMOHRldk5xbElWVVBVaW5Eb1ZuTVZXdlhmQkRMLUdYTTA0S1FuRDZsTkV3?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por acessórios que otimizam o uso de equipamentos de ar-condicionado já instalados.",
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ014Rm1HakVIZy1uejZDdmx3YVpCX0xmekRtTkRYMWczRHh6RW1maE0zTERRdzZaTDMxMnRtbDg5V2w0NkdkWTRxUHRMV0wwTzFUU1ZLSE5Ga3pFRlhYOHFMZHZudzRBVmNtc2pfS0lfUS1NUkhmTmRWRzdXV205bC1IUzhtM042VWVKS2R0UFZUNFVMOHRldk5xbElWVVBVaW5Eb1ZuTVZXdlhmQkRMLUdYTTA0S1FuRDZsTkV3?oc=5",
-          "source": "news.google.com",
-          "quote": "Indústria de ar-condicionado de Manaus projeta verão recorde"
-        }
-      ],
-      "description": "A indústria local projeta um aumento significativo no uso de sistemas de climatização devido a previsões de um verão com temperaturas elevadas.",
-      "audience": "Consumidores e empresas locais buscando melhor conforto térmico"
-    },
-    {
-      "topic_key": "eventos de fim de ano",
-      "title": "Natal Encantado em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-14",
-      "ideas": [
-        "Enfeites de Natal com temática da fauna amazônica",
-        "Moldes de cortadores de biscoitos em formatos regionais",
-        "Suportes para luzes de Natal e decorações suspensas",
-        "Miniaturas de personagens do folclore local para decoração"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0VTazBKRzk2RDJ1cXFzSk5yajZQQTNpbkRDNzZNYy1Va3N4U3Q1YXhCSUZSNmRvNV91VHdGODM5TF9UV3dnaFFFSEQ1Z05nWTJnQjM4QlpYN29MSGZhMXg3WTVVaXJPRW5xc3VRSVJNZ0dMbWNacnZ3VDFUVHEwM0I1TEc3YnphVjFWNEd5VjBhUjFDSkQ0YXFHZzV3Mzl2elgyZVdJX2o5eTBtdnBXOTdvVVBzZ2p6dkE?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "O apelo regional oferece oportunidade para produtos de nicho impressos em 3D que se diferenciam das decorações genéricas.",
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOV0VTazBKRzk2RDJ1cXFzSk5yajZQQTNpbkRDNzZNYy1Va3N4U3Q1YXhCSUZSNmRvNV91VHdGODM5TF9UV3dnaFFFSEQ1Z05nWTJnQjM4QlpYN29MSGZhMXg3WTVVaXJPRW5xc3VRSVJNZ0dMbWNacnZ3VDFUVHEwM0I1TEc3YnphVjFWNEd5VjBhUjFDSkQ0YXFHZzV3Mzl2elgyZVdJX2o5eTBtdnBXOTdvVVBzZ2p6dkE?oc=5",
-          "source": "news.google.com",
-          "quote": "Prefeitura de Manaus abre o ‘Natal Encantado dos Curumins e Cunhantãs’, no parque Cidade da Criança"
-        }
-      ],
-      "description": "Evento de Natal com temática amazônica realizado pela prefeitura, voltado ao público infantil e familiar.",
-      "audience": "Famílias e organizadores de festas"
-    },
-    {
-      "topic_key": "eventos esportivos em manaus",
-      "title": "Flamengo na Arena da Amazônia",
-      "region": "Brasil",
-      "date": "2026-12-14",
-      "ideas": [
-        "Chaveiro personalizado com escudo do Flamengo",
-        "Suporte de celular para mesa (estilo Arena)",
-        "Miniatura de troféu para colecionadores"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSWlsVFh1c2hYTGUxQXZ1SUdNNGgwUUQzSVF6OTZpNUkwU1k2bGVyblpFbE9yQmJfX2g4S2NDeWJ5NE44ZzdrOURkNkRWdTRSZFd3aGhCakNjSTQwcjhlb3JMTHRoRzl5ZF9QWVJuZWFUNnR1c2RqdERDVm1xREY1VW1mRHZGSU83V01OaHlGbFJZQVZaT2xlVk0tQnp3MU5zb1AxT3U0UERZMFJVa2w5b1V6TFRtX3lPVC1NNkZPaFJmMFQ3Z21oMWFLcmk1c0VsRUtYVjRWZnHSAecBQVVfeXFMT3FkZWF4T3RpVEVieFBfbS1QMzgtSElxb1VkWldqUUZDX3pFbUdPU21xamdscEdqWkVDWFVaUWk3WnJRWUczNXZkVndmN0lCWlotdFVvdEY1enVFQlhSdEZkcnNOYkZndTAzM2h3ZlJ3czFZV2o4Zmxya3lQdGVjTHZ6QWVMMkNtVzU2N0UyQlB1eUhIYV8tSGZvX1B4ejVMY3FwaWZhT29Vb0tNVWl3SFhnLWV4U1FOOEc1cDZqVmJLbEVXcGhGMHdPSF9SVk5UaW85dkFHMGtsTWxoalQ2ejBFVHdkM0Yw?oc=5",
-      "source": "news.google.com",
-      "category": "Esportes",
-      "horizon": "curta",
-      "relevance": "O alto volume de torcedores cria uma oportunidade imediata para a venda de brindes impressos temáticos.",
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSWlsVFh1c2hYTGUxQXZ1SUdNNGgwUUQzSVF6OTZpNUkwU1k2bGVyblpFbE9yQmJfX2g4S2NDeWJ5NE44ZzdrOURkNkRWdTRSZFd3aGhCakNjSTQwcjhlb3JMTHRoRzl5ZF9QWVJuZWFUNnR1c2RqdERDVm1xREY1VW1mRHZGSU83V01OaHlGbFJZQVZaT2xlVk0tQnp3MU5zb1AxT3U0UERZMFJVa2w5b1V6TFRtX3lPVC1NNkZPaFJmMFQ3Z21oMWFLcmk1c0VsRUtYVjRWZnHSAecBQVVfeXFMT3FkZWF4T3RpVEVieFBfbS1QMzgtSElxb1VkWldqUUZDX3pFbUdPU21xamdscEdqWkVDWFVaUWk3WnJRWUczNXZkVndmN0lCWlotdFVvdEY1enVFQlhSdEZkcnNOYkZndTAzM2h3ZlJ3czFZV2o4Zmxya3lQdGVjTHZ6QWVMMkNtVzU2N0UyQlB1eUhIYV8tSGZvX1B4ejVMY3FwaWZhT29Vb0tNVWl3SFhnLWV4U1FOOEc1cDZqVmJLbEVXcGhGMHdPSF9SVk5UaW85dkFHMGtsTWxoalQ2ejBFVHdkM0Yw?oc=5",
-          "source": "news.google.com",
-          "quote": "Com time principal, Flamengo volta à Arena da Amazônia, palco de renda recorde em 2024"
-        }
-      ],
-      "description": "O retorno do time principal do Flamengo à Arena da Amazônia atrai grande público e alta demanda por souvenires.",
-      "audience": "Torcedores e colecionadores de Manaus"
-    },
-    {
-      "topic_key": "adaptacao ao clima extremo",
-      "title": "Onda de Calor em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-14",
-      "ideas": [
-        "Suporte para ventilador de mesa modular",
-        "Adaptador para mangueira de climatizador",
-        "Puxadores de plástico resistentes ao calor para janelas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclpaUTB3SHd0SmNIZnE4azVKR0IxeFc0SkhDdTh0QnJMR2d1TmRkd2MzcEtmZnFzZ0lFVVZEd0FNSTRWTnFJQnRseHp2OHNZbjZlX0pPRW8xUnRxbmk0c1VhMXRET0pHc20wdjFVdFdWaHYxeVhMVFN2cW5hWFVGSndNdnN4aGNZaHJSSlVtZFR2QQ?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "contínua",
-      "relevance": "Produtos que auxiliam na circulação de ar ou reparos domésticos possuem alta demanda em climas quentes.",
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclpaUTB3SHd0SmNIZnE4azVKR0IxeFc0SkhDdTh0QnJMR2d1TmRkd2MzcEtmZnFzZ0lFVVZEd0FNSTRWTnFJQnRseHp2OHNZbjZlX0pPRW8xUnRxbmk0c1VhMXRET0pHc20wdjFVdFdWaHYxeVhMVFN2cW5hWFVGSndNdnN4aGNZaHJSSlVtZFR2QQ?oc=5",
-          "source": "news.google.com",
-          "quote": "Manaus terá sensação térmica de até 40°C neste domingo"
-        }
-      ],
-      "description": "A alta sensação térmica em Manaus aumenta a busca por soluções de ventilação e conforto domiciliar.",
-      "audience": "Moradores de Manaus"
-    },
-    {
-      "topic_key": "cultura pop e reality show",
-      "title": "BBB 27",
-      "region": "Brasil",
-      "date": "2026-12-14",
-      "ideas": [
-        "Placa decorativa de parede com bordões do reality",
-        "Suporte para controle remoto temático",
-        "Identificador de copos personalizado"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSVY2ZlpvSmkwNW5raVpISXEtLUJnQWdVMjFhb05XOGtJNGI0UkNlOXZFRmExZFdpd2JKeTZEYnJ4ejU1a3ZENDZ4cFJsSkFPcjhScXE4ZzAxZDFJRUM2X2NvZGNNNW92ME9KMndSem9SQVJHS3ZMcVh5RVhEX3BpeWhTTlR6MDNaZ2VuMkZNeUhoZHk1TDVZamQ5c0Y1ZTRQOFFidlFDQ090UDlBSHlCaDhyRGhTeFU4ZDBUa1drZ1lUWGty0gHTAUFVX3lxTE1semhyUVNuc3ZjLUtiZnVOWkxKVDFDZm5ibHJ6aDN5YWNVQ2UwY05fdUtpd0huR01LQnl4MEpudlN3QnNWQkVuTTRGMzhOOVY3RE90emtXRE43NHYzWEZoS3NVWlpLWXpRMWk2dWViYlFiWmI2UEtTQ0JwTWxFYjdyeWJocVE2Mk9FSkZEeUVWZTY3a3g3UHhMNFU4d0RMeXFXNWkzY0FVM3NZQVh2TUlKNXplR3ZId2x1ZThCbEFTLVh5RUZJUm90Yk1JWHB3OEl6eHc?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "sazonal",
-      "relevance": "A grande exposição midiática do programa gera desejo por produtos licenciados ou customizados.",
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSVY2ZlpvSmkwNW5raVpISXEtLUJnQWdVMjFhb05XOGtJNGI0UkNlOXZFRmExZFdpd2JKeTZEYnJ4ejU1a3ZENDZ4cFJsSkFPcjhScXE4ZzAxZDFJRUM2X2NvZGNNNW92ME9KMndSem9SQVJHS3ZMcVh5RVhEX3BpeWhTTlR6MDNaZ2VuMkZNeUhoZHk1TDVZamQ5c0Y1ZTRQOFFidlFDQ090UDlBSHlCaDhyRGhTeFU4ZDBUa1drZ1lUWGty0gHTAUFVX3lxTE1semhyUVNuc3ZjLUtiZnVOWkxKVDFDZm5ibHJ6aDN5YWNVQ2UwY05fdUtpd0huR01LQnl4MEpudlN3QnNWQkVuTTRGMzhOOVY3RE90emtXRE43NHYzWEZoS3NVWlpLWXpRMWk2dWViYlFiWmI2UEtTQ0JwTWxFYjdyeWJocVE2Mk9FSkZEeUVWZTY3a3g3UHhMNFU4d0RMeXFXNWkzY0FVM3NZQVh2TUlKNXplR3ZId2x1ZThCbEFTLVh5RUZJUm90Yk1JWHB3OEl6eHc?oc=5",
-          "source": "news.google.com",
-          "quote": "BBB 27: veja os 10 sorteados para disputar uma vaga no reality"
-        }
-      ],
-      "description": "O início da seleção para o BBB 27 movimenta as redes sociais e cria interesse em acessórios relacionados ao programa.",
-      "audience": "Espectadores de realities"
-    },
-    {
-      "topic_key": "eventos sazonais de natal",
-      "title": "Feira de Natal 2026",
-      "region": "Brasil",
-      "date": "2026-12-14",
-      "ideas": [
-        "Enfeites de árvore customizados",
-        "Presépios modulares em miniatura",
-        "Suportes decorativos para velas",
-        "Moldes de cortadores de biscoito temáticos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTdyUDFqYXpjVjZqWllEM285b1RZd3g3Rzh0QklPaHE5ek1FMEZHTTcwUnhBbDJYQV96SUtCdVdaUE82ZFVqUjlTaGdYSTZvUDQwUm5WeXp5d1hGWWJFTXktbjhlM2lzSXEtYm5CZkMzdEhWVkY0OEtDRzFfcDl1d3AtWXVJS1VsSHdMdDA2RDdhZlhESmJndDh3YlMxcmVzN0RZUw?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por produtos de decoração festiva fabricáveis sob demanda.",
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYTdyUDFqYXpjVjZqWllEM285b1RZd3g3Rzh0QklPaHE5ek1FMEZHTTcwUnhBbDJYQV96SUtCdVdaUE82ZFVqUjlTaGdYSTZvUDQwUm5WeXp5d1hGWWJFTXktbjhlM2lzSXEtYm5CZkMzdEhWVkY0OEtDRzFfcDl1d3AtWXVJS1VsSHdMdDA2RDdhZlhESmJndDh3YlMxcmVzN0RZUw?oc=5",
-          "source": "news.google.com",
-          "quote": "Mercado de Origem da Amazônia recebe a ‘Feira de Natal 2026’"
-        }
-      ],
-      "description": "O Mercado de Origem da Amazônia realiza feira com temática de Natal, atraindo público interessado em presentes e decoração.",
-      "audience": "Consumidores locais e turistas em busca de artigos natalinos"
-    },
-    {
-      "topic_key": "economia criativa e artesanato",
-      "title": "Festival Criativa Hub",
-      "region": "Manaus",
-      "date": "2026-12-14",
-      "ideas": [
-        "Brincos e acessórios geométricos",
-        "Vasos de mesa com design autoral",
-        "Organizadores de mesa modulares",
-        "Esculturas minimalistas para decoração"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbmFDOXFNOFJySVVBbVpZcFNFUk1lVEp5Q1JkOVhXX1RpX0xBM1c3UWYtY2s0NjdSVldFalFEdXo3WTNzbDQ5QkViXzNKd2UxaUpaNThxUFN3NlVUSHJUQmktdFBZTTlraVN5YlBxcG9YeFg4UHYtYXA4Q3JueXhUYWN1aG1keF9NTXRyTHNDYXhOMWV0ZUVhX3psLTZlVmlraXNOdEo0aklnLTV5NDlIRVM1RllUUXBTRnhJQUNYRGh1d0ZjWkVuTXBTeVFSTTNPRjZiUHJGNEIzWjlxYmQybThkNWM?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "curta",
-      "relevance": "Excelente vitrine para expor produtos de design original feitos em FDM.",
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbmFDOXFNOFJySVVBbVpZcFNFUk1lVEp5Q1JkOVhXX1RpX0xBM1c3UWYtY2s0NjdSVldFalFEdXo3WTNzbDQ5QkViXzNKd2UxaUpaNThxUFN3NlVUSHJUQmktdFBZTTlraVN5YlBxcG9YeFg4UHYtYXA4Q3JueXhUYWN1aG1keF9NTXRyTHNDYXhOMWV0ZUVhX3psLTZlVmlraXNOdEo0aklnLTV5NDlIRVM1RllUUXBTRnhJQUNYRGh1d0ZjWkVuTXBTeVFSTTNPRjZiUHJGNEIzWjlxYmQybThkNWM?oc=5",
-          "source": "news.google.com",
-          "quote": "Festival Criativa Hub ocupa ruas do Centro de Manaus com 13 horas de shows, moda, arte e economia criativa"
-        }
-      ],
-      "description": "O festival promove economia criativa e design, ocupando o centro da cidade com foco em inovação e arte local.",
-      "audience": "Consumidores de design autoral e produtos artísticos"
     }
   ],
   "coverage": {
