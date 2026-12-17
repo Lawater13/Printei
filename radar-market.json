@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "products": [
     {
       "id": "mps5",
@@ -1697,6 +1697,684 @@
       ]
     },
     {
+      "topic_key": "eventos esportivos",
+      "title": "Estreia do Vasco em Manaus",
+      "region": "Manaus",
+      "date": "2026-12-17",
+      "ideas": [
+        "Chaveiro personalizado com escudo do Vasco",
+        "Suporte de mesa para celular com logo do time",
+        "Placa decorativa para torcedor em FDM",
+        "Miniatura de estádio (estilizada)",
+        "Chaveiros com o escudo do time",
+        "Mini troféus de mesa",
+        "Suportes de celular com cores do clube",
+        "Acessórios para torcedores (apitos, pingentes)"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPakhGRzlFMVRHcURoQ1d6bDk1a3FoNFBtNVZjZHo1T2dkeVFVMjhFYmZGaFE0NEtraElaM0xyX0hBLVRFUGFINFliYTBDZExZdjFVblVrSGdHQlJYa2FTUEN3a0hEeXNlc0hKdlM3bXhiaUlTaWc5MjQtc2J3aXRDTl9LeEpaY0Q1VklScGJBYm1SbnozanRaSFFnWkFlQS1qV1RJWU1pbXRSZ3ZDOERZYlJIcnYwVWJJVDdIVGZodWVYYlViZVlySdIB1wFBVV95cUxQU3gxRkNJakJxNnRZNDVZZkZWd2NrQjZ4THQzd19kV0pjUnM2bjZTcXRtaE43RWZTRTBBWUFEQ21jdGdpN3hZS2RHSzB3LW0ydmF0WG5YMVlqVnRDMmc3dzMtSDlFWjhDT0dGbXhLZlVZNTlnSWVUSFhIR0tIMmM3U21EWm16WjdLbmpqdGw5UDgxcGU0RXZhczVRSFp2ZG1SQWFYTS1hQjVoenE2d0Vld090UFhqTUpjOE5PMkxHZC1od2d6LTdCMW53WkxPR0NpaHZwb2NQTQ?oc=5",
+      "source": "news.google.com",
+      "category": "Esportes",
+      "horizon": "curta",
+      "relevance": "Grande fluxo de torcedores cria demanda imediata por produtos de merchandising licenciáveis ou temáticos do clube.",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPakhGRzlFMVRHcURoQ1d6bDk1a3FoNFBtNVZjZHo1T2dkeVFVMjhFYmZGaFE0NEtraElaM0xyX0hBLVRFUGFINFliYTBDZExZdjFVblVrSGdHQlJYa2FTUEN3a0hEeXNlc0hKdlM3bXhiaUlTaWc5MjQtc2J3aXRDTl9LeEpaY0Q1VklScGJBYm1SbnozanRaSFFnWkFlQS1qV1RJWU1pbXRSZ3ZDOERZYlJIcnYwVWJJVDdIVGZodWVYYlViZVlySdIB1wFBVV95cUxQU3gxRkNJakJxNnRZNDVZZkZWd2NrQjZ4THQzd19kV0pjUnM2bjZTcXRtaE43RWZTRTBBWUFEQ21jdGdpN3hZS2RHSzB3LW0ydmF0WG5YMVlqVnRDMmc3dzMtSDlFWjhDT0dGbXhLZlVZNTlnSWVUSFhIR0tIMmM3U21EWm16WjdLbmpqdGw5UDgxcGU0RXZhczVRSFp2ZG1SQWFYTS1hQjVoenE2d0Vld090UFhqTUpjOE5PMkxHZC1od2d6LTdCMW53WkxPR0NpaHZwb2NQTQ?oc=5",
+          "source": "news.google.com",
+          "quote": "Vasco faz acordo e deve estrear na temporada 2027 em Manaus, pelo Carioca"
+        },
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNa1N4d1ZqTHIzZlFQZTFOQ1JKSWxOQU1yOGp3TFFEMGlPdjd5ZDNjcER2Yk5TdDYxZ3dqa2FVWHNqMTA1S0ptTDh4OHZLNWs1VlB1akVWaHZHdjNVanNuRGtrbHpwU3BuaWU0V2pWYkNCeEhtMXB1N2Q4Zm52dW9aQXZibWd2LVZ5bkNTV0UzVkE3OWlLeTE2Z2J5aDVkWGFIaHVIMg?oc=5",
+          "source": "news.google.com",
+          "quote": "Vasco vai estrear no Carioca contra o Madureira na Arena da Amazônia, em Manaus"
+        }
+      ],
+      "description": "Partida de futebol de grande apelo nacional ocorrendo em Manaus.",
+      "audience": "Torcedores de futebol e frequentadores de grandes eventos esportivos."
+    },
+    {
+      "topic_key": "culinaria viral",
+      "title": "Morango Cravejado Trend",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Cortador de morango personalizado",
+        "Suporte para brigadeiro gourmet",
+        "Expositor de sobremesas estilo vitrine",
+        "Forma de silicone personalizada para casca de chocolate",
+        "Suporte decorativo para sobremesas",
+        "Molde para brigadeiro gourmet"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+      "source": "iclnoticias.com.br",
+      "category": "Viral",
+      "horizon": "sazonal",
+      "relevance": "Produtos auxiliares aproveitam a popularidade de receitas virais.",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+          "source": "iclnoticias.com.br",
+          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar, ganhou diferentes versões em vídeos de culinária."
+        },
+        {
+          "date": "2026-12-17",
+          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+          "source": "iclnoticias.com.br",
+          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026"
+        }
+      ],
+      "description": "Tendência culinária viral focada em sobremesas visuais e elaboradas.",
+      "audience": "Cozinheiros domésticos e influenciadores de gastronomia"
+    },
+    {
+      "topic_key": "gastronomia viral",
+      "title": "Tendência Morango Cravejado",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Cortador/Molde de formato para doces personalizados",
+        "Suporte organizador para doces em expositores de festa",
+        "Espátulas de confeitaria com design ergonômico",
+        "Carimbos para decoração de doces",
+        "Carimbo de morango para doces",
+        "Forma de silicone personalizada para doces gourmet",
+        "Display decorativo de mesa para confeitaria",
+        "Cortador de morangos com design ergonômico"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+      "source": "iclnoticias.com.br",
+      "category": "Outros",
+      "horizon": "sazonal",
+      "relevance": "Alta viralização garante demanda por utensílios de personalização para confeitaria caseira.",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+          "source": "iclnoticias.com.br",
+          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://www.primaveradoleste.net.br/noticia/tecnologia/retrospectiva-br-revela-as-maiores-tendencias-do-tiktok-em-2026/12/2026",
+          "source": "www.primaveradoleste.net.br",
+          "quote": "Entre as tendências brasileiras, o fenômeno conhecido como “Morango Cravejado” alcançou a primeira posição no ranking local."
+        },
+        {
+          "date": "2026-12-17",
+          "url": "https://www.estadao.com.br/tecmundo/big-techs/six-seven-haaland-gta-6-e-mais-tiktok-revela-retrospectiva-de-temas-que-bombaram-em-2026",
+          "source": "www.estadao.com.br",
+          "quote": "No Brasil, uma nova receita com morangos foi a trend mais popular."
+        }
+      ],
+      "description": "Fenômeno culinário que dominou as redes sociais brasileiras com uma releitura do morango do amor.",
+      "audience": "Empreendedores de doces, criadores de conteúdo gastronômico e entusiastas culinários"
+    },
+    {
+      "topic_key": "organizacao residencial",
+      "title": "Organização de Ferramentas e Garagem",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Suporte de parede para parafusadeiras elétricas",
+        "Organizador modular de pontas (bits) e brocas",
+        "Suporte fixo para fitas métricas e esquadros",
+        "Clips organizadores de cabos e extensões",
+        "Suportes organizadores modulares para mesa",
+        "Ganchos de parede decorativos e funcionais",
+        "Divisórias de gaveta ajustáveis",
+        "Divisórias modulares para gavetas de talheres"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.amazon.com/-/es/Los-m%C3%A1s-vendidos-Almacenamiento-y-Organizaci%C3%B3n-del-Hogar/zgbs/hi/13400631",
+      "source": "www.amazon.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Alta demanda por produtos funcionais de baixo custo em marketplaces.",
+      "observations": [
+        {
+          "date": "2026-12-12",
+          "url": "https://www.amazon.com/-/es/Los-m%C3%A1s-vendidos-Almacenamiento-y-Organizaci%C3%B3n-del-Hogar/zgbs/hi/13400631",
+          "source": "www.amazon.com",
+          "quote": "4 Drill Holders 4-Outlet Power Strip, Christmas Anniversary Birthday Gifts for Men Dad, Tool Storage Rack for Garage Workshop"
+        },
+        {
+          "date": "2026-12-13",
+          "url": "https://centraldovarejo.com.br/produtos-mais-vendidos-na-shopee-saiba-quais-sao",
+          "source": "centraldovarejo.com.br",
+          "quote": "Estantes, mesas e cadeiras, especialmente modelos que economizam espaço, como prateleiras e sofás-camas, são extremamente populares."
+        },
+        {
+          "date": "2026-12-14",
+          "url": "https://blog.irroba.com.br/o-que-mais-vende-na-shopee-guia-para-2026",
+          "source": "blog.irroba.com.br",
+          "quote": "Caixas organizadoras, divisórias de gaveta e cabideiros prometem transformar espaços pequenos em ambientes funcionais."
+        },
+        {
+          "date": "2026-12-14",
+          "url": "https://gosmarter.com.br/produtos-mais-vendidos-marketplace-2026",
+          "source": "gosmarter.com.br",
+          "quote": "Em 2026, organização e praticidade seguem como motores de compra por impulso."
+        },
+        {
+          "date": "2026-12-14",
+          "url": "https://cesardigitalfacility.com.br/2026/06/30/top-10-produtos-para-organizar-sua-casa-gastando-pouco-em-2026-guia-completo-com-excelente-custo-beneficio",
+          "source": "cesardigitalfacility.com.br",
+          "quote": "As colmeias organizadoras continuam entre os produtos mais vendidos para organização doméstica. Elas permitem separar roupas íntimas, meias, camisetas, roupas infantis e acessórios"
+        },
+        {
+          "date": "2026-12-15",
+          "url": "https://www.mercadolivre.com.br/blog/mais-vendidos/suportes-controles-remotos",
+          "source": "www.mercadolivre.com.br",
+          "quote": "o ano em que a organização dos seus eletrônicos finalmente se tornará realidade, e isso começa com os Suportes para controles remotos"
+        },
+        {
+          "date": "2026-12-15",
+          "url": "https://lista.mercadolivre.com.br/organizador-de-controle-remoto",
+          "source": "lista.mercadolivre.com.br",
+          "quote": "Organizadores para Controle Remoto de Parede"
+        },
+        {
+          "date": "2026-12-17",
+          "url": "https://itweb.com.br/marketplaces/produtos-mais-vendidos-no-mercado-livre",
+          "source": "itweb.com.br",
+          "quote": "Capas de celular, organizadores, acessórios e pequenos utensílios são exemplos de mercadorias que podem atrair compradores"
+        }
+      ],
+      "description": "Produtos de baixo custo e alta rotatividade voltados para organização doméstica e acessórios eletrônicos.",
+      "audience": "Consumidores domésticos e profissionais remotos"
+    },
+    {
+      "topic_key": "eventos de fim de ano",
+      "title": "Concerto de Natal Ufam",
+      "region": "Manaus",
+      "date": "2026-12-17",
+      "ideas": [
+        "Ornamentos de Natal estilizados para árvores",
+        "Suportes para partituras modulares para músicos",
+        "Chaveiros personalizados com temas musicais"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcHd4bVNZSGhkcXFWZFZBZXNObms5RXJ3eUVLLU9iN2F6R0R5T1JncVpZMHYwVTEzWkVXOGN2QzB4NXhpMmZzUUdHOHZxZmJqMnZJd2hCNkNoaHlLTGhFMkVBQ0dKRmp6NEI1cjVsRllMSFpYVWNnYTFxR2F3RGtqOENIdmRKUkNLNDNmWldBX3lMbUt5RXF1eHpPWFhYT3U4Sno5ZWNHRkUweWYwRkQ5WFdEb25BNTlsRFZQVThvRGE5R2pub0tfZ1JXcTE0TUowd2VCU29yUFNnbG5PcnFCLWRNMGhsZw?oc=5",
+      "source": "news.google.com",
+      "category": "Cultura",
+      "horizon": "sazonal",
+      "relevance": "Oportunidade para presentes de baixo custo e alta customização em eventos públicos.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOcHd4bVNZSGhkcXFWZFZBZXNObms5RXJ3eUVLLU9iN2F6R0R5T1JncVpZMHYwVTEzWkVXOGN2QzB4NXhpMmZzUUdHOHZxZmJqMnZJd2hCNkNoaHlLTGhFMkVBQ0dKRmp6NEI1cjVsRllMSFpYVWNnYTFxR2F3RGtqOENIdmRKUkNLNDNmWldBX3lMbUt5RXF1eHpPWFhYT3U4Sno5ZWNHRkUweWYwRkQ5WFdEb25BNTlsRFZQVThvRGE5R2pub0tfZ1JXcTE0TUowd2VCU29yUFNnbG5PcnFCLWRNMGhsZw?oc=5",
+          "source": "news.google.com",
+          "quote": "Concerto de Natal da Ufam reúne Orquestra de Câmara de Manaus e grupos musicais da Faartes na sexta, 18"
+        }
+      ],
+      "description": "Evento cultural de encerramento de ano com foco musical em Manaus.",
+      "audience": "Público cultural e acadêmico"
+    },
+    {
+      "topic_key": "festividades carnavalescas",
+      "title": "Carnaval 2027",
+      "region": "Manaus",
+      "date": "2026-12-17",
+      "ideas": [
+        "Acessórios de fantasia modulares (máscaras, adereços)",
+        "Apitos personalizados com logo de blocos",
+        "Suporte de copo/garrafa de pescoço para festas"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVVZEdm9jbGlKNWFNRFBwRjIzVHRwbGllQkJETnNGNl9iN1VVem5MQWhHeEFVTXNPWXVtZnN0ajJRQjIyOEw0N0x0cEVkVGNaMktXRGpLZGNmeHZ6VmFBRHJVMi1Gd3JJWDlYMVdoampKQ2pfMEp1S19DcFZKRkNrVXgxV0VkZw?oc=5",
+      "source": "news.google.com",
+      "category": "Cultura",
+      "horizon": "sazonal",
+      "relevance": "Potencial para brindes customizados para blocos de rua e eventos locais.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVVZEdm9jbGlKNWFNRFBwRjIzVHRwbGllQkJETnNGNl9iN1VVem5MQWhHeEFVTXNPWXVtZnN0ajJRQjIyOEw0N0x0cEVkVGNaMktXRGpLZGNmeHZ6VmFBRHJVMi1Gd3JJWDlYMVdoampKQ2pfMEp1S19DcFZKRkNrVXgxV0VkZw?oc=5",
+          "source": "news.google.com",
+          "quote": "Prefeitura de Manaus divulga resultado preliminar do edital de apoio a blocos e bandas do Carnaval 2027"
+        }
+      ],
+      "description": "Planejamento e fomento público para o Carnaval em Manaus.",
+      "audience": "Organizadores de blocos e foliões"
+    },
+    {
+      "topic_key": "eventos de cultura pop e cinema",
+      "title": "Natal Zona Geek Manaus",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Chaveiros temáticos de heróis",
+        "Suportes para controle de videogame",
+        "Miniaturas de personagens articuladas",
+        "Display para cartões colecionáveis"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHhYQlVrRzloSTVEaGlpT1RpRE82SGpURnNvY21Id1dKOTYxTXZ6NTlxajJrNUVsOG9vWWxKMXhkQm9tS2ZxbmpZWkQ2WDN2VExKcHZrTFlZenMwc014OThRMHg4YTZRTnAtSng5UTRJVU03QlFOVW12YmZWWWFwQWUzRy10WmlDVF9hU253MWc5M2NVTVM0bUJ6UFlGYVY2ajZEbGtYZGJwQQ?oc=5",
+      "source": "news.google.com",
+      "category": "Games",
+      "horizon": "sazonal",
+      "relevance": "Alta demanda por itens colecionáveis e acessórios temáticos de personagens em eventos geek locais.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHhYQlVrRzloSTVEaGlpT1RpRE82SGpURnNvY21Id1dKOTYxTXZ6NTlxajJrNUVsOG9vWWxKMXhkQm9tS2ZxbmpZWkQ2WDN2VExKcHZrTFlZenMwc014OThRMHg4YTZRTnAtSng5UTRJVU03QlFOVW12YmZWWWFwQWUzRy10WmlDVF9hU253MWc5M2NVTVM0bUJ6UFlGYVY2ajZEbGtYZGJwQQ?oc=5",
+          "source": "news.google.com",
+          "quote": "Cultura pop comemora estreia de ‘Vingadores’ no evento Natal Zona Geek nesta quarta"
+        }
+      ],
+      "description": "Evento realizado em Manaus focado em cultura pop, coincidindo com a estreia da franquia Vingadores.",
+      "audience": "Fãs de cultura pop, colecionadores e jovens geeks."
+    },
+    {
+      "topic_key": "feiras criativas e artesanato",
+      "title": "Feira D Manaus",
+      "region": "Manaus",
+      "date": "2026-12-17",
+      "ideas": [
+        "Vasos decorativos geométricos",
+        "Organizadores de mesa personalizados",
+        "Brincos e acessórios minimalistas",
+        "Cortadores de biscoito com formas exclusivas"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmFxc0lDUV9HUzVKREZjaTF6Z3NxbVhxSDBZQ0JqbEFmdG9LQXlYZ3FpV2dtRFhfM3duU1loZXo4TUIweVRwVl9wT2ZWVXpkLV9RTGJVdkUzT3ozdEo3bW5jRlY1TmRSbzR2bGpyZG43aktKNlBBMDZqNGJHU21QMW11V3l1YnozSmQyak1aUEp2YjY1OXlQa05UNjRsT2NfS29HV2JqSG94azYxcF9rNk5EQlFwQQ?oc=5",
+      "source": "news.google.com",
+      "category": "Outros",
+      "horizon": "sazonal",
+      "relevance": "Oportunidade para fabricantes de FDM venderem produtos de design autoral em feiras de criatividade local.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmFxc0lDUV9HUzVKREZjaTF6Z3NxbVhxSDBZQ0JqbEFmdG9LQXlYZ3FpV2dtRFhfM3duU1loZXo4TUIweVRwVl9wT2ZWVXpkLV9RTGJVdkUzT3ozdEo3bW5jRlY1TmRSbzR2bGpyZG43aktKNlBBMDZqNGJHU21QMW11V3l1YnozSmQyak1aUEp2YjY1OXlQa05UNjRsT2NfS29HV2JqSG94azYxcF9rNk5EQlFwQQ?oc=5",
+          "source": "news.google.com",
+          "quote": "Última edição da ‘Feira D’ será realizada de 3 a 13 de dezembro em Manaus"
+        }
+      ],
+      "description": "Feira que reúne criativos em Manaus para a comercialização de produtos autorais e artesanais.",
+      "audience": "Público interessado em design independente, arte e presentes criativos."
+    },
+    {
+      "topic_key": "eventos de economia criativa",
+      "title": "Feira Tupissai",
+      "region": "Manaus",
+      "date": "2026-12-17",
+      "ideas": [
+        "Enfeites de árvore de Natal customizados",
+        "Suportes de celular em formato de animais",
+        "Puxadores de gaveta decorativos",
+        "Miniaturas de pontos turísticos de Manaus"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWZFaFI5bTlQWjhIdTBrUTJvQmFvTUx4MWx6X3Vhbk5YeTJQZExKSk9wUnJEM290cDZrSUJjNGxLU1hWS25XOElkU0VwLXgxQ2ltcGRHdndkbEhJdXQtQnpsUW5jN0hzWDZwWkpDSFhvLXBHSWw1ak5rb0RTTmd2Tk1EeFM?oc=5",
+      "source": "news.google.com",
+      "category": "Outros",
+      "horizon": "sazonal",
+      "relevance": "Potencial comercial elevado para itens de decoração natalina impressos em FDM durante a época festiva.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMWZFaFI5bTlQWjhIdTBrUTJvQmFvTUx4MWx6X3Vhbk5YeTJQZExKSk9wUnJEM290cDZrSUJjNGxLU1hWS25XOElkU0VwLXgxQ2ltcGRHdndkbEhJdXQtQnpsUW5jN0hzWDZwWkpDSFhvLXBHSWw1ak5rb0RTTmd2Tk1EeFM?oc=5",
+          "source": "news.google.com",
+          "quote": "Feira Tupissai terá edição de Natal gratuita em Manaus"
+        }
+      ],
+      "description": "Evento de Natal com foco em comércio local e produtos de criadores regionais em Manaus.",
+      "audience": "Consumidores locais em busca de presentes de Natal exclusivos."
+    },
+    {
+      "topic_key": "eventos culturais de natal",
+      "title": "Concerto Natalino no Mirante Lúcia Almeida",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Miniaturas de instrumentos musicais",
+        "Luminárias decorativas temáticas",
+        "Cartões de natal 3D em filamento",
+        "Enfeites suspensos para decoração de ambiente"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm56VC1Wc0p0ajd4b3lJLWRwYjY2MGxpQkRuai1JY1dfa3RTVXBFYkhlbFJVZG1fOF9UdXlfdnQtMFgtc01UU3dyd2p3dTBfRFdvdGpEeG5MbDlza3dZZmNLUmsxcGNmcHRDOFZtQ0taV2dmTnlWZVhsbHlubEgtckdXSjBUeHpwY1pZWnpxRllkbVE0bXVCSGFUcHVQMUlCNnBTTDBSYTdxTjkwa3RaQ3Y5VXh0ZVlRb0VxMW9UcnNPZ0FFelZ2aVIzQQ?oc=5",
+      "source": "news.google.com",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "Eventos de alta circulação permitem venda de lembranças e brindes decorativos relacionados ao tema natalino e musical.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUm56VC1Wc0p0ajd4b3lJLWRwYjY2MGxpQkRuai1JY1dfa3RTVXBFYkhlbFJVZG1fOF9UdXlfdnQtMFgtc01UU3dyd2p3dTBfRFdvdGpEeG5MbDlza3dZZmNLUmsxcGNmcHRDOFZtQ0taV2dmTnlWZVhsbHlubEgtckdXSjBUeHpwY1pZWnpxRllkbVE0bXVCSGFUcHVQMUlCNnBTTDBSYTdxTjkwa3RaQ3Y5VXh0ZVlRb0VxMW9UcnNPZ0FFelZ2aVIzQQ?oc=5",
+          "source": "news.google.com",
+          "quote": "Mirante Lúcia Almeida recebe concerto natalino com Orquestra Passione e Coral Sinfônico"
+        }
+      ],
+      "description": "Espetáculo cultural de Natal realizado em ponto turístico de Manaus.",
+      "audience": "Famílias e entusiastas de música clássica."
+    },
+    {
+      "topic_key": "eventos de impressao 3d",
+      "title": "3D GO Experience",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Suporte de fone de ouvido ergonômico",
+        "Organizador de mesa modular para periféricos",
+        "Capa protetora personalizada para acessórios eletrônicos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hN3FLOUViT1hEQjA2dEhva0FQcFpHcmhxZjg3ZnBPMkVhaWY1Ync0eVpHRS05TmFQQXlXZHdaZEhtQUU2ZnUwR0pXcVpQb19ycXI0VWh5NlQxYmU2WDFrOGFpdWNHaU9hTHU4QnB3LUlHeVZtYXNEdXotUDc2Mzg?oc=5",
+      "source": "news.google.com",
+      "category": "Eventos",
+      "horizon": "curta",
+      "relevance": "O evento demonstra o crescente interesse comercial e comunitário na tecnologia FDM.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hN3FLOUViT1hEQjA2dEhva0FQcFpHcmhxZjg3ZnBPMkVhaWY1Ync0eVpHRS05TmFQQXlXZHdaZEhtQUU2ZnUwR0pXcVpQb19ycXI0VWh5NlQxYmU2WDFrOGFpdWNHaU9hTHU4QnB3LUlHeVZtYXNEdXotUDc2Mzg?oc=5",
+          "source": "news.google.com",
+          "quote": "Goiânia recebe feira gratuita de impressão 3D em 19 de dezembro"
+        }
+      ],
+      "description": "Feira gratuita de impressão 3D em Goiânia focado em tecnologia e negócios.",
+      "audience": "Entusiastas, empreendedores e estudantes de tecnologia"
+    },
+    {
+      "topic_key": "personalizacao de presentes",
+      "title": "Presentes personalizados com 3D",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Enfeites de árvore de natal modulares",
+        "Chaveiros personalizados com nomes",
+        "Displays de mesa para fotos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVzRqckhIQUlvUGtYUjl1YnJUWkxmR2dkZ2QzM292SHlCYlVQRGJXUXp2OV8zYmk4ckRLa0dKUktBWEVlY1l4UXRvcEkwZ2MySFVHRk13STFGTnBTaUFXQS1IcjdZcjlyc0ZxRDBQSWIzdlJUWkJrOFdiS0FLVjVRd3FQNlhKTElQZ19obnNxNkk1TWtRa0FPXy1FdkFvUjFNRUVMNHd3RTNMeFZyLTI1MVpzck5ScHRVLUdLejJoSDRndw?oc=5",
+      "source": "news.google.com",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "Alta demanda por itens customizados de baixo custo e alta margem no período natalino.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVzRqckhIQUlvUGtYUjl1YnJUWkxmR2dkZ2QzM292SHlCYlVQRGJXUXp2OV8zYmk4ckRLa0dKUktBWEVlY1l4UXRvcEkwZ2MySFVHRk13STFGTnBTaUFXQS1IcjdZcjlyc0ZxRDBQSWIzdlJUWkJrOFdiS0FLVjVRd3FQNlhKTElQZ19obnNxNkk1TWtRa0FPXy1FdkFvUjFNRUVMNHd3RTNMeFZyLTI1MVpzck5ScHRVLUdLejJoSDRndw?oc=5",
+          "source": "news.google.com",
+          "quote": "Impressão 3D ganha espaço como alternativa para presentes personalizados neste Natal"
+        }
+      ],
+      "description": "A tecnologia 3D está sendo utilizada para a criação de presentes exclusivos de fim de ano.",
+      "audience": "Consumidores buscando presentes únicos"
+    },
+    {
+      "topic_key": "ecossistema de impressao 3d",
+      "title": "Evolução do Printables",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Ferramentas de calibração para iniciantes",
+        "Guias de impressão para peças utilitárias",
+        "Acessórios de manutenção para A1 Mini"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUXRZSU5zUXJFbkprTjR6Y001aFY5eklmWXI5MzR2enF0UFZIUFJrSkU4TXJLUDdoUEw4QkdLTGU0QkNhTXQwdUJfTTY1VmxlMWRoRnoxS2Q2U2dJVmd5eG5xTENkQUtmdktOZDJWc0N0azN3UWhwcE1wbFprYklob2pkbjlORmpjU092UU9DdkFCT3dGWENQUkdjVTBGekNCZGc?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "A democratização das ferramentas facilita o design de novos produtos personalizados.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUXRZSU5zUXJFbkprTjR6Y001aFY5eklmWXI5MzR2enF0UFZIUFJrSkU4TXJLUDdoUEw4QkdLTGU0QkNhTXQwdUJfTTY1VmxlMWRoRnoxS2Q2U2dJVmd5eG5xTENkQUtmdktOZDJWc0N0azN3UWhwcE1wbFprYklob2pkbjlORmpjU092UU9DdkFCT3dGWENQUkdjVTBGekNCZGc?oc=5",
+          "source": "news.google.com",
+          "quote": "Printables lança o Apps: ferramentas de impressão 3D reunidas em um só lugar"
+        }
+      ],
+      "description": "Lançamento de novas ferramentas para centralizar e facilitar o design e a impressão 3D.",
+      "audience": "Makers e usuários de impressoras FDM"
+    },
+    {
+      "topic_key": "decoracao sazonal",
+      "title": "Enfeites de Natal 3D",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Figuras decorativas articuladas",
+        "Suportes para luzes de Natal",
+        "Letreiros festivos decorativos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX2EwMGhFdWIxejRGalVjOXIzcFU2UGktd09IWEhBbi01UFFtYVg1UVBzU2RBNXR1Um10cVdnTko1WXdacW9HdDNCOVNHc0QxN2pYaEdxZ0hiNkNWT2VPdzNzemdKN3FpX2RCamFNeDB6bWdIMGpRU2NBLVB6RGxOb1lCUW9pRm5MY2Q4aEZrUVF0VG5WQ2JkY3RUSU5HTm1Xc19BNXpwRElPNTR0VllvU1c2X1VfVmQ4T2JWNDBR?oc=5",
+      "source": "news.google.com",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "Itens decorativos de pequeno porte e rápida impressão são ideais para a A1 Mini.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPX2EwMGhFdWIxejRGalVjOXIzcFU2UGktd09IWEhBbi01UFFtYVg1UVBzU2RBNXR1Um10cVdnTko1WXdacW9HdDNCOVNHc0QxN2pYaEdxZ0hiNkNWT2VPdzNzemdKN3FpX2RCamFNeDB6bWdIMGpRU2NBLVB6RGxOb1lCUW9pRm5MY2Q4aEZrUVF0VG5WQ2JkY3RUSU5HTm1Xc19BNXpwRElPNTR0VllvU1c2X1VfVmQ4T2JWNDBR?oc=5",
+          "source": "news.google.com",
+          "quote": "testamos os dois transformando nossa equipe em enfeites de Natal"
+        }
+      ],
+      "description": "Uso de impressoras 3D para criação de decoração festiva personalizada.",
+      "audience": "Famílias e entusiastas de decoração natalina"
+    },
+    {
+      "topic_key": "mercado de organizacao domestica",
+      "title": "Acessórios e Organização",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Organizadores de gaveta empilháveis",
+        "Suportes de parede para cabos de carregamento",
+        "Adaptadores para otimização de espaço em móveis"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://gosmarter.com.br/produtos-mais-vendidos-marketplace-2026",
+      "source": "gosmarter.com.br",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Produtos funcionais e modulares possuem alto giro em marketplaces por resolverem problemas cotidianos.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://gosmarter.com.br/produtos-mais-vendidos-marketplace-2026",
+          "source": "gosmarter.com.br",
+          "quote": "Itens pequenos de organização e decoração vendem com ótima logística"
+        }
+      ],
+      "description": "Crescente procura por soluções de organização doméstica de baixo custo.",
+      "audience": "Donos de casa e estudantes organizando o ambiente"
+    },
+    {
+      "topic_key": "brinquedos articulados 3d",
+      "title": "Bonecos articulados e brinquedos colecionáveis",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Figura articulada tipo robô modular",
+        "Chaveiro temático de personagens",
+        "Acessórios intercambiáveis para bonecos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://tamotudo3d.com.br/blog/produtos-3d-mais-vendidos-shopee-mercado-livre",
+      "source": "tamotudo3d.com.br",
+      "category": "Games",
+      "horizon": "contínua",
+      "relevance": "Produto de alto valor agregado e apelo visual para redes sociais.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://tamotudo3d.com.br/blog/produtos-3d-mais-vendidos-shopee-mercado-livre",
+          "source": "tamotudo3d.com.br",
+          "quote": "Boneco articulado Dummy 13 (robô de 13 juntas, kit desmontado em cartelas — o comprador monta)"
+        }
+      ],
+      "description": "Tendência de venda de peças 3D articuladas como o Dummy 13 que possuem alta aceitação em plataformas.",
+      "audience": "Entusiastas de games e colecionadores"
+    },
+    {
+      "topic_key": "workshop e hobbies",
+      "title": "Organizadores de Ferramentas",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Bins organizadores modulares para parafusos",
+        "Suporte de parede para chaves de fenda",
+        "Estojo rígido para bits e pontas"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.mercadolivre.com.br/blog/mais-vendidos/organizadores-gaveteiros-ferramentas",
+      "source": "www.mercadolivre.com.br",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Produtos funcionais que resolvem problemas específicos de espaço.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://www.mercadolivre.com.br/blog/mais-vendidos/organizadores-gaveteiros-ferramentas",
+          "source": "www.mercadolivre.com.br",
+          "quote": "Os bins organizadores são perfeitos para manter pequenos itens sempre à mão"
+        }
+      ],
+      "description": "A organização de ferramentas tornou-se um estilo de vida, gerando busca por sistemas de armazenamento.",
+      "audience": "Entusiastas de DIY e marceneiros amadores"
+    },
+    {
+      "topic_key": "moda e acessorios",
+      "title": "Expositores e Suportes de Bolsas",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Ganchos de bolsa para mesa",
+        "Suportes de parede modulares",
+        "Expositores de acessórios (óculos/relógios)"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.mercadolivre.com.br/blog/mais-vendidos/ganchos-bolsas",
+      "source": "www.mercadolivre.com.br",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Tendência de organização pessoal com apelo visual e funcional.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://www.mercadolivre.com.br/blog/mais-vendidos/ganchos-bolsas",
+          "source": "www.mercadolivre.com.br",
+          "quote": "Ganchos para bolsas se tornaram verdadeiros must-haves na organização do dia a dia"
+        }
+      ],
+      "description": "O setor de organização para moda e acessórios busca praticidade e estética sofisticada.",
+      "audience": "Público feminino interessado em organização e decoração"
+    },
+    {
+      "topic_key": "cozinha funcional",
+      "title": "Utensílios de Cozinha",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Suporte para utensílios (porta-talheres)",
+        "Dosadores e funis de cozinha",
+        "Descansos de panela modulares"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://academia.nubimetrics.com/br/utensilios-de-cozinha",
+      "source": "academia.nubimetrics.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Alta adesão a produtos que facilitam a rotina na cozinha.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://academia.nubimetrics.com/br/utensilios-de-cozinha",
+          "source": "academia.nubimetrics.com",
+          "quote": "Os nichos de Cozimento e de Louças e Artigos para Servir lideraram esse avanço"
+        }
+      ],
+      "description": "Crescimento significativo nas vendas de utensílios de cozinha, especialmente kits funcionais.",
+      "audience": "Consumidores focados em culinária e organização doméstica"
+    },
+    {
+      "topic_key": "decoracao de interiores",
+      "title": "Estética Afrobohemian Decor",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Vasos geométricos com texturas tribais",
+        "Suportes para plantas em estilo artesanal",
+        "Molduras de parede com padrões geométricos modulares",
+        "Puxadores decorativos com formas orgânicas"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://business.pinterest.com/pinterest-predicts",
+      "source": "business.pinterest.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Tendência de longo prazo no Pinterest que permite a criação de peças de decoração únicas fabricáveis em FDM.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://business.pinterest.com/pinterest-predicts",
+          "source": "business.pinterest.com",
+          "quote": "Searches for “african boho living room” and “afro chic home decor” are trending up on Pinterest"
+        }
+      ],
+      "description": "Estilo de decoração que mescla influências africanas e boêmias com foco em texturas naturais e formas artesanais.",
+      "audience": "Entusiastas de decoração, arquitetos de interiores e público interessado em design afetivo"
+    },
+    {
+      "topic_key": "design de eventos",
+      "title": "Estética Opera Theatre",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [
+        "Suportes de velas com design vitoriano/teatral",
+        "Marcadores de lugar para mesa com estilo ornamentado",
+        "Máscaras decorativas estilo veneziano",
+        "Peças de mesa (anéis de guardanapo) com estética gótica/teatral"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://business.pinterest.com/pinterest-predicts",
+      "source": "business.pinterest.com",
+      "category": "Eventos",
+      "horizon": "contínua",
+      "relevance": "O apelo estético permite a criação de acessórios de decoração complexos mas compactos para impressoras FDM.",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://business.pinterest.com/pinterest-predicts",
+          "source": "business.pinterest.com",
+          "quote": "In 2026, parties will become more opulent than ever as Millennials and Gen Z bring the vintage theater aesthetic"
+        }
+      ],
+      "description": "Adoção de elementos dramáticos, teatrais e luxuosos em festas e decorações por gerações mais jovens.",
+      "audience": "Organizadores de eventos, festeiros e público jovem buscando estética vintage opulenta"
+    },
+    {
+      "topic_key": "wsl",
+      "title": "wsl",
+      "region": "Brasil",
+      "date": "2026-12-17",
+      "ideas": [],
+      "category": "Outros",
+      "horizon": "desconhecida",
+      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
+      "source": "Google Trends",
+      "url": "https://trends.google.com/trending/rss?geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-17",
+          "url": "https://trends.google.com/trending/rss?geo=BR",
+          "source": "Google Trends",
+          "traffic": "2000+"
+        }
+      ],
+      "search_volume_label": "2000+"
+    },
+    {
       "title": "Leitores eletrônicos",
       "topic_key": "kindle",
       "region": "Brasil",
@@ -2222,34 +2900,6 @@
       ],
       "description": "Projeto acadêmico da Ufam resgata a memória do Carnaval manauara, valorizando a identidade cultural.",
       "audience": "Participantes e entusiastas do Carnaval de Manaus"
-    },
-    {
-      "topic_key": "eventos esportivos",
-      "title": "Estreia do Vasco em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-16",
-      "ideas": [
-        "Chaveiro personalizado com escudo do Vasco",
-        "Suporte de mesa para celular com logo do time",
-        "Placa decorativa para torcedor em FDM",
-        "Miniatura de estádio (estilizada)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPakhGRzlFMVRHcURoQ1d6bDk1a3FoNFBtNVZjZHo1T2dkeVFVMjhFYmZGaFE0NEtraElaM0xyX0hBLVRFUGFINFliYTBDZExZdjFVblVrSGdHQlJYa2FTUEN3a0hEeXNlc0hKdlM3bXhiaUlTaWc5MjQtc2J3aXRDTl9LeEpaY0Q1VklScGJBYm1SbnozanRaSFFnWkFlQS1qV1RJWU1pbXRSZ3ZDOERZYlJIcnYwVWJJVDdIVGZodWVYYlViZVlySdIB1wFBVV95cUxQU3gxRkNJakJxNnRZNDVZZkZWd2NrQjZ4THQzd19kV0pjUnM2bjZTcXRtaE43RWZTRTBBWUFEQ21jdGdpN3hZS2RHSzB3LW0ydmF0WG5YMVlqVnRDMmc3dzMtSDlFWjhDT0dGbXhLZlVZNTlnSWVUSFhIR0tIMmM3U21EWm16WjdLbmpqdGw5UDgxcGU0RXZhczVRSFp2ZG1SQWFYTS1hQjVoenE2d0Vld090UFhqTUpjOE5PMkxHZC1od2d6LTdCMW53WkxPR0NpaHZwb2NQTQ?oc=5",
-      "source": "news.google.com",
-      "category": "Esportes",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por itens de recordação e identificação de torcida durante eventos esportivos locais.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPakhGRzlFMVRHcURoQ1d6bDk1a3FoNFBtNVZjZHo1T2dkeVFVMjhFYmZGaFE0NEtraElaM0xyX0hBLVRFUGFINFliYTBDZExZdjFVblVrSGdHQlJYa2FTUEN3a0hEeXNlc0hKdlM3bXhiaUlTaWc5MjQtc2J3aXRDTl9LeEpaY0Q1VklScGJBYm1SbnozanRaSFFnWkFlQS1qV1RJWU1pbXRSZ3ZDOERZYlJIcnYwVWJJVDdIVGZodWVYYlViZVlySdIB1wFBVV95cUxQU3gxRkNJakJxNnRZNDVZZkZWd2NrQjZ4THQzd19kV0pjUnM2bjZTcXRtaE43RWZTRTBBWUFEQ21jdGdpN3hZS2RHSzB3LW0ydmF0WG5YMVlqVnRDMmc3dzMtSDlFWjhDT0dGbXhLZlVZNTlnSWVUSFhIR0tIMmM3U21EWm16WjdLbmpqdGw5UDgxcGU0RXZhczVRSFp2ZG1SQWFYTS1hQjVoenE2d0Vld090UFhqTUpjOE5PMkxHZC1od2d6LTdCMW53WkxPR0NpaHZwb2NQTQ?oc=5",
-          "source": "news.google.com",
-          "quote": "Vasco faz acordo e deve estrear na temporada 2027 em Manaus, pelo Carioca"
-        }
-      ],
-      "description": "O time carioca confirmou acordo para realizar a estreia da temporada 2027 na cidade de Manaus.",
-      "audience": "Torcedores do Vasco da Gama em Manaus"
     },
     {
       "topic_key": "sazonalidade de natal",
@@ -2942,34 +3592,6 @@
       "audience": "Cosplayers e fãs de esporte."
     },
     {
-      "topic_key": "culinaria viral",
-      "title": "Morango Cravejado Trend",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Cortador de morango personalizado",
-        "Suporte para brigadeiro gourmet",
-        "Expositor de sobremesas estilo vitrine",
-        "Forma de silicone personalizada para casca de chocolate"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-      "source": "iclnoticias.com.br",
-      "category": "Viral",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por utensílios que facilitam a montagem e exposição visual deste doce específico.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-          "source": "iclnoticias.com.br",
-          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar, ganhou diferentes versões em vídeos de culinária."
-        }
-      ],
-      "description": "Sucesso absoluto na culinária de redes sociais em 2026, com foco em apresentações estéticas de doces artesanais.",
-      "audience": "Confeiteiros artesanais e criadores de conteúdo gastronômico"
-    },
-    {
       "topic_key": "nostalgia estetica",
       "title": "2026 é o novo 2016 (Nostalgia)",
       "region": "Brasil",
@@ -3306,745 +3928,21 @@
       ],
       "description": "Evento de moda, arte e design autoral que valoriza a produção local.",
       "audience": "Público consumidor de produtos autorais e design"
-    },
-    {
-      "topic_key": "eventos de cultura japonesa e games",
-      "title": "Copa Nihon Bunka",
-      "region": "Manaus",
-      "date": "2026-12-16",
-      "ideas": [
-        "Suporte de controle temático (Katana ou Estilo Japonês)",
-        "Keychains articulados de personagens estilo anime",
-        "Display stand para colecionáveis (action figures)",
-        "Organizadores de mesa modulares para periféricos gamer"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://edilenemafra.com/agenda-de-eventos/copa-nihon-bunka-une-futebol-cultura-japonesa-e-atracoes-gratuitas-em-manaus",
-      "source": "edilenemafra.com",
-      "category": "Cultura",
-      "horizon": "sazonal",
-      "relevance": "O evento atrai um público específico interessado em itens customizados e decorativos ligados à cultura geek.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://edilenemafra.com/agenda-de-eventos/copa-nihon-bunka-une-futebol-cultura-japonesa-e-atracoes-gratuitas-em-manaus",
-          "source": "edilenemafra.com",
-          "quote": "O ‘Copa Nihon Bunka’ une futebol, cultura japonesa e outras atrações gratuitas em Manaus, nos dias 12, 13 e 14 de de junho de 2026"
-        }
-      ],
-      "description": "Evento multitemático em Manaus reunindo cultura otaku, jogos e esporte.",
-      "audience": "Público gamer, otaku e entusiastas de cultura pop japonesa"
-    },
-    {
-      "topic_key": "gastronomia viral",
-      "title": "Tendência Morango Cravejado",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Cortador/Molde de formato para doces personalizados",
-        "Suporte organizador para doces em expositores de festa",
-        "Espátulas de confeitaria com design ergonômico",
-        "Carimbos para decoração de doces",
-        "Carimbo de morango para doces",
-        "Forma de silicone personalizada para doces gourmet",
-        "Display decorativo de mesa para confeitaria",
-        "Cortador de morangos com design ergonômico"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-      "source": "iclnoticias.com.br",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "Alta visibilidade orgânica do tema permite a criação de utensílios de nicho voltados para a produção artesanal desse doce viral.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-          "source": "iclnoticias.com.br",
-          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar"
-        },
-        {
-          "date": "2026-12-16",
-          "url": "https://www.primaveradoleste.net.br/noticia/tecnologia/retrospectiva-br-revela-as-maiores-tendencias-do-tiktok-em-2026/12/2026",
-          "source": "www.primaveradoleste.net.br",
-          "quote": "Entre as tendências brasileiras, o fenômeno conhecido como “Morango Cravejado” alcançou a primeira posição no ranking local."
-        }
-      ],
-      "description": "Uma receita viral de doces com morangos que se tornou o assunto mais popular do TikTok no Brasil em 2026.",
-      "audience": "Público jovem, confeiteiros amadores e empreendedores de food service"
-    },
-    {
-      "topic_key": "esportes",
-      "title": "Copa do Mundo FIFA 2026",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Suporte de celular para mesa com tema de estádio",
-        "Chaveiro personalizado em formato de chuteira",
-        "Medalhista ou expositor de colecionáveis de futebol",
-        "Capa protetora para cartões com arte de campo"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-      "source": "g1.globo.com",
-      "category": "Esportes",
-      "horizon": "sazonal",
-      "relevance": "Eventos esportivos de grande escala geram demanda por acessórios temáticos de baixo custo para uso cotidiano.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-          "source": "g1.globo.com",
-          "quote": "A Copa do Mundo foi o assunto mais popular entre os usuários brasileiros do TikTok em 2026."
-        }
-      ],
-      "description": "O torneio global de futebol de 2026 mobilizou a audiência brasileira, tornando-se o principal tema de interesse do ano.",
-      "audience": "Fãs de futebol e colecionadores de artigos esportivos"
-    },
-    {
-      "topic_key": "timberwolves x lakers",
-      "title": "timberwolves x lakers",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [],
-      "category": "Outros",
-      "horizon": "desconhecida",
-      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
-      "source": "Google Trends",
-      "url": "https://trends.google.com/trending/rss?geo=BR",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://trends.google.com/trending/rss?geo=BR",
-          "source": "Google Trends",
-          "traffic": "200+"
-        }
-      ],
-      "search_volume_label": "200+"
-    },
-    {
-      "topic_key": "cultura pop e eventos geek",
-      "title": "Natal Zona Geek",
-      "region": "Manaus",
-      "date": "2026-12-15",
-      "ideas": [
-        "Suportes para controle de videogame personalizados",
-        "Miniaturas de personagens de cultura pop (Action figures)",
-        "Chaveiros temáticos de colecionáveis",
-        "Expositores de headset com design geométrico",
-        "Action figures de personagens de filmes",
-        "Chaveiros com logos de franquias famosas",
-        "Suportes para controle de videogame",
-        "Peças de xadrez temáticas de cultura pop",
-        "Action figures articulados",
-        "Acessórios para setup gamer",
-        "Suporte para fone de ouvido",
-        "Chaveiros de personagens",
-        "Chaveiros de personagens estilizados",
-        "Suportes de headset com design gamer",
-        "Display para cartões de jogos ou colecionáveis",
-        "Suportes para headset gamer",
-        "Enfeites de Natal com temática sci-fi",
-        "Organizador de cabos (cable management)",
-        "Expositores comerciais",
-        "Expositores de cards e acessórios cosplay",
-        "Chaveiros personalizados de personagens",
-        "Displays de mesa para colecionáveis",
-        "Expositor modular",
-        "porta-PIX"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-      "source": "Rolê Cultural",
-      "category": "Cultura",
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVNkYnc1NTVETXVGdjNPUDZ5OGU5WWhLQWFHYWlCTHdscmV4YTFkQUJ6dEs1QkQwbVZhOUZsU1JXVl9qaml6WmFRSUdWeXh4YnJ5d05OU1hOOG5rWEo4RG9GeTIyRTNQZkJOVDVjNkVzVTU1Z1BPdTBNd2JFMmlJLTJyUWFSMllTTnRpWmR4ZlBzUlNHRzdYS0k0dzdJVldjb1pzbmI2dkRreDVJTTRtOU1iYkx5aHZfbDhoZmdWaHFZSERnNDNWMVE0b254S1lO?oc=5",
-          "source": "news.google.com",
-          "quote": "'Natal Zona Geek: Destino' reúne atrações da cultura pop no Shopping Grande Circular em Manaus"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVNkYnc1NTVETXVGdjNPUDZ5OGU5WWhLQWFHYWlCTHdscmV4YTFkQUJ6dEs1QkQwbVZhOUZsU1JXVl9qaml6WmFRSUdWeXh4YnJ5d05OU1hOOG5rWEo4RG9GeTIyRTNQZkJOVDVjNkVzVTU1Z1BPdTBNd2JFMmlJLTJyUWFSMllTTnRpWmR4ZlBzUlNHRzdYS0k0dzdJVldjb1pzbmI2dkRreDVJTTRtOU1iYkx5aHZfbDhoZmdWaHFZSERnNDNWMVE0b254S1lO?oc=5",
-          "source": "news.google.com",
-          "quote": "'Natal Zona Geek: Destino' reúne atrações da cultura pop no Shopping Grande Circular em Manaus"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://redeondadigital.com.br/destaque/agenda-cultural-shows-teatro-geek",
-          "source": "redeondadigital.com.br",
-          "quote": "eventos geek, toadas, esporte e teatro agitam Manaus"
-        },
-        {
-          "date": "2026-12-12",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOLVNkYnc1NTVETXVGdjNPUDZ5OGU5WWhLQWFHYWlCTHdscmV4YTFkQUJ6dEs1QkQwbVZhOUZsU1JXVl9qaml6WmFRSUdWeXh4YnJ5d05OU1hOOG5rWEo4RG9GeTIyRTNQZkJOVDVjNkVzVTU1Z1BPdTBNd2JFMmlJLTJyUWFSMllTTnRpWmR4ZlBzUlNHRzdYS0k0dzdJVldjb1pzbmI2dkRreDVJTTRtOU1iYkx5aHZfbDhoZmdWaHFZSERnNDNWMVE0b254S1lO?oc=5",
-          "source": "news.google.com",
-          "quote": "'Natal Zona Geek: Destino' reúne atrações da cultura pop no Shopping Grande Circular em Manaus"
-        },
-        {
-          "date": "2026-12-13",
-          "url": "https://www.amzempauta.com.br/site/noticia/manaus-recebe-evento-geek-gratuito-com-cosplay--k-pop-e-atracoes-natalinas/",
-          "source": "AMZ em Pauta",
-          "quote": "A feirinha geek funcionará diariamente"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://clickmanaus.com.br/evento-gratuito-em-manaus-tera-concursos-de-cosplay-e-shows-de-k-pop/",
-          "source": "Click Manaus",
-          "quote": "Natal Zona Geek será realizado de 16 a 20 de dezembro"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
-          "source": "Rolê Cultural",
-          "quote": "feirinha aberta"
-        }
-      ],
-      "description": "Evento de cultura pop realizado em centro comercial de Manaus com foco no público geek e entusiasta de tecnologia.",
-      "audience": "Público gamer, fãs de cultura pop e colecionadores."
-    },
-    {
-      "topic_key": "tendencias gastronomicas virais",
-      "title": "Morango Cravejado",
-      "region": "Brasil",
-      "date": "2026-12-15",
-      "ideas": [
-        "Cortador de morango multifuncional",
-        "Suporte organizador de confeitaria para bancada",
-        "Molde de silicone personalizado para bombons recheados",
-        "Expositor decorativo para doces de vitrine",
-        "Cortador de morango formato coração",
-        "Display decorativo para exibição de doces",
-        "Suporte organizador de granulados e confeitos",
-        "Molde de silicone para estrutura de morango",
-        "Molde de silicone para modelar morangos cravejados em biscuit ou resina",
-        "Suporte organizador para espetos de frutas",
-        "Expositor de sobremesas para mesas temáticas",
-        "Cortador de formato personalizado para decoração de doces",
-        "Cortador de massa no formato de morango",
-        "Forma de silicone personalizada para doces",
-        "Expositor decorativo para sobremesas de confeitaria",
-        "Carimbo para doces com design de morango",
-        "Cortador de morango com formato temático para culinária",
-        "Suporte organizador para montagem e exposição de doces",
-        "Carimbos de confeitaria para decorar embalagens de sobremesas",
-        "Cortador de morangos ergonômico",
-        "Suporte para banho de chocolate de morangos",
-        "Potes organizadores para ingredientes de confeitaria",
-        "Miniatura decorativa autoral"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/",
-      "source": "Google Brasil",
-      "category": "Memes",
-      "horizon": "experimental",
-      "relevance": "Interesse anual em buscas; não comprova demanda atual ou vendas.",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-          "source": "iclnoticias.com.br",
-          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://www.facebook.com/tvtecjundiai/videos/o-que-mais-bombou-no-seu-feed-este-ano-o-tiktok-divulgou-a-retrospectiva-oficial/1803131034110322",
-          "source": "www.facebook.com",
-          "quote": "o morango cravejado garantiu o primeiro lugar entre as maiores tendências da plataforma"
-        },
-        {
-          "date": "2026-12-13",
-          "url": "https://g1.globo.com/tecnologia/noticia/2026/12/04/tiktok-retrospectiva.ghtml",
-          "source": "g1.globo.com",
-          "quote": "A sobremesa ganhou inúmeras versões, impulsionou vídeos de culinária e se espalhou rapidamente pelas redes sociais."
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://www.estadao.com.br/tecmundo/big-techs/six-seven-haaland-gta-6-e-mais-tiktok-revela-retrospectiva-de-temas-que-bombaram-em-2026",
-          "source": "www.estadao.com.br",
-          "quote": "1. Morango Cravejado;"
-        },
-        {
-          "date": "2026-12-13",
-          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-          "source": "iclnoticias.com.br",
-          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar, ganhou diferentes versões"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
-          "source": "newsroom.tiktok.com",
-          "quote": "a comunidade ficou apaixonada por uma nova receita de doce com morangos"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/",
-          "source": "Google Brasil",
-          "quote": "morango cravejado"
-        }
-      ],
-      "description": "Uma receita viral de doce que utiliza morangos envoltos em brigadeiro e coberturas crocantes, dominando o interesse culinário nas redes sociais.",
-      "audience": "Confeiteiros amadores e empreendedores de doces artesanais"
-    },
-    {
-      "title": "O Quebra-Nozes",
-      "topic_key": "quebra-nozes",
-      "region": "Manaus",
-      "category": "Cultura",
-      "date": "2026-12-15",
-      "ideas": [
-        "Lembranças de dança autorais",
-        "Lembranças de dança",
-        "Lembrança de dança autoral"
-      ],
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "source": "O Hype",
-      "url": "https://www.ohype.com.br/manaus?quando=semana",
-      "observations": [
-        {
-          "date": "2026-12-13",
-          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
-          "source": "Vamos",
-          "quote": "O Quebra-Nozes"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://www.vamoseventos.com/manaus/semana/2026-12-14",
-          "source": "Vamos Eventos",
-          "quote": "O Quebra-Nozes"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://www.ohype.com.br/manaus?quando=semana",
-          "source": "O Hype",
-          "quote": "O Quebra Nozes 2026"
-        }
-      ]
-    },
-    {
-      "topic_key": "pets-natal",
-      "title": "Produtos para pets no Natal",
-      "region": "Brasil",
-      "ideas": [
-        "Organizador de acessórios fora do alcance animal",
-        "Organizador de guias"
-      ],
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "38% Produtos para pets"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "Produtos para pets"
-        }
-      ],
-      "date": "2026-12-15",
-      "category": "Utilidades",
-      "source": "Globo/Pinion",
-      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-      "horizon": "sazonal",
-      "relevance": "Intenção declarada de compra da categoria; não comprova vendas do produto sugerido."
-    },
-    {
-      "topic_key": "gta-vi",
-      "title": "GTA VI",
-      "region": "Brasil",
-      "ideas": [
-        "Diorama urbano autoral",
-        "Diorama urbano modular"
-      ],
-      "observations": [
-        {
-          "date": "2026-12-14",
-          "url": "https://nossocla.com.br/trends/edicao/2026-12-14",
-          "source": "Nosso Clã",
-          "quote": "gta vi1000+ buscas"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/",
-          "source": "Google Brasil",
-          "quote": "GTA 6"
-        }
-      ],
-      "date": "2026-12-15",
-      "category": "Games",
-      "source": "Google Brasil",
-      "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/",
-      "horizon": "médio",
-      "relevance": "Interesse anual em buscas; não comprova demanda atual ou vendas."
-    },
-    {
-      "topic_key": "eventos esportivos globais",
-      "title": "Mundial de Futebol",
-      "region": "Brasil",
-      "date": "2026-12-15",
-      "ideas": [
-        "Troféu miniatura de futebol articulado",
-        "Suporte de mesa para celular com tema de estádio",
-        "Chaveiro personalizado com placa de identificação de time",
-        "Molde para cortador de biscoito em formato de bola de futebol",
-        "Organizador de mesa modular com cores de seleções",
-        "Chaveiro temático da taça FIFA",
-        "Suporte de celular para mesa com formato de chuteira",
-        "Mini troféu decorativo",
-        "Expositor de álbuns"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/",
-      "source": "Google Brasil",
-      "category": "Esportes",
-      "horizon": "médio",
-      "relevance": "Interesse anual em buscas; não comprova demanda atual ou vendas.",
-      "observations": [
-        {
-          "date": "2026-12-13",
-          "url": "https://jornaldeminas.com.br/tiktok-mostra-o-que-mais-fez-sucesso-em-2026-confira-rankings-g1",
-          "source": "jornaldeminas.com.br",
-          "quote": "O levantamento aponta o futebol como um dos protagonistas das conversas, impulsionado pelo Mundial"
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://www.estadao.com.br/tecmundo/big-techs/six-seven-haaland-gta-6-e-mais-tiktok-revela-retrospectiva-de-temas-que-bombaram-em-2026",
-          "source": "www.estadao.com.br",
-          "quote": "1. Copa do Mundo FIFA 2026;"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/",
-          "source": "Google Brasil",
-          "quote": "álbum da Copa 2026"
-        }
-      ],
-      "description": "A Copa do Mundo de 2026 é um dos eventos esportivos de maior impacto cultural e comercial no Brasil em 2026.",
-      "audience": "Torcedores de futebol e colecionadores de itens esportivos"
-    },
-    {
-      "topic_key": "meme-67",
-      "region": "Brasil",
-      "title": "Meme 67",
-      "category": "Memes",
-      "date": "2026-12-15",
-      "ideas": [
-        "Chaveiro numérico autoral"
-      ],
-      "horizon": "experimental",
-      "relevance": "Interesse anual em buscas; não comprova demanda atual ou vendas.",
-      "source": "Google Brasil",
-      "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://blog.google/intl/pt-br/produtos/as-buscas-do-ano-2026/",
-          "source": "Google Brasil",
-          "quote": "meme “67”"
-        }
-      ]
-    },
-    {
-      "topic_key": "feira-movel-jp",
-      "region": "Brasil",
-      "title": "Feira Móvel João Pessoa",
-      "category": "Comércio",
-      "date": "2026-12-15",
-      "ideas": [
-        "Expositor comercial",
-        "identificador de preço"
-      ],
-      "horizon": "curto",
-      "relevance": "Evento anunciado; oportunidade de prospecção, sem vendas comprovadas.",
-      "source": "NC News",
-      "url": "https://ncnews.com.br/2026/12/15/feira-movel-joao-pessoa-dezembro-jardim-oceania/",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://ncnews.com.br/2026/12/15/feira-movel-joao-pessoa-dezembro-jardim-oceania/",
-          "source": "NC News",
-          "quote": "produtos artesanais"
-        }
-      ]
-    },
-    {
-      "topic_key": "livros-natal",
-      "region": "Brasil",
-      "title": "Livros no Natal",
-      "category": "Cultura",
-      "date": "2026-12-15",
-      "ideas": [
-        "Marcador de páginas autoral"
-      ],
-      "horizon": "sazonal",
-      "relevance": "Intenção declarada de compra da categoria; não comprova vendas do produto sugerido.",
-      "source": "Globo/Pinion",
-      "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://gente.globo.com/colecao/tendencias-de-consumo/infografico/natal-e-ano-novo-2026-como-o-brasileiro-festeja-e-consome.ghtml",
-          "source": "Globo/Pinion",
-          "quote": "Livros"
-        }
-      ]
-    },
-    {
-      "topic_key": "organizacao residencial",
-      "title": "Organização de Ferramentas e Garagem",
-      "region": "Brasil",
-      "date": "2026-12-15",
-      "ideas": [
-        "Suporte de parede para parafusadeiras elétricas",
-        "Organizador modular de pontas (bits) e brocas",
-        "Suporte fixo para fitas métricas e esquadros",
-        "Clips organizadores de cabos e extensões",
-        "Suportes organizadores modulares para mesa",
-        "Ganchos de parede decorativos e funcionais",
-        "Divisórias de gaveta ajustáveis",
-        "Divisórias modulares para gavetas de talheres"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.amazon.com/-/es/Los-m%C3%A1s-vendidos-Almacenamiento-y-Organizaci%C3%B3n-del-Hogar/zgbs/hi/13400631",
-      "source": "www.amazon.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Produtos simples de fabricação em FDM com alto valor agregado em utilidade doméstica.",
-      "observations": [
-        {
-          "date": "2026-12-12",
-          "url": "https://www.amazon.com/-/es/Los-m%C3%A1s-vendidos-Almacenamiento-y-Organizaci%C3%B3n-del-Hogar/zgbs/hi/13400631",
-          "source": "www.amazon.com",
-          "quote": "4 Drill Holders 4-Outlet Power Strip, Christmas Anniversary Birthday Gifts for Men Dad, Tool Storage Rack for Garage Workshop"
-        },
-        {
-          "date": "2026-12-13",
-          "url": "https://centraldovarejo.com.br/produtos-mais-vendidos-na-shopee-saiba-quais-sao",
-          "source": "centraldovarejo.com.br",
-          "quote": "Estantes, mesas e cadeiras, especialmente modelos que economizam espaço, como prateleiras e sofás-camas, são extremamente populares."
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://blog.irroba.com.br/o-que-mais-vende-na-shopee-guia-para-2026",
-          "source": "blog.irroba.com.br",
-          "quote": "Caixas organizadoras, divisórias de gaveta e cabideiros prometem transformar espaços pequenos em ambientes funcionais."
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://gosmarter.com.br/produtos-mais-vendidos-marketplace-2026",
-          "source": "gosmarter.com.br",
-          "quote": "Em 2026, organização e praticidade seguem como motores de compra por impulso."
-        },
-        {
-          "date": "2026-12-14",
-          "url": "https://cesardigitalfacility.com.br/2026/06/30/top-10-produtos-para-organizar-sua-casa-gastando-pouco-em-2026-guia-completo-com-excelente-custo-beneficio",
-          "source": "cesardigitalfacility.com.br",
-          "quote": "As colmeias organizadoras continuam entre os produtos mais vendidos para organização doméstica. Elas permitem separar roupas íntimas, meias, camisetas, roupas infantis e acessórios"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://www.mercadolivre.com.br/blog/mais-vendidos/suportes-controles-remotos",
-          "source": "www.mercadolivre.com.br",
-          "quote": "o ano em que a organização dos seus eletrônicos finalmente se tornará realidade, e isso começa com os Suportes para controles remotos"
-        },
-        {
-          "date": "2026-12-15",
-          "url": "https://lista.mercadolivre.com.br/organizador-de-controle-remoto",
-          "source": "lista.mercadolivre.com.br",
-          "quote": "Organizadores para Controle Remoto de Parede"
-        }
-      ],
-      "description": "A organização de controles remotos e periféricos de TV é uma tendência de consumo constante em todo o Brasil.",
-      "audience": "Donos de casa e entusiastas de organização"
-    },
-    {
-      "topic_key": "culinaria e festividades natalinas",
-      "title": "Ceia de Natal 2026",
-      "region": "Manaus",
-      "date": "2026-12-15",
-      "ideas": [
-        "Cortadores de biscoito temáticos (formatos de estrela, árvore, sino)",
-        "Moldes de silicone para chocolates em formato de pinheiro",
-        "Enfeites de mesa personalizados em PLA (renas, Papai Noel)",
-        "Suportes decorativos para velas de mesa de jantar"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2bGxhY0hyNVVlNmVtcXZIa2x0MmNJaDNIVGJ0b0YybFJVTFlLX1JtNXU5VmxsU3N2OFhlbmxJak1OREZFUzJrWmJOaVFWYzNrRXFxZm9QcnVBZ0V5Rno2ZHdxUkE2NWVoOVVEejVHSDBaNWpObUxnT194TkM?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "O barateamento da ceia permite que consumidores invistam em itens de decoração personalizados de baixo custo.",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2bGxhY0hyNVVlNmVtcXZIa2x0MmNJaDNIVGJ0b0YybFJVTFlLX1JtNXU5VmxsU3N2OFhlbmxJak1OREZFUzJrWmJOaVFWYzNrRXFxZm9QcnVBZ0V5Rno2ZHdxUkE2NWVoOVVEejVHSDBaNWpObUxnT194TkM?oc=5",
-          "source": "news.google.com",
-          "quote": "Pesquisa do Procon Manaus aponta redução de 9,3% no valor médio da ceia de Natal em 2026"
-        }
-      ],
-      "description": "Redução no custo da ceia de Natal em Manaus, sinalizando um cenário favorável para consumo doméstico.",
-      "audience": "Famílias de Manaus e decoradores domésticos"
-    },
-    {
-      "topic_key": "empreendedorismo e renda extra",
-      "title": "Produção Artesanal de Panetone",
-      "region": "Manaus",
-      "date": "2026-12-15",
-      "ideas": [
-        "Embalagens plásticas modulares personalizadas para presente",
-        "Gabaritos (stencils) para decoração em pó de açúcar",
-        "Suportes para exposição de panetones (displays)",
-        "Ferramentas de precisão para corte de massa artesanal"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHlYckF0bjFfNjQ5Wm51TU1ILXl4U1hSX0diZDl1SlN3Z09NWmNvY05zTUNQbDlZX2xDdmZvaXdmdThObndFeHpmZ1pOQTJLVWN5SHpGdloxeWJMekQ2SEVHbWFFdnZfc1NScURYZ05OM3k4MFdsek10eDhNcmhDNlVMS2ZWZTB5YXY0Q1FtRmMxZllrNEhtNnd0amFQb08xZmN1NHBQUE9KOVJiTEJwekUta1pQdWZWcTVhampKdjhjTUk?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "A demanda por acessórios de baixo custo para melhorar a apresentação de produtos artesanais está em alta na região.",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHlYckF0bjFfNjQ5Wm51TU1ILXl4U1hSX0diZDl1SlN3Z09NWmNvY05zTUNQbDlZX2xDdmZvaXdmdThObndFeHpmZ1pOQTJLVWN5SHpGdloxeWJMekQ2SEVHbWFFdnZfc1NScURYZ05OM3k4MFdsek10eDhNcmhDNlVMS2ZWZTB5YXY0Q1FtRmMxZllrNEhtNnd0amFQb08xZmN1NHBQUE9KOVJiTEJwekUta1pQdWZWcTVhampKdjhjTUk?oc=5",
-          "source": "news.google.com",
-          "quote": "Panetone artesanal é opção de renda extra para comunidade de Manaus"
-        }
-      ],
-      "description": "Comunidades locais em Manaus utilizam o panetone artesanal como estratégia de renda extra.",
-      "audience": "Empreendedores locais e produtores de alimentos artesanais"
-    },
-    {
-      "topic_key": "tecnologia e sustentabilidade",
-      "title": "Armazenamento de Energia e Baterias",
-      "region": "Manaus",
-      "date": "2026-12-15",
-      "ideas": [
-        "Suportes para células de baterias 18650 em plástico ABS",
-        "Caixas organizadoras modulares para bancos de baterias DIY",
-        "Conectores de isolamento elétrico para protótipos de energia",
-        "Capas de proteção para módulos de baterias portáteis"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQLXlrS0I0R0NQRjctUmFCa2RpRy1qMXhrYVZPcmN0T3hONlJmanIwVm5aTC1JcTlDWVNReVFubU5jSDAzdDNmbVkwb3BKNnV5OTY4Z3RhUnpEXzA1eGRKNU5fWUFFUnJZQjcwU0hFRXM3cnhTU0tKU2pTQzI0N3c0UEphaFJMYUxsY1Ixa244SEsyZWpVSmQzRGRvR1lsYkJTWlpJQXJ4R1luOUZCOHVTNjdOc3NXbWxXSEJUcTBaOHFPYVgzZjd0bzZZWDlJZlV5WDV1V2kwR0d4dWxmRHdZSDVBcElUNml1eWkyNnRDT0xpdld6aWZhc2lZbGItRHU5aFB3ODVpaWZtbnVjQ2fSAZwCQVVfeXFMUHRzeTBsSUpYNW55VEVXZ1c2QlMzNmRzQ1hadUpNUXBUMTZKZGo5TVpOZFlDcGlzZmFsNEMySjZLcmZweVJmYjFXOU50RFd6R1BnTm1pVl9jeXQ2LTgzal9oeS15WVJtaWxROFpEbUlPZkItZmhlT1h2Y3cxRm1haDFJRldRenFXX3JGeTFXQWVnR2wtUVJleWZYNTJkcE1JU2o3Si1XYU1uM1VSS1pzaWxVdWQ0RHFnTnp0VW1jcXlJZ2d0M3FnMUVWS2RFT1FNM2psaDlMbU1FaW0wYU1EZERyRXpRNmpJQU1aM0piOHgxV2RJdGt3cloxbG5OUHdjbkFURTF6a2I0VU9fZkZlZEJnQ3luY2psajRiV24?oc=5",
-      "source": "news.google.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Cria uma necessidade por acessórios de montagem e gabinetes protótipos para novas soluções energéticas regionais.",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQLXlrS0I0R0NQRjctUmFCa2RpRy1qMXhrYVZPcmN0T3hONlJmanIwVm5aTC1JcTlDWVNReVFubU5jSDAzdDNmbVkwb3BKNnV5OTY4Z3RhUnpEXzA1eGRKNU5fWUFFUnJZQjcwU0hFRXM3cnhTU0tKU2pTQzI0N3c0UEphaFJMYUxsY1Ixa244SEsyZWpVSmQzRGRvR1lsYkJTWlpJQXJ4R1luOUZCOHVTNjdOc3NXbWxXSEJUcTBaOHFPYVgzZjd0bzZZWDlJZlV5WDV1V2kwR0d4dWxmRHdZSDVBcElUNml1eWkyNnRDT0xpdld6aWZhc2lZbGItRHU5aFB3ODVpaWZtbnVjQ2fSAZwCQVVfeXFMUHRzeTBsSUpYNW55VEVXZ1c2QlMzNmRzQ1hadUpNUXBUMTZKZGo5TVpOZFlDcGlzZmFsNEMySjZLcmZweVJmYjFXOU50RFd6R1BnTm1pVl9jeXQ2LTgzal9oeS15WVJtaWxROFpEbUlPZkItZmhlT1h2Y3cxRm1haDFJRldRenFXX3JGeTFXQWVnR2wtUVJleWZYNTJkcE1JU2o3Si1XYU1uM1VSS1pzaWxVdWQ0RHFnTnp0VW1jcXlJZ2d0M3FnMUVWS2RFT1FNM2psaDlMbU1FaW0wYU1EZERyRXpRNmpJQU1aM0piOHgxV2RJdGt3cloxbG5OUHdjbkFURTF6a2I0VU9fZkZlZEJnQ3luY2psajRiV24?oc=5",
-          "source": "news.google.com",
-          "quote": "O armazenamento de energia pode dar origem a uma nova cadeia de fornecedores no Polo Industrial de Manaus?"
-        }
-      ],
-      "description": "Discussão sobre o futuro da cadeia de fornecedores para armazenamento de energia no Polo Industrial de Manaus.",
-      "audience": "Técnicos, engenheiros e entusiastas de eletrônica"
-    },
-    {
-      "topic_key": "cultura geek e cosplay",
-      "title": "Evento Geek Manaus",
-      "region": "Manaus",
-      "date": "2026-12-15",
-      "ideas": [
-        "Acessórios de cosplay (adereços, joias de personagens)",
-        "Stands de mesa personalizados para decoração",
-        "Tokens de jogos de tabuleiro impressos",
-        "Organizadores de cartas de jogos (TCG)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHVDY09ieTdFclNGLXdTQktaYlZtX01XUnp4MEdVRjZ3d0lTdFJldmdDSXVlMEFiX0QySHpNbVdXbFBjbmtaUHpCak9KZUF2dkNRUkdjVXFSTmwtRE13Uk9KX2ttblFVR3czZHl4cmJYZGw2QlltQlM4RzhHaS1EbWR6dXNoNW53QW9CdXZDLVpYS3p2YnRKcV9KWlpEYjJsbVJnWG1WQ1VkRUUwY2FXTlhnV0VPYTZTM1BV?oc=5",
-      "source": "news.google.com",
-      "category": "Games",
-      "horizon": "sazonal",
-      "relevance": "O mercado de acessórios para cosplay é um nicho direto para impressão 3D de alta qualidade.",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObHVDY09ieTdFclNGLXdTQktaYlZtX01XUnp4MEdVRjZ3d0lTdFJldmdDSXVlMEFiX0QySHpNbVdXbFBjbmtaUHpCak9KZUF2dkNRUkdjVXFSTmwtRE13Uk9KX2ttblFVR3czZHl4cmJYZGw2QlltQlM4RzhHaS1EbWR6dXNoNW53QW9CdXZDLVpYS3p2YnRKcV9KWlpEYjJsbVJnWG1WQ1VkRUUwY2FXTlhnV0VPYTZTM1BV?oc=5",
-          "source": "news.google.com",
-          "quote": "Em dezembro, Manaus recebe evento geek gratuito com concursos de cosplay e shows de K-pop"
-        }
-      ],
-      "description": "Encontro dedicado ao público geek com foco em cosplay e música, promovendo a integração e exposição de produtos criativos.",
-      "audience": "Cosplayers e entusiastas de cultura pop japonesa e games."
-    },
-    {
-      "topic_key": "impressao 3d e datas comemorativas",
-      "title": "Presentes personalizados de Natal",
-      "region": "Brasil",
-      "date": "2026-12-15",
-      "ideas": [
-        "Enfeites de Natal customizados",
-        "Suportes temáticos para eletrônicos",
-        "Organizadores de mesa personalizados",
-        "Brinquedos articulados"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVzRqckhIQUlvUGtYUjl1YnJUWkxmR2dkZ2QzM292SHlCYlVQRGJXUXp2OV8zYmk4ckRLa0dKUktBWEVlY1l4UXRvcEkwZ2MySFVHRk13STFGTnBTaUFXQS1IcjdZcjlyc0ZxRDBQSWIzdlJUWkJrOFdiS0FLVjVRd3FQNlhKTElQZ19obnNxNkk1TWtRa0FPXy1FdkFvUjFNRUVMNHd3RTNMeFZyLTI1MVpzck5ScHRVLUdLejJoSDRndw?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por produtos exclusivos no final do ano.",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVzRqckhIQUlvUGtYUjl1YnJUWkxmR2dkZ2QzM292SHlCYlVQRGJXUXp2OV8zYmk4ckRLa0dKUktBWEVlY1l4UXRvcEkwZ2MySFVHRk13STFGTnBTaUFXQS1IcjdZcjlyc0ZxRDBQSWIzdlJUWkJrOFdiS0FLVjVRd3FQNlhKTElQZ19obnNxNkk1TWtRa0FPXy1FdkFvUjFNRUVMNHd3RTNMeFZyLTI1MVpzck5ScHRVLUdLejJoSDRndw?oc=5",
-          "source": "news.google.com",
-          "quote": "Impressão 3D ganha espaço como alternativa para presentes personalizados neste Natal"
-        }
-      ],
-      "description": "O uso de impressão 3D está em ascensão como alternativa para criação de presentes de Natal personalizados.",
-      "audience": "Consumidores buscando presentes únicos e artesãos."
-    },
-    {
-      "topic_key": "tendencias de modelagem 3d",
-      "title": "Modelos populares de impressão 3D em 2026",
-      "region": "Brasil",
-      "date": "2026-12-15",
-      "ideas": [
-        "Cenários dobráveis para jogos de RPG",
-        "Ovos de dragão decorativos",
-        "Peças articuladas",
-        "Miniaturas modulares"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN3Vjd092WDBURXNhSXVndzdHX3F6UVFkZGxKelVTTjB1RzRsS3NRb2VfZWFSNjBOaDZwZnJrblVZVHRDcWl4dGNEWms4cTRNU3VFcFhyUXZFWkd5NTdwTEFxbm9henl4TlV3Y085VUo4SjloMnVBbm5SYlJyR0U?oc=5",
-      "source": "news.google.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Produtos com apelo de mercado validado por métricas de popularidade.",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN3Vjd092WDBURXNhSXVndzdHX3F6UVFkZGxKelVTTjB1RzRsS3NRb2VfZWFSNjBOaDZwZnJrblVZVHRDcWl4dGNEWms4cTRNU3VFcFhyUXZFWkd5NTdwTEFxbm9henl4TlV3Y085VUo4SjloMnVBbm5SYlJyR0U?oc=5",
-          "source": "news.google.com",
-          "quote": "10 modelos de impressão 3D populares em 2026: do ovo de dragão ao cenário dobrável para jogos de mesa"
-        }
-      ],
-      "description": "Existem modelos específicos que dominam a preferência do mercado de impressão 3D em 2026.",
-      "audience": "Entusiastas de jogos e colecionadores."
     }
   ],
   "coverage": {
     "queries_planned": 16,
-    "indexed_results": 496,
-    "rss_results": 203,
+    "indexed_results": 497,
+    "rss_results": 204,
     "rss_feeds_ok": 7,
     "new_evidence": 0,
     "niches": [
-      "organização de ferramentas manicure",
-      "suportes de plantas",
-      "organização cozinha banheiro lavanderia",
-      "acessórios automotivos não críticos",
-      "setup gamer controles consoles"
+      "organização cabos eletrônica",
+      "expositores comércio restaurantes",
+      "cosméticos maquiagem salão",
+      "jardinagem vasos irrigação",
+      "pets acessórios não alimentares"
     ],
-    "date": "2026-12-16"
+    "date": "2026-12-17"
   }
 }
