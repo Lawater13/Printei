@@ -1067,20 +1067,21 @@
       "topic_key": "eventos geek cosplay e musica",
       "title": "Natal Zona Geek",
       "region": "Manaus",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "ideas": [
         "Acessórios para cosplay (tiaras, broches, emblemas)",
         "Stands de exibição para action figures de artistas de K-pop",
         "Marcadores de página com temática de animes",
         "Porta-PIX para feirantes",
-        "Expositores universais e porta-PIX"
+        "Expositores universais e porta-PIX",
+        "Expositores universais"
       ],
       "action": "Validar procura, dimensão e licença comercial antes de produzir.",
       "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
       "source": "Rolê Cultural",
       "category": "Cultura",
       "horizon": "curto",
-      "relevance": "Evento 16–20/12",
+      "relevance": "Evento até 20/12",
       "observations": [
         {
           "date": "2026-12-16",
@@ -1099,6 +1100,12 @@
           "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
           "source": "Rolê Cultural",
           "quote": "feirinha aberta das 10h às 21h"
+        },
+        {
+          "date": "2026-12-18",
+          "url": "https://rolecultural.com.br/ultimas-noticias/natal-geek-em-manaus-tem-cosplay-e-batalha-de-dublagem/",
+          "source": "Rolê Cultural",
+          "quote": "feirinha aberta das 10h às 21h"
         }
       ],
       "description": "Evento multitemático de cultura asiática e geek realizado em dezembro em Manaus.",
@@ -1109,17 +1116,18 @@
       "topic_key": "jj-plaza",
       "region": "Manaus",
       "category": "Games",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "ideas": [
         "Suporte para controles",
         "Suporte universal de controle",
         "Suporte de controle",
-        "Suportes universais de controle"
+        "Suportes universais de controle",
+        "Bandejas de dados e organizadores de tabuleiro"
       ],
       "horizon": "curto",
-      "relevance": "Agenda de 18–19/12",
-      "source": "Comitê Ultra Nerd",
-      "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+      "relevance": "Evento 18–19/12; foco analógico",
+      "source": "Sympla",
+      "url": "https://www.sympla.com.br/evento/jj-plaza-joga-junto-no-manaus-plaza-shopping/3663022",
       "observations": [
         {
           "date": "2026-12-13",
@@ -1150,6 +1158,12 @@
           "url": "https://comiteultranerd.com.br/eventos/manaus-am",
           "source": "Comitê Ultra Nerd",
           "quote": "18/12 a 19/12"
+        },
+        {
+          "date": "2026-12-18",
+          "url": "https://www.sympla.com.br/evento/jj-plaza-joga-junto-no-manaus-plaza-shopping/3663022",
+          "source": "Sympla",
+          "quote": "jogos analógicos"
         }
       ]
     },
@@ -1158,16 +1172,17 @@
       "topic_key": "old-geek",
       "region": "Manaus",
       "category": "Cultura",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "ideas": [
         "Expositor de colecionáveis",
         "Bases modulares para colecionáveis",
         "Base para colecionáveis",
         "Base modular para colecionáveis",
-        "Bases para colecionáveis"
+        "Bases para colecionáveis",
+        "Bases de colecionáveis"
       ],
       "horizon": "curto",
-      "relevance": "Agenda de 28/12",
+      "relevance": "Evento 28/12",
       "source": "Comitê Ultra Nerd",
       "url": "https://comiteultranerd.com.br/eventos/manaus-am",
       "observations": [
@@ -1200,6 +1215,466 @@
           "url": "https://comiteultranerd.com.br/eventos/manaus-am",
           "source": "Comitê Ultra Nerd",
           "quote": "Evento Old Geek 2026"
+        },
+        {
+          "date": "2026-12-18",
+          "url": "https://comiteultranerd.com.br/eventos/manaus-am",
+          "source": "Comitê Ultra Nerd",
+          "quote": "Old Geek 2026"
+        }
+      ]
+    },
+    {
+      "topic_key": "vingadores-destino",
+      "title": "Vingadores",
+      "region": "Brasil",
+      "category": "Cultura",
+      "date": "2026-12-18",
+      "ideas": [
+        "Bases universais para figuras",
+        "Bases universais de colecionáveis"
+      ],
+      "horizon": "curto",
+      "relevance": "Monitoramento social 17/12",
+      "source": "Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-17",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+          "source": "Nosso Clã",
+          "quote": "vingadores"
+        },
+        {
+          "date": "2026-12-18",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-17",
+          "source": "Nosso Clã",
+          "quote": "vingadores"
+        }
+      ]
+    },
+    {
+      "topic_key": "gatos-brasil",
+      "title": "Gatos Brasil",
+      "region": "Brasil",
+      "category": "Pets",
+      "date": "2026-12-18",
+      "ideas": [
+        "Organizador de acessórios pet",
+        "Silhuetas decorativas personalizadas"
+      ],
+      "horizon": "curto",
+      "relevance": "Hashtag reportada 17/12",
+      "source": "Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-17",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
+          "source": "Nosso Clã",
+          "quote": "#gatosbrasil"
+        },
+        {
+          "date": "2026-12-18",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-17",
+          "source": "Nosso Clã",
+          "quote": "#gatosbrasil"
+        }
+      ]
+    },
+    {
+      "title": "Sábado Geek Samsung",
+      "topic_key": "sabado-geek-samsung",
+      "region": "Manaus",
+      "category": "Tecnologia",
+      "date": "2026-12-18",
+      "ideas": [
+        "Caixas para cartas e suportes gamer"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 19/12",
+      "source": "Sympla",
+      "url": "https://www.sympla.com.br/evento/sabado-geek-by-samsung-a-ultima-edicao-de-2026/3678253",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://www.sympla.com.br/evento/sabado-geek-by-samsung-a-ultima-edicao-de-2026/3678253",
+          "source": "Sympla",
+          "quote": "campeonato de TCG com premiações"
+        }
+      ]
+    },
+    {
+      "title": "Concerto Natalino no Mirante Lúcia Almeida",
+      "topic_key": "concerto-mirante",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-18",
+      "ideas": [
+        "Organizadores de partituras"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 18/12",
+      "source": "Portal M24",
+      "url": "https://manaus24h.com/concerto-no-mirante-quebra-nozes-e-feiras-veja-opcoes-para-esta-sexta-feira-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://manaus24h.com/concerto-no-mirante-quebra-nozes-e-feiras-veja-opcoes-para-esta-sexta-feira-em-manaus/",
+          "source": "Portal M24",
+          "quote": "concerto natalino gratuito"
+        }
+      ]
+    },
+    {
+      "title": "O Quebra-Nozes",
+      "topic_key": "quebra-nozes",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-18",
+      "ideas": [
+        "Enfeites de balé autorais"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 18–20/12",
+      "source": "Secretaria de Cultura AM",
+      "url": "https://cultura.am.gov.br/wp-content/uploads/2026/12/02-PROGRAMACAO-EXTERNA-DE-DEZEMBRO-Atualizacao-30.11.2026.pdf#page=2",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://cultura.am.gov.br/wp-content/uploads/2026/12/02-PROGRAMACAO-EXTERNA-DE-DEZEMBRO-Atualizacao-30.11.2026.pdf#page=2",
+          "source": "Secretaria de Cultura AM",
+          "quote": "O QUEBRA-NOZES"
+        }
+      ]
+    },
+    {
+      "title": "Doces para o Natal",
+      "topic_key": "doces-natal",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-18",
+      "ideas": [
+        "Lembranças decorativas"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 18/12",
+      "source": "Portal M24",
+      "url": "https://manaus24h.com/concerto-no-mirante-quebra-nozes-e-feiras-veja-opcoes-para-esta-sexta-feira-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://manaus24h.com/concerto-no-mirante-quebra-nozes-e-feiras-veja-opcoes-para-esta-sexta-feira-em-manaus/",
+          "source": "Portal M24",
+          "quote": "Doces para o Natal"
+        }
+      ]
+    },
+    {
+      "title": "Mundo Azul Natalino",
+      "topic_key": "mundo-azul-natalino",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-18",
+      "ideas": [
+        "Marcadores de livros musicais"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 19/12",
+      "source": "Trota Mundos",
+      "url": "https://otrotamundos.com/o-que-fazer-em-manaus-19-e-20-de-dezembro/",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://otrotamundos.com/o-que-fazer-em-manaus-19-e-20-de-dezembro/",
+          "source": "Trota Mundos",
+          "quote": "sessão adaptada de 30 minutos"
+        }
+      ]
+    },
+    {
+      "title": "Cristo Ribeirinho",
+      "topic_key": "cristo-ribeirinho",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-18",
+      "ideas": [
+        "Decoração regional autoral"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 22–23/12",
+      "source": "Secretaria de Cultura AM",
+      "url": "https://cultura.am.gov.br/wp-content/uploads/2026/12/02-PROGRAMACAO-EXTERNA-DE-DEZEMBRO-Atualizacao-30.11.2026.pdf#page=2",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://cultura.am.gov.br/wp-content/uploads/2026/12/02-PROGRAMACAO-EXTERNA-DE-DEZEMBRO-Atualizacao-30.11.2026.pdf#page=2",
+          "source": "Secretaria de Cultura AM",
+          "quote": "CRISTO RIBEIRINHO"
+        }
+      ]
+    },
+    {
+      "title": "Feira Encantada de Natal",
+      "topic_key": "feira-encantada-natal",
+      "region": "Manaus",
+      "category": "Comércio",
+      "date": "2026-12-18",
+      "ideas": [
+        "Porta-PIX e etiquetas de preço"
+      ],
+      "horizon": "curto",
+      "relevance": "Programação municipal até 13/01",
+      "source": "Prefeitura de Manaus",
+      "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://www.manaus.am.gov.br/semcom/prefeitura-semtepi-feiradenatal/",
+          "source": "Prefeitura de Manaus",
+          "quote": "Economia Criativa"
+        }
+      ]
+    },
+    {
+      "title": "Vaquejada Piedade Rufino",
+      "topic_key": "vaquejada-piedade-rufino",
+      "region": "Manaus",
+      "category": "Esportes",
+      "date": "2026-12-18",
+      "ideas": [
+        "Chaveiros equestres"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 17–20/12",
+      "source": "Trota Mundos",
+      "url": "https://otrotamundos.com/o-que-fazer-em-manaus-19-e-20-de-dezembro/",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://otrotamundos.com/o-que-fazer-em-manaus-19-e-20-de-dezembro/",
+          "source": "Trota Mundos",
+          "quote": "Vaquejada Parque & Haras Piedade Rufino"
+        }
+      ]
+    },
+    {
+      "title": "Sadhana Yoga",
+      "topic_key": "sadhana-yoga",
+      "region": "Manaus",
+      "category": "Esportes",
+      "date": "2026-12-18",
+      "ideas": [
+        "Identificadores de bolsas"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 19/12",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "108 Saudações do Sol"
+        }
+      ]
+    },
+    {
+      "title": "Workshop Gestão de Conflitos",
+      "topic_key": "workshop-conflitos",
+      "region": "Manaus",
+      "category": "Negócios",
+      "date": "2026-12-18",
+      "ideas": [
+        "Porta-cartões corporativos"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 19/12",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "Gestão de Conflitos Corporativos"
+        }
+      ]
+    },
+    {
+      "title": "Lançamento devocional Estações",
+      "topic_key": "livraria-cpad-estacoes",
+      "region": "Manaus",
+      "category": "Livros",
+      "date": "2026-12-18",
+      "ideas": [
+        "Marcadores de livros"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 19/12",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "LANÇAMENTO DEVOCIONAL ESTAÇÕES"
+        }
+      ]
+    },
+    {
+      "title": "Rock & Symphony",
+      "topic_key": "rock-symphony",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-18",
+      "ideas": [
+        "Organizadores de palhetas"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 19/12",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "ROCK & SYMPHONY"
+        }
+      ]
+    },
+    {
+      "title": "K-Verse",
+      "topic_key": "k-verse",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-18",
+      "ideas": [
+        "Expositores de photocards"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 19/12",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "Especial BTS Arirang World Tour"
+        }
+      ]
+    },
+    {
+      "title": "Swiftmas Time",
+      "topic_key": "swiftmas",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-18",
+      "ideas": [
+        "Expositores de pulseiras"
+      ],
+      "horizon": "curto",
+      "relevance": "Evento 20/12",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "SWIFTMAS TIME"
+        }
+      ]
+    },
+    {
+      "title": "Formato GTA nas redes",
+      "topic_key": "gta-formato-social",
+      "region": "Brasil",
+      "category": "Memes",
+      "date": "2026-12-18",
+      "ideas": [
+        "Dioramas urbanos autorais"
+      ],
+      "horizon": "curto",
+      "relevance": "Formato social reportado 17/12",
+      "source": "Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-17",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-17",
+          "source": "Nosso Clã",
+          "quote": "A versão feminina do GTA 6"
+        }
+      ]
+    },
+    {
+      "title": "Meme de compras online",
+      "topic_key": "meme-compras-online",
+      "region": "Brasil",
+      "category": "Memes",
+      "date": "2026-12-18",
+      "ideas": [
+        "Organizadores de encomendas"
+      ],
+      "horizon": "curto",
+      "relevance": "Relato de viralização 16/12",
+      "source": "Nosso Clã",
+      "url": "https://www.nossocla.com.br/radar/edicao/2026-12-16",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://www.nossocla.com.br/radar/edicao/2026-12-16",
+          "source": "Nosso Clã",
+          "quote": "Mente vazia é oficina do Mercado Livre"
+        }
+      ]
+    },
+    {
+      "title": "Catálogos e IA",
+      "topic_key": "catalogos-ia",
+      "region": "Brasil",
+      "category": "Tecnologia",
+      "date": "2026-12-18",
+      "ideas": [
+        "Expositores para fotos de catálogo"
+      ],
+      "horizon": "curto",
+      "relevance": "Tendência de marketing reportada 16/12",
+      "source": "Nosso Clã",
+      "url": "https://www.nossocla.com.br/radar/edicao/2026-12-16",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://www.nossocla.com.br/radar/edicao/2026-12-16",
+          "source": "Nosso Clã",
+          "quote": "catálogo organizado"
+        }
+      ]
+    },
+    {
+      "title": "Memórias e identidade digital",
+      "topic_key": "memorias-digitais",
+      "region": "Brasil",
+      "category": "Tecnologia",
+      "date": "2026-12-18",
+      "ideas": [
+        "Placas personalizadas a partir de desenhos autorizados"
+      ],
+      "horizon": "curto",
+      "relevance": "Estudo cultural publicado 18/12",
+      "source": "UOL",
+      "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/estudo-sobre-cultura-digital-aponta-oito-tensoes-que-ajudam-a-explicar-o-brasil-de-2026.ghtm",
+      "observations": [
+        {
+          "date": "2026-12-18",
+          "url": "https://economia.uol.com.br/noticias/redacao/2026/12/18/estudo-sobre-cultura-digital-aponta-oito-tensoes-que-ajudam-a-explicar-o-brasil-de-2026.ghtm",
+          "source": "UOL",
+          "quote": "revisitar memórias"
         }
       ]
     },
@@ -2761,50 +3236,6 @@
       ]
     },
     {
-      "topic_key": "vingadores-destino",
-      "title": "Vingadores",
-      "region": "Brasil",
-      "category": "Cinema",
-      "date": "2026-12-16",
-      "ideas": [
-        "Bases universais para figuras"
-      ],
-      "horizon": "experimental",
-      "relevance": "Assunto no X segundo agregador; sem vendas",
-      "source": "Nosso Clã",
-      "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
-          "source": "Nosso Clã",
-          "quote": "vingadores"
-        }
-      ]
-    },
-    {
-      "topic_key": "gatos-brasil",
-      "title": "Gatos Brasil",
-      "region": "Brasil",
-      "category": "Pets",
-      "date": "2026-12-16",
-      "ideas": [
-        "Organizador de acessórios pet"
-      ],
-      "horizon": "experimental",
-      "relevance": "Hashtag destacada por agregador",
-      "source": "Nosso Clã",
-      "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://nossocla.com.br/trends/edicao/2026-12-16",
-          "source": "Nosso Clã",
-          "quote": "#gatosbrasil"
-        }
-      ]
-    },
-    {
       "topic_key": "retrospectiva-social",
       "title": "Retrospectiva anual",
       "region": "Brasil",
@@ -3424,510 +3855,6 @@
       ],
       "description": "Existe uma demanda ativa em Manaus por soluções de organização para profissionais de manicure.",
       "audience": "Manicures e donas de salão de beleza"
-    },
-    {
-      "topic_key": "setup gamer",
-      "title": "Acessórios para ecossistema gamer",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Suporte de mesa para controle",
-        "Suporte de parede para headset",
-        "Suporte vertical para consoles slim",
-        "Organizadores de cabos para mesa"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.olx.com.br/games/acessorios-de-video-game/estado-am/regiao-de-manaus/manaus/dom-pedro",
-      "source": "www.olx.com.br",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "Objetos de design personalizado são altamente valorizados para decoração e organização de setups.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://www.olx.com.br/games/acessorios-de-video-game/estado-am/regiao-de-manaus/manaus/dom-pedro",
-          "source": "www.olx.com.br",
-          "quote": "SUPORTE/APOIO PARA CONTROLES"
-        }
-      ],
-      "description": "O mercado de acessórios para videogames em Manaus movimenta itens de organização para coleções e setups, como suportes de controle.",
-      "audience": "Gamers e colecionadores"
-    },
-    {
-      "topic_key": "mercado gamer brasil",
-      "title": "Crescimento Mercado Gamer",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Suporte de parede para headset",
-        "Base de carregamento de controle",
-        "Organizador de jogos físicos",
-        "Stands personalizados para consoles"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://blog.devrocket.com.br/nichos-que-mais-crescem-no-mercado-livre-em-2026",
-      "source": "blog.devrocket.com.br",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por acessórios de baixo custo fabricáveis em FDM.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://blog.devrocket.com.br/nichos-que-mais-crescem-no-mercado-livre-em-2026",
-          "source": "blog.devrocket.com.br",
-          "quote": "Games aparecem entre as categorias recorrentes nos rankings de produtos mais vendidos. O segmento inclui consoles, controles, jogos, headsets, teclados, mousepads, cadeiras, suportes e itens colecionáveis."
-        }
-      ],
-      "description": "O setor de games mantém alta demanda por acessórios de organização e periféricos que melhoram o setup do usuário.",
-      "audience": "Jogadores de console e PC"
-    },
-    {
-      "topic_key": "copa do mundo",
-      "title": "Copa do Mundo 2026",
-      "region": "Manaus",
-      "date": "2026-12-16",
-      "ideas": [
-        "Chaveiros personalizados da seleção",
-        "Apoiadores de celular com tema de bandeira",
-        "Vuvuzelas ou apitos temáticos",
-        "Suportes para copos com emblemas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://diariodacapital.com/materias/copa-do-mundo-de-2026-impulsiona-comercio-no-centro-de-manaus",
-      "source": "diariodacapital.com",
-      "category": "Esportes",
-      "horizon": "sazonal",
-      "relevance": "Eventos de grande porte geram demanda por itens de conveniência temática de fabricação rápida.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://diariodacapital.com/materias/copa-do-mundo-de-2026-impulsiona-comercio-no-centro-de-manaus",
-          "source": "diariodacapital.com",
-          "quote": "A Copa de 2026 já aquece o comércio em Manaus com alta na venda de produtos e clima de torcida pela Seleção Brasileira"
-        }
-      ],
-      "description": "O clima de Copa do Mundo impulsiona o consumo local de itens temáticos e de torcida em Manaus.",
-      "audience": "Torcedores e público em geral"
-    },
-    {
-      "topic_key": "cultura geek e cosplay",
-      "title": "Cultura Geek",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Action figures modulares",
-        "Cosplay props leves",
-        "Suportes para controle temáticos",
-        "Colares e acessórios geek"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://redeondadigital.com.br/entretenimento/fim-de-semana-tem-show-nacional-k-pop-cultura-geek-gastronomia-e-o-melhor-da-noite-amazonense",
-      "source": "redeondadigital.com.br",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "Público alvo específico que valoriza itens exclusivos e personalizados de nicho.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://redeondadigital.com.br/entretenimento/fim-de-semana-tem-show-nacional-k-pop-cultura-geek-gastronomia-e-o-melhor-da-noite-amazonense",
-          "source": "redeondadigital.com.br",
-          "quote": "A feira gratuita se consolida como o maior ecossistema de inovação, empreendedorismo e cultura geek da região Norte."
-        }
-      ],
-      "description": "Eventos de cultura geek e e-sports em Manaus criam um público engajado na compra de acessórios e itens colecionáveis.",
-      "audience": "Jovens e fãs da cultura pop"
-    },
-    {
-      "topic_key": "cultura japonesa",
-      "title": "Jungle Matsuri 2024",
-      "region": "Manaus",
-      "date": "2026-12-16",
-      "ideas": [
-        "Hashi rest (apoio para hashis) decorativo",
-        "Suportes para celulares com temática oriental",
-        "Acessórios para cosplay (tiaras, suportes de máscara)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://alternativa.co.jp/noticias/comunidade/158935/jungle-matsuri-celebra-cultura-e-gastronomia-japonesa-em-manaus-neste-fim-de-semana",
-      "source": "alternativa.co.jp",
-      "category": "Cultura",
-      "horizon": "sazonal",
-      "relevance": "O nicho de cultura japonesa possui alta demanda por acessórios estéticos e funcionais compatíveis com impressão FDM.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://alternativa.co.jp/noticias/comunidade/158935/jungle-matsuri-celebra-cultura-e-gastronomia-japonesa-em-manaus-neste-fim-de-semana",
-          "source": "alternativa.co.jp",
-          "quote": "Manaus recebe neste fim de semana o Festival Jungle Matsuri de Cultura e Gastronomia Japonesa 2024, que começou na sexta-feira (27) e vai até domingo (29) no Centro de Convenções do Amazonas Vasco Vasques."
-        }
-      ],
-      "description": "Festival de cultura e gastronomia japonesa em Manaus com oficinas e atrações.",
-      "audience": "Entusiastas da cultura oriental e público frequentador de festivais."
-    },
-    {
-      "topic_key": "cultura geek e esportes",
-      "title": "Copa Nihon Bunka",
-      "region": "Manaus",
-      "date": "2026-12-16",
-      "ideas": [
-        "Acessórios de fixação para celulares (tripés simples)",
-        "Dioramas temáticos de futebol/anime",
-        "Brindes personalizados para desfiles cosplay"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://edilenemafra.com/agenda-de-eventos/copa-nihon-bunka-une-futebol-cultura-japonesa-e-atracoes-gratuitas-em-manaus",
-      "source": "edilenemafra.com",
-      "category": "Esportes",
-      "horizon": "sazonal",
-      "relevance": "O cruzamento entre cultura pop e eventos esportivos cria oportunidades para brindes temáticos de pequeno formato.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://edilenemafra.com/agenda-de-eventos/copa-nihon-bunka-une-futebol-cultura-japonesa-e-atracoes-gratuitas-em-manaus",
-          "source": "edilenemafra.com",
-          "quote": "O ‘Copa Nihon Bunka’ une futebol, cultura japonesa e outras atrações gratuitas em Manaus, nos dias 12, 13 e 14 de de junho de 2026, no Plaza Shopping. O evento reunirá transmissão dos jogos das seleções do Brasil e do Japão, desfile cosplay"
-        }
-      ],
-      "description": "Evento multitemático que combina futebol e cultura geek, incluindo cosplay.",
-      "audience": "Cosplayers e fãs de esporte."
-    },
-    {
-      "topic_key": "nostalgia estetica",
-      "title": "2026 é o novo 2016 (Nostalgia)",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Armação de óculos retrô decorativa",
-        "Porta-acessórios com estética minimalista 2016",
-        "Organizadores de mesa geométricos",
-        "Capas de smartphone com designs geométricos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
-      "source": "newsroom.tiktok.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "Potencial para fabricação de itens de decoração e vestuário com design característico da década passada.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR",
-          "source": "newsroom.tiktok.com",
-          "quote": "A tendência ‘2026 é o novo 2016’ liderou o ranking global de tendências, com criadores resgatando a moda, a música e os filtros de uma década atrás"
-        }
-      ],
-      "description": "O movimento resgata elementos visuais e comportamentais de 2016 para o contexto atual.",
-      "audience": "Geração Z e entusiastas de moda retrô"
-    },
-    {
-      "topic_key": "rodizio suspenso",
-      "title": "rodizio suspenso",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [],
-      "category": "Outros",
-      "horizon": "desconhecida",
-      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
-      "source": "Google Trends",
-      "url": "https://trends.google.com/trending/rss?geo=BR",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://trends.google.com/trending/rss?geo=BR",
-          "source": "Google Trends",
-          "traffic": "1000+"
-        }
-      ],
-      "search_volume_label": "1000+"
-    },
-    {
-      "topic_key": "nostalgia digital",
-      "title": "2026 é o novo 2016",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Capa de celular com design retrô dos anos 2010",
-        "Organizador de mesa estilo 'vaporwave' ou cores neon",
-        "Acessórios de moda geométricos ou modulares",
-        "Moldura para porta-retratos com estilo vintage digital",
-        "Réplicas de acessórios estéticos de 2016",
-        "Suporte de headset com estética vintage",
-        "Organizadores de mesa retrô para setup",
-        "Molduras para fotos com estilo de filtro antigo"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo",
-      "source": "newsroom.tiktok.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "O apelo à estética específica de uma década passada permite a fabricação de itens decorativos de apelo visual nostálgico.",
-      "observations": [
-        {
-          "date": "2026-12-15",
-          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo",
-          "source": "newsroom.tiktok.com",
-          "quote": "A tendência ‘2026 é o novo 2016’ liderou o ranking global de tendências, com criadores resgatando a moda, a música e os filtros de uma década atrás"
-        },
-        {
-          "date": "2026-12-16",
-          "url": "https://www.estadao.com.br/tecmundo/big-techs/six-seven-haaland-gta-6-e-mais-tiktok-revela-retrospectiva-de-temas-que-bombaram-em-2026",
-          "source": "www.estadao.com.br",
-          "quote": "Nela, criadores resgataram a moda, a música e os filtros que fizeram sucesso há 10 anos, mostrando à nova geração o que marcou aquela época."
-        }
-      ],
-      "description": "Tendência global que revisita a estética, cultura e moda de 2016, apelando para a nostalgia da Geração Z.",
-      "audience": "Jovens e influenciadores digitais focados em estética 'vintage'"
-    },
-    {
-      "topic_key": "vingadores doutor destino",
-      "title": "Estreia de Vingadores: Doutor Destino",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Busto do Doutor Destino estilizado",
-        "Chaveiro temático da máscara do Doutor Destino",
-        "Suporte de controle com temática de vilão da Marvel",
-        "Réplica de artefato cósmico do filme",
-        "Organizador de mesa com estética de armadura"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWJWaFlsV0pxbjEyRFhKWnpLUTBjZ0J1cnZEVmc4QXBjMjQwOVIxeWh5djAyektSa1VtalNtbmtWR3ZGdWFfaVlzSjdvS25iRmFpbEc4d0EzTHR3aF9weDl6bnRJSFJyaGdzWThQSU5PT29xbUk3MTh5di10VW13Qll6RGZKUmZkM2cwV2ZjdXBXejZwblY2TU1kdnRDdk1xSVNxUURzSUFVUHAwNlFZ?oc=5",
-      "source": "news.google.com",
-      "category": "Games",
-      "horizon": "curta",
-      "relevance": "O alto volume de discussões e o lançamento do filme impulsionam a demanda por itens decorativos e acessórios temáticos.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQWJWaFlsV0pxbjEyRFhKWnpLUTBjZ0J1cnZEVmc4QXBjMjQwOVIxeWh5djAyektSa1VtalNtbmtWR3ZGdWFfaVlzSjdvS25iRmFpbEc4d0EzTHR3aF9weDl6bnRJSFJyaGdzWThQSU5PT29xbUk3MTh5di10VW13Qll6RGZKUmZkM2cwV2ZjdXBXejZwblY2TU1kdnRDdk1xSVNxUURzSUFVUHAwNlFZ?oc=5",
-          "source": "news.google.com",
-          "quote": "Vingadores: Doutor Destino | Filme se torna o longa da Marvel com a menor aprovação do Rotten Tomatoes"
-        }
-      ],
-      "description": "Estreia cinematográfica de grande apelo popular baseada na franquia Marvel, gerando engajamento e críticas intensas.",
-      "audience": "Fãs de cultura geek, colecionadores e entusiastas de cinema."
-    },
-    {
-      "topic_key": "serie harry potter",
-      "title": "Série de Harry Potter",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Suporte para varinhas de parede",
-        "Marcador de páginas com símbolos das casas",
-        "Vaso de plantas com formato de caldeirão",
-        "Organizador de cabos com formato de Pomo de Ouro",
-        "Placa decorativa personalizada de Hogwarts"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVzBMeUN0U2g5eEVMUHVNOFhxZWFTallWMXM5T3NXczlGNl9aaUs3RFN3ZTJfV0VHekxHOVUzZWVqX0tJM2tVc183ZEhBanZNZU9LYmZ0T2RaLTZfYVdLRURTaElJSU5ObDduR2JJamp1eFhIX01EMHpzYW5mc1M1cVN4eGNWRHdaa29VX25YLVY?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "Franquia de longa data com base de fãs fiel e alta busca por produtos de personalização e decoração temática.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVzBMeUN0U2g5eEVMUHVNOFhxZWFTallWMXM5T3NXczlGNl9aaUs3RFN3ZTJfV0VHekxHOVUzZWVqX0tJM2tVc183ZEhBanZNZU9LYmZ0T2RaLTZfYVdLRURTaElJSU5ObDduR2JJamp1eFhIX01EMHpzYW5mc1M1cVN4eGNWRHdaa29VX25YLVY?oc=5",
-          "source": "news.google.com",
-          "quote": "Harry Potter | HBO pede que fãs não compareçam à première mundial da série em Londres"
-        }
-      ],
-      "description": "Lançamento de série baseada no universo de Harry Potter, gerando alta expectativa e eventos de promoção.",
-      "audience": "Fãs da saga literária e cinematográfica."
-    },
-    {
-      "topic_key": "duna parte 3",
-      "title": "Duna: Parte 3",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Suporte para headset com temática de deserto",
-        "Luminária de mesa geométrica estilo Sci-Fi",
-        "Estatuetas dos personagens do deserto",
-        "Porta-copos com símbolos tribais de Duna",
-        "Organizador de periféricos futuristas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMUR3Y3hBV1puRnRKY2xCZ1lkQVRDalUydllWNEhYcnJ5U1FQUEhwYlJpOWFyMmNldWdNS3NaOGZCMk55a21tcHFnZnJramRJTzJZNm5QbG1rcTlrY0gyckFZOTdyZDcwdjlCeVBrSTlsNU9VVHVubVplUUo2ZS1rOWRZbWt1b3N6RVVtOVE5ODBmVWRJREthYWd0VEEyd2Jsd2s2Nm5IbmZ5VTg1WHItazZPSmR4d0NTZndybXJ5UnlfX3JkNkQ2UHR0N25WeXAzVkFLaFlzdVpmUzVvbk9mQi12WnNBRXRqRExZbGxaUTV2ZXJUdXVxWjFTRjhxTGNpVHpVbXREeUzSAZcCQVVfeXFMTXhaOE16OEg5cXlCZ2xqZ3VPeEdIRDJJUTRWa0tiLW1BbFBnWjlOTzdHSkdlSHRrQllrajczUUQ4LW1MVVlTT0ZtcU5KOVJhRWlsNlJla2ZFZVRlaFBvdTlFOG5CV0Q5WFVDTHlkOWdPU3NFd3UwWEFHRkJ1ME1keE93LWV0Q0FzSVpZajU0T0RvZy1mcmt6LWFsSm96LVlXR3dnMlVVbUlLa2gzTmROcmNkNGFWMWxMQ2p1Mkh3Q2IzYVJBQVphNTctR2V2Tm5VcnUyQmpCMXgzS0VKRE1BRElwTUtRNGdSTU1kUzdCVFR3OExqRDZSLWRDU0Yyd2VYeUswM2NKTzczTm9ra2l5US04QmlrSnlJ?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "curta",
-      "relevance": "A conclusão de uma grande saga gera picos de busca por colecionáveis exclusivos que não são facilmente encontrados no varejo comum.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQMUR3Y3hBV1puRnRKY2xCZ1lkQVRDalUydllWNEhYcnJ5U1FQUEhwYlJpOWFyMmNldWdNS3NaOGZCMk55a21tcHFnZnJramRJTzJZNm5QbG1rcTlrY0gyckFZOTdyZDcwdjlCeVBrSTlsNU9VVHVubVplUUo2ZS1rOWRZbWt1b3N6RVVtOVE5ODBmVWRJREthYWd0VEEyd2Jsd2s2Nm5IbmZ5VTg1WHItazZPSmR4d0NTZndybXJ5UnlfX3JkNkQ2UHR0N25WeXAzVkFLaFlzdVpmUzVvbk9mQi12WnNBRXRqRExZbGxaUTV2ZXJUdXVxWjFTRjhxTGNpVHpVbXREeUzSAZcCQVVfeXFMTXhaOE16OEg5cXlCZ2xqZ3VPeEdIRDJJUTRWa0tiLW1BbFBnWjlOTzdHSkdlSHRrQllrajczUUQ4LW1MVVlTT0ZtcU5KOVJhRWlsNlJla2ZFZVRlaFBvdTlFOG5CV0Q5WFVDTHlkOWdPU3NFd3UwWEFHRkJ1ME1keE93LWV0Q0FzSVpZajU0T0RvZy1mcmt6LWFsSm96LVlXR3dnMlVVbUlLa2gzTmROcmNkNGFWMWxMQ2p1Mkh3Q2IzYVJBQVphNTctR2V2Tm5VcnUyQmpCMXgzS0VKRE1BRElwTUtRNGdSTU1kUzdCVFR3OExqRDZSLWRDU0Yyd2VYeUswM2NKTzczTm9ra2l5US04QmlrSnlJ?oc=5",
-          "source": "news.google.com",
-          "quote": "‘Duna: Parte 3’ encerra trilogia com desconstrução de seu protagonista: ‘Não é um mocinho’"
-        }
-      ],
-      "description": "Conclusão da trilogia cinematográfica de Duna com forte apelo visual e estético, engajando o público interessado em ficção científica.",
-      "audience": "Fãs de ficção científica, entusiastas de estética futurista."
-    },
-    {
-      "topic_key": "vingadores",
-      "title": "Estreia Vingadores Guerras Secretas",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Réplica de manopla do infinito em escala reduzida",
-        "Suporte de controle temático de personagens",
-        "Display de mesa modular para colecionáveis"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2lWR1Y3SVJhSXFJejE1dTNmVGlPN05meXlhZFg3RTMzZUxkSWJCLW5xX0p1UmVCa1Y0WUh4eDZUTng4UEJkWVZzR1d2eTRxOVdBRTJvSlROZWgtUkh3MlJBeEJ4UDlUclFoZ05QTzQ4Rm9pRjNlcFVpUzF0MTRyV2JEQUlFSWl0R0lWWlg0dHJqSG85OHVTX3B5SlUzZGl0?oc=5",
-      "source": "news.google.com",
-      "category": "Games",
-      "horizon": "curta",
-      "relevance": "O anúncio de exclusividades e novos filmes mantém o interesse em produtos físicos baseados em super-heróis.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS2lWR1Y3SVJhSXFJejE1dTNmVGlPN05meXlhZFg3RTMzZUxkSWJCLW5xX0p1UmVCa1Y0WUh4eDZUTng4UEJkWVZzR1d2eTRxOVdBRTJvSlROZWgtUkh3MlJBeEJ4UDlUclFoZ05QTzQ4Rm9pRjNlcFVpUzF0MTRyV2JEQUlFSWl0R0lWWlg0dHJqSG85OHVTX3B5SlUzZGl0?oc=5",
-          "source": "news.google.com",
-          "quote": "Vingadores: Guerras Secretas terá exclusividade IMAX em dezembro de 2027"
-        }
-      ],
-      "description": "O próximo grande lançamento do Universo Cinematográfico Marvel está gerando expectativa e demanda por itens colecionáveis e acessórios de fãs.",
-      "audience": "Colecionadores e fãs de cultura geek"
-    },
-    {
-      "topic_key": "cultura geek",
-      "title": "Natal Zona Geek Manaus",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Chaveiros personalizados de personagens",
-        "Base de luminária LED 3D",
-        "Adaptadores modulares para cosplay"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHhYQlVrRzloSTVEaGlpT1RpRE82SGpURnNvY21Id1dKOTYxTXZ6NTlxajJrNUVsOG9vWWxKMXhkQm9tS2ZxbmpZWkQ2WDN2VExKcHZrTFlZenMwc014OThRMHg4YTZRTnAtSng5UTRJVU03QlFOVW12YmZWWWFwQWUzRy10WmlDVF9hU253MWc5M2NVTVM0bUJ6UFlGYVY2ajZEbGtYZGJwQQ?oc=5",
-      "source": "news.google.com",
-      "category": "Eventos",
-      "horizon": "sazonal",
-      "relevance": "Eventos locais focados em cultura pop são canais diretos para venda de produtos impressos em 3D.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHhYQlVrRzloSTVEaGlpT1RpRE82SGpURnNvY21Id1dKOTYxTXZ6NTlxajJrNUVsOG9vWWxKMXhkQm9tS2ZxbmpZWkQ2WDN2VExKcHZrTFlZenMwc014OThRMHg4YTZRTnAtSng5UTRJVU03QlFOVW12YmZWWWFwQWUzRy10WmlDVF9hU253MWc5M2NVTVM0bUJ6UFlGYVY2ajZEbGtYZGJwQQ?oc=5",
-          "source": "news.google.com",
-          "quote": "Cultura pop comemora estreia de ‘Vingadores’ no evento Natal Zona Geek nesta quarta"
-        }
-      ],
-      "description": "Evento realizado em Manaus voltado para fãs da cultura pop, criando um ecossistema de demanda por itens de customização.",
-      "audience": "Público jovem e entusiastas de cultura pop"
-    },
-    {
-      "topic_key": "cultura",
-      "title": "Fortalecimento da cena Rock",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Palhetas de guitarra personalizadas",
-        "Suporte de mesa para fones de ouvido",
-        "Chaveiros com logos de bandas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNnRFbzZqeUZyVUpNbzBuSjBnZkhBRk4wWWY0MkZfVFFZbjRvOWpZVEZPRWFqN1N0Q3Bfb0I3bHM3akhnUlczZEwyU0VCQ2M2czdRZ2dYTkFmdE8zRW90WFgteUlIdTZIbk54T1RSZmN4ZW0xSk5hN0dUdDg3N29OWnNvLW9VWWlzb0w0cEc5QWVvOGVMMkk4NUNrZUxOTUZXWVByeElsdENwaGVyOG44b3NwRjJabkdGTVRpWTVuVFJJZVZDR0xBZHFpRnlTNkwxNEE?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "O mercado de acessórios para músicos e fãs de rock é um segmento recorrente para impressão 3D customizada.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNnRFbzZqeUZyVUpNbzBuSjBnZkhBRk4wWWY0MkZfVFFZbjRvOWpZVEZPRWFqN1N0Q3Bfb0I3bHM3akhnUlczZEwyU0VCQ2M2czdRZ2dYTkFmdE8zRW90WFgteUlIdTZIbk54T1RSZmN4ZW0xSk5hN0dUdDg3N29OWnNvLW9VWWlzb0w0cEc5QWVvOGVMMkk4NUNrZUxOTUZXWVByeElsdENwaGVyOG44b3NwRjJabkdGTVRpWTVuVFJJZVZDR0xBZHFpRnlTNkwxNEE?oc=5",
-          "source": "news.google.com",
-          "quote": "banda Arde Rock cria festival para fortalecer a cena do rock"
-        }
-      ],
-      "description": "Iniciativas musicais para fortalecer festivais independentes abrem mercado para merchandising de nicho.",
-      "audience": "Fãs de música rock e músicos"
-    },
-    {
-      "topic_key": "impressao 3d e modelagem",
-      "title": "Tendências de modelos 3D populares",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Ovos de dragão articulados",
-        "Cenários modulares dobráveis",
-        "Organizadores de mesa personalizados",
-        "Enfeites decorativos temáticos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN3Vjd092WDBURXNhSXVndzdHX3F6UVFkZGxKelVTTjB1RzRsS3NRb2VfZWFSNjBOaDZwZnJrblVZVHRDcWl4dGNEWms4cTRNU3VFcFhyUXZFWkd5NTdwTEFxbm9henl4TlV3Y085VUo4SjloMnVBbm5SYlJyR0U?oc=5",
-      "source": "news.google.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por arquivos digitais decorativos e funcionais com apelo visual.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1rN3Vjd092WDBURXNhSXVndzdHX3F6UVFkZGxKelVTTjB1RzRsS3NRb2VfZWFSNjBOaDZwZnJrblVZVHRDcWl4dGNEWms4cTRNU3VFcFhyUXZFWkd5NTdwTEFxbm9henl4TlV3Y085VUo4SjloMnVBbm5SYlJyR0U?oc=5",
-          "source": "news.google.com",
-          "quote": "10 modelos de impressão 3D populares em 2026: do ovo de dragão ao cenário dobrável para jogos de mesa"
-        }
-      ],
-      "description": "Crescimento na busca por modelos 3D de alta popularidade e utilidade prática para o ano de 2026.",
-      "audience": "Entusiastas de impressão 3D e gamers"
-    },
-    {
-      "topic_key": "organizacao de salao de beleza",
-      "title": "Demanda por organização em salões de beleza",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Suportes de parede para esmaltes",
-        "Organizadores de bancada para alicates e lixas",
-        "Dispensadores de algodão impressos em 3D",
-        "Bandejas modulares para utensílios"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://shopee.com.br/blog/principais-produtos-para-salao-de-beleza",
-      "source": "shopee.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Otimização de espaço é uma dor real em salões, onde acessórios modulares impressos em 3D têm baixo custo e alta utilidade.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://shopee.com.br/blog/principais-produtos-para-salao-de-beleza",
-          "source": "shopee.com.br",
-          "quote": "Os modelos mais comuns de estação de manicure contam com uma cadeira acoplada a uma mesa e espaço de armazenamento para guardar os materiais."
-        }
-      ],
-      "description": "Necessidade constante de organização e otimização de espaço para profissionais de manicure e pedicure.",
-      "audience": "Manicures e proprietários de salões de beleza"
-    },
-    {
-      "topic_key": "eventos de design autoral",
-      "title": "Feira D Manaus",
-      "region": "Brasil",
-      "date": "2026-12-16",
-      "ideas": [
-        "Vasos geométricos para plantas",
-        "Joias ou acessórios de design abstrato",
-        "Expositores de mesa para artesanato"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/feira-d-tem-musica-ao-vivo-samba-e-novas-marcas-ate-domingo-em-manaus.ghtml",
-      "source": "g1.globo.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "Vitrine para produtos de design exclusivo fabricáveis em impressoras 3D com acabamento de alta qualidade.",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://g1.globo.com/am/amazonas/noticia/2026/12/10/feira-d-tem-musica-ao-vivo-samba-e-novas-marcas-ate-domingo-em-manaus.ghtml",
-          "source": "g1.globo.com",
-          "quote": "A Feira D recebe nove novas marcas nesta semana e segue aberta ao público até domingo (13), no Espaço Manauara Cultural"
-        }
-      ],
-      "description": "Evento de moda, arte e design autoral que valoriza a produção local.",
-      "audience": "Público consumidor de produtos autorais e design"
     }
   ],
   "coverage": {
