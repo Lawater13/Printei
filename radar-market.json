@@ -1102,7 +1102,7 @@
           "url": "https://www.olx.com.br/esportes-e-lazer/academia-e-exercicios/acessorios-para-exercicios/estado-am/regiao-de-manaus/manaus",
           "date": "2026-12-21",
           "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original.",
-          "price": 110.0
+          "price": 110
         }
       ]
     },
@@ -1261,7 +1261,7 @@
           "url": "https://www.olx.com.br/esportes-e-lazer/academia-e-exercicios/acessorios-para-exercicios/estado-am/regiao-de-manaus/manaus",
           "date": "2026-12-21",
           "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original.",
-          "price": 39.0
+          "price": 39
         }
       ]
     },
@@ -1333,7 +1333,7 @@
           "url": "https://www.olx.com.br/eletronicos-e-celulares/acessorios-de-celular/estado-am/regiao-de-manaus/manaus/paz",
           "date": "2026-12-21",
           "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original.",
-          "price": 60.0
+          "price": 60
         }
       ]
     },
@@ -1353,6 +1353,530 @@
     }
   ],
   "opportunities": [
+    {
+      "topic_key": "cultura pop e cinema",
+      "title": "Vingadores — ativações comerciais",
+      "region": "Brasil",
+      "date": "2026-12-22",
+      "ideas": [
+        "Máscara do Doutor Destino (peça de display)",
+        "Suporte para controle temático do vilão",
+        "Chaveiros de personagens do universo Marvel",
+        "Bases universais de colecionáveis"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://abral.org.br/noticias/lancamentos/",
+      "source": "ABRAL",
+      "category": "Cultura",
+      "horizon": "curto prazo",
+      "relevance": "Campanha comercial anunciada",
+      "observations": [
+        {
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORE5lY1hsdFhWOHBWUlVUX2dNYlVXSXNkanU0cDRDM2N4MzFyQ2tPWDRQMWRzUzRKcEpXUW8zeFRSc3JXQ2gzVXRsSEQwb3JWMmlkTldteGFabFpTTVI3SzNTclRfNFc3dHFMT2diMkRYd19JUDR0cXZXZnlNeGhWUWtSVG4tZW1Dd2RqOFE4MFk1U3RBbTFzQjlBREgzenBpM1YzRkJGVmJacEhFdVphVGR5RHdrdXZzVHl3a1czZnBhME42bEZV?oc=5",
+          "source": "news.google.com",
+          "quote": "Vingadores: Doutor Destino faz US$ 977M e se torna a segunda maior estreia da história do cinema"
+        },
+        {
+          "date": "2026-12-22",
+          "url": "https://abral.org.br/noticias/lancamentos/",
+          "source": "ABRAL",
+          "quote": "ativações em cinemas e loja temática"
+        }
+      ],
+      "description": "O filme está quebrando recordes de bilheteria globalmente, reacendendo o interesse por colecionáveis da Marvel.",
+      "audience": "Fãs de super-heróis e colecionadores de Action Figures"
+    },
+    {
+      "topic_key": "franquia harry potter",
+      "title": "Harry Potter — tablet licenciado",
+      "region": "Brasil",
+      "date": "2026-12-22",
+      "ideas": [
+        "Varinhas decorativas e displays de exibição",
+        "Organizadores de mesa com temática de casas de Hogwarts",
+        "Tags de bagagem ou marcadores de página temáticos",
+        "Suporte universal de tablet",
+        "porta-caneta"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://abral.org.br/noticias/lancamentos/",
+      "source": "ABRAL",
+      "category": "Tecnologia",
+      "horizon": "médio prazo",
+      "relevance": "Lançamento licenciado; não comprova vendas",
+      "observations": [
+        {
+          "date": "2026-12-21",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjhpYkgzT19Hei1McGVaUEY2U0tUVFVjQThycWFwZGxYSjJQUHpsZ0ZoenJFNVAzcFlfUG5keURnUTRicUt1RUtETUt6czhSNG9VYkMzZ2h6MnhqN3dCUXZuMGxjX2pMY3lacGF0SEx6WnRvUHF5aVk0RVhMTjFmQl9aMGM5RURvRm9uZEJWT0Jpa211?oc=5",
+          "source": "news.google.com",
+          "quote": "Série de 'Harry Potter' estreia neste Natal: veja horário e onde assistir"
+        },
+        {
+          "date": "2026-12-22",
+          "url": "https://abral.org.br/noticias/lancamentos/",
+          "source": "ABRAL",
+          "quote": "Positivo lança tablet de Harry Potter"
+        }
+      ],
+      "description": "Retorno da franquia Harry Potter em formato de série televisiva com grande expectativa de público.",
+      "audience": "Fãs da saga literária e cinematográfica"
+    },
+    {
+      "topic_key": "games e promocoes",
+      "title": "Epic Games Store promoções de fim de ano",
+      "region": "Brasil",
+      "date": "2026-12-22",
+      "ideas": [
+        "Suporte para headset modular de mesa",
+        "Organizadores de cabos em formato de personagem",
+        "Base de resfriamento vertical para consoles",
+        "Botões de pressão para atalhos customizados (macro pads)",
+        "Suporte universal de controle"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-21",
+      "source": "Nosso Clã",
+      "category": "Games",
+      "horizon": "curto prazo",
+      "relevance": "Interesse em buscas reportado por fonte secundária",
+      "observations": [
+        {
+          "date": "2026-12-19",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTllzQ0hKZkVQdFRsUjlYRkR1aDUzek13Qk5xT25EN3dCWUl0aF9xU2ZrOHBCMjBuUGwxdWJKZ3U3OFZaSVN1amtvUnBiTXgtMFdqcXVIYWJ6Qzc2WnRHUE5xS0tmdjFVM01Va2c2ZTRMWDNOMlJoaDVFQjh3dlJHcEJSVEQ2THl1elhCb2dmWlRNWW9jX1dNRA?oc=5",
+          "source": "news.google.com",
+          "quote": "Epic Games Store libera o terceiro jogo grátis misterioso do período natalino de 2026"
+        },
+        {
+          "date": "2026-12-22",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-21",
+          "source": "Nosso Clã",
+          "quote": "jogos grátis epic games"
+        }
+      ],
+      "description": "A popular loja de jogos digitais está oferecendo jogos gratuitos, aumentando a atividade dos usuários no PC.",
+      "audience": "Gamers de PC e entusiastas de tecnologia"
+    },
+    {
+      "title": "Old Geek — 27 e 28/12",
+      "topic_key": "old geek",
+      "region": "Manaus",
+      "category": "Geek",
+      "date": "2026-12-22",
+      "ideas": [
+        "Deck box universal",
+        "expositor de cartas"
+      ],
+      "horizon": "imediato",
+      "relevance": "Evento anunciado; prioridade alta",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/evento/old-geek",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://agenda.manaus.br/evento/old-geek",
+          "source": "Agenda Manaus",
+          "quote": "arena card game"
+        }
+      ]
+    },
+    {
+      "title": "Corrida do Teatro Amazonas — 27/12",
+      "topic_key": "corrida teatro amazonas",
+      "region": "Manaus",
+      "category": "Esportes",
+      "date": "2026-12-22",
+      "ideas": [
+        "Porta-medalhas modular"
+      ],
+      "horizon": "imediato",
+      "relevance": "Evento anunciado",
+      "source": "Portal Único",
+      "url": "https://portalunico.com/samba-danca-contemporanea-e-cantata-de-natal-sao-as-opcoes-desta-segunda-feira-em-manaus/",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://portalunico.com/samba-danca-contemporanea-e-cantata-de-natal-sao-as-opcoes-desta-segunda-feira-em-manaus/",
+          "source": "Portal Único",
+          "quote": "Corrida do Teatro Amazonas"
+        }
+      ]
+    },
+    {
+      "title": "Corrida Amazônica — 31/12",
+      "topic_key": "corrida amazonica",
+      "region": "Manaus",
+      "category": "Esportes",
+      "date": "2026-12-22",
+      "ideas": [
+        "Expositor de medalhas"
+      ],
+      "horizon": "curto prazo",
+      "relevance": "Evento anunciado",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "CORRIDA AMAZÔNICA"
+        }
+      ]
+    },
+    {
+      "title": "Java Day Amazonas — 23/01/2027",
+      "topic_key": "java day amazonas",
+      "region": "Manaus",
+      "category": "Tecnologia",
+      "date": "2026-12-22",
+      "ideas": [
+        "Organizador de cabos",
+        "porta-crachá"
+      ],
+      "horizon": "curto prazo",
+      "relevance": "Evento anunciado; prospecção B2B",
+      "source": "Sympla",
+      "url": "https://www.sympla.com.br/eventos?city=manaus-am",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://www.sympla.com.br/eventos?city=manaus-am",
+          "source": "Sympla",
+          "quote": "Java Day Amazonas 2027"
+        }
+      ]
+    },
+    {
+      "title": "Aventura Jurássica — 17/01/2027",
+      "topic_key": "dinossauros",
+      "region": "Manaus",
+      "category": "Cultura",
+      "date": "2026-12-22",
+      "ideas": [
+        "Miniaturas autorais de dinossauros"
+      ],
+      "horizon": "curto prazo",
+      "relevance": "Evento anunciado",
+      "source": "Sympla",
+      "url": "https://www.sympla.com.br/eventos?city=manaus-am",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://www.sympla.com.br/eventos?city=manaus-am",
+          "source": "Sympla",
+          "quote": "UMA AVENTURA JURRÁSICA AO VIVO"
+        }
+      ]
+    },
+    {
+      "title": "Orquestrinha de Natal — 22 e 23/12",
+      "topic_key": "orquestrinha natal",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-22",
+      "ideas": [
+        "Enfeites musicais decorativos"
+      ],
+      "horizon": "imediato",
+      "relevance": "Evento anunciado",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "Sinos de Natal"
+        }
+      ]
+    },
+    {
+      "title": "The Classics 2000 — 26/12",
+      "topic_key": "classics 2000",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-22",
+      "ideas": [
+        "Decoração retrô autoral"
+      ],
+      "horizon": "imediato",
+      "relevance": "Evento anunciado",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "THE CLASSICS 2000"
+        }
+      ]
+    },
+    {
+      "title": "Retrospectiva Baú do Rock — 26/12",
+      "topic_key": "bau do rock",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-22",
+      "ideas": [
+        "Organizador de palhetas"
+      ],
+      "horizon": "imediato",
+      "relevance": "Evento anunciado",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "Retrospectiva Baú do Rock"
+        }
+      ]
+    },
+    {
+      "title": "Girlhood — 27/12",
+      "topic_key": "girlhood",
+      "region": "Manaus",
+      "category": "Música",
+      "date": "2026-12-22",
+      "ideas": [
+        "Expositor de pulseiras"
+      ],
+      "horizon": "imediato",
+      "relevance": "Evento anunciado",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "GIRLHOOD"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon Ares Rio Negro — 31/12",
+      "topic_key": "reveillon ares",
+      "region": "Manaus",
+      "category": "Eventos",
+      "date": "2026-12-22",
+      "ideas": [
+        "Identificador de mesa"
+      ],
+      "horizon": "curto prazo",
+      "relevance": "Evento anunciado",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "Réveillon 2027 - ARES Rio Negro"
+        }
+      ]
+    },
+    {
+      "title": "Réveillon Geração 2000 — 31/12",
+      "topic_key": "reveillon geracao 2000",
+      "region": "Manaus",
+      "category": "Eventos",
+      "date": "2026-12-22",
+      "ideas": [
+        "Lembranças personalizadas"
+      ],
+      "horizon": "curto prazo",
+      "relevance": "Evento anunciado",
+      "source": "Agenda Manaus",
+      "url": "https://agenda.manaus.br/eventos",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://agenda.manaus.br/eventos",
+          "source": "Agenda Manaus",
+          "quote": "Reveillon Geração 2000"
+        }
+      ]
+    },
+    {
+      "title": "Ficção científica",
+      "topic_key": "ficcao cientifica",
+      "region": "Brasil",
+      "category": "Cultura",
+      "date": "2026-12-22",
+      "ideas": [
+        "Diorama espacial autoral"
+      ],
+      "horizon": "experimental",
+      "relevance": "Interesse em buscas reportado",
+      "source": "Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-21",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-21",
+          "source": "Nosso Clã",
+          "quote": "ficção científica"
+        }
+      ]
+    },
+    {
+      "title": "Sabonete em formato de torta",
+      "topic_key": "sabonete torta",
+      "region": "Brasil",
+      "category": "Tendências",
+      "date": "2026-12-22",
+      "ideas": [
+        "Miniaturas decorativas de sobremesas"
+      ],
+      "horizon": "experimental",
+      "relevance": "Relato de encomendas de sabonete, não de impressão 3D",
+      "source": "Nosso Clã",
+      "url": "https://nossocla.com.br/trends/edicao/2026-12-21",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://nossocla.com.br/trends/edicao/2026-12-21",
+          "source": "Nosso Clã",
+          "quote": "pedidos até maio de 2027"
+        }
+      ]
+    },
+    {
+      "title": "Estatuetas Marvel em cristal",
+      "topic_key": "estatuetas cristal",
+      "region": "Brasil",
+      "category": "Colecionismo",
+      "date": "2026-12-22",
+      "ideas": [
+        "Expositor modular universal"
+      ],
+      "horizon": "médio prazo",
+      "relevance": "Lançamento; não comprova demanda FDM",
+      "source": "ABRAL",
+      "url": "https://abral.org.br/noticias/lancamentos/",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://abral.org.br/noticias/lancamentos/",
+          "source": "ABRAL",
+          "quote": "Swarovski lança novas estatuetas"
+        }
+      ]
+    },
+    {
+      "title": "GameSir Nova Lite",
+      "topic_key": "gamesir nova lite",
+      "region": "Brasil",
+      "category": "Hardware",
+      "date": "2026-12-22",
+      "ideas": [
+        "Suporte universal para controle"
+      ],
+      "horizon": "contínua",
+      "relevance": "Oferta editorial de 21/12; não vendas",
+      "source": "Hardware.com.br",
+      "url": "https://www.hardware.com.br/2026/",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://www.hardware.com.br/2026/",
+          "source": "Hardware.com.br",
+          "quote": "GameSir Nova Lite"
+        }
+      ]
+    },
+    {
+      "title": "Motorola Razr 60",
+      "topic_key": "motorola razr",
+      "region": "Brasil",
+      "category": "Tecnologia",
+      "date": "2026-12-22",
+      "ideas": [
+        "Base de mesa para celular dobrável"
+      ],
+      "horizon": "contínua",
+      "relevance": "Oferta editorial de 21/12",
+      "source": "Hardware.com.br",
+      "url": "https://www.hardware.com.br/2026/",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://www.hardware.com.br/2026/",
+          "source": "Hardware.com.br",
+          "quote": "Motorola Razr 60"
+        }
+      ]
+    },
+    {
+      "title": "Roblox em vídeos populares",
+      "topic_key": "roblox",
+      "region": "Brasil",
+      "category": "Games",
+      "date": "2026-12-22",
+      "ideas": [
+        "Cenários geométricos autorais"
+      ],
+      "horizon": "experimental",
+      "relevance": "Interesse em vídeos segundo agregador",
+      "source": "TrendArchive",
+      "url": "https://www.trendarchive.org/archive.php?date=2026-12-22&geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://www.trendarchive.org/archive.php?date=2026-12-22&geo=BR",
+          "source": "TrendArchive",
+          "quote": "PELA ESTRADA MAIS PERIGOSA DO ROBLOX"
+        }
+      ]
+    },
+    {
+      "title": "Minecraft em vídeos populares",
+      "topic_key": "minecraft",
+      "region": "Brasil",
+      "category": "Games",
+      "date": "2026-12-22",
+      "ideas": [
+        "Organizador geométrico autoral"
+      ],
+      "horizon": "experimental",
+      "relevance": "Interesse em vídeos segundo agregador",
+      "source": "TrendArchive",
+      "url": "https://www.trendarchive.org/archive.php?date=2026-12-22&geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://www.trendarchive.org/archive.php?date=2026-12-22&geo=BR",
+          "source": "TrendArchive",
+          "quote": "TERRA a DIAMANTE no Minecraft"
+        }
+      ]
+    },
+    {
+      "title": "Homem-Aranha Além do Aranhaverso",
+      "topic_key": "aranhaverso",
+      "region": "Brasil",
+      "category": "Cinema",
+      "date": "2026-12-22",
+      "ideas": [
+        "Base universal para figuras"
+      ],
+      "horizon": "médio prazo",
+      "relevance": "Trailer listado por agregador; não vendas",
+      "source": "TrendArchive",
+      "url": "https://www.trendarchive.org/archive.php?date=2026-12-22&geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-22",
+          "url": "https://www.trendarchive.org/archive.php?date=2026-12-22&geo=BR",
+          "source": "TrendArchive",
+          "quote": "ALÉM DO ARANHAVERSO"
+        }
+      ]
+    },
     {
       "topic_key": "organizacao residencial",
       "title": "Soluções de organização para casa e decoração",
@@ -1620,60 +2144,6 @@
       ],
       "description": "Evento de pré-carnaval agendado para o final de janeiro de 2027.",
       "audience": "Foliões e público jovem participante de blocos de carnaval"
-    },
-    {
-      "topic_key": "cultura pop e cinema",
-      "title": "Vingadores: Doutor Destino",
-      "region": "Brasil",
-      "date": "2026-12-21",
-      "ideas": [
-        "Máscara do Doutor Destino (peça de display)",
-        "Suporte para controle temático do vilão",
-        "Chaveiros de personagens do universo Marvel"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORE5lY1hsdFhWOHBWUlVUX2dNYlVXSXNkanU0cDRDM2N4MzFyQ2tPWDRQMWRzUzRKcEpXUW8zeFRSc3JXQ2gzVXRsSEQwb3JWMmlkTldteGFabFpTTVI3SzNTclRfNFc3dHFMT2diMkRYd19JUDR0cXZXZnlNeGhWUWtSVG4tZW1Dd2RqOFE4MFk1U3RBbTFzQjlBREgzenBpM1YzRkJGVmJacEhFdVphVGR5RHdrdXZzVHl3a1czZnBhME42bEZV?oc=5",
-      "source": "news.google.com",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "O sucesso massivo de bilheteria garante visibilidade e demanda contínua por itens relacionados ao tema.",
-      "observations": [
-        {
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORE5lY1hsdFhWOHBWUlVUX2dNYlVXSXNkanU0cDRDM2N4MzFyQ2tPWDRQMWRzUzRKcEpXUW8zeFRSc3JXQ2gzVXRsSEQwb3JWMmlkTldteGFabFpTTVI3SzNTclRfNFc3dHFMT2diMkRYd19JUDR0cXZXZnlNeGhWUWtSVG4tZW1Dd2RqOFE4MFk1U3RBbTFzQjlBREgzenBpM1YzRkJGVmJacEhFdVphVGR5RHdrdXZzVHl3a1czZnBhME42bEZV?oc=5",
-          "source": "news.google.com",
-          "quote": "Vingadores: Doutor Destino faz US$ 977M e se torna a segunda maior estreia da história do cinema"
-        }
-      ],
-      "description": "O filme está quebrando recordes de bilheteria globalmente, reacendendo o interesse por colecionáveis da Marvel.",
-      "audience": "Fãs de super-heróis e colecionadores de Action Figures"
-    },
-    {
-      "topic_key": "franquia harry potter",
-      "title": "Estreia da série Harry Potter",
-      "region": "Brasil",
-      "date": "2026-12-21",
-      "ideas": [
-        "Varinhas decorativas e displays de exibição",
-        "Organizadores de mesa com temática de casas de Hogwarts",
-        "Tags de bagagem ou marcadores de página temáticos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjhpYkgzT19Hei1McGVaUEY2U0tUVFVjQThycWFwZGxYSjJQUHpsZ0ZoenJFNVAzcFlfUG5keURnUTRicUt1RUtETUt6czhSNG9VYkMzZ2h6MnhqN3dCUXZuMGxjX2pMY3lacGF0SEx6WnRvUHF5aVk0RVhMTjFmQl9aMGM5RURvRm9uZEJWT0Jpa211?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "O lançamento reacende a paixão pela marca, criando mercado para itens decorativos e utilitários temáticos.",
-      "observations": [
-        {
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjhpYkgzT19Hei1McGVaUEY2U0tUVFVjQThycWFwZGxYSjJQUHpsZ0ZoenJFNVAzcFlfUG5keURnUTRicUt1RUtETUt6czhSNG9VYkMzZ2h6MnhqN3dCUXZuMGxjX2pMY3lacGF0SEx6WnRvUHF5aVk0RVhMTjFmQl9aMGM5RURvRm9uZEJWT0Jpa211?oc=5",
-          "source": "news.google.com",
-          "quote": "Série de 'Harry Potter' estreia neste Natal: veja horário e onde assistir"
-        }
-      ],
-      "description": "Retorno da franquia Harry Potter em formato de série televisiva com grande expectativa de público.",
-      "audience": "Fãs da saga literária e cinematográfica"
     },
     {
       "topic_key": "feiras de artesanato e eventos de natal",
@@ -3646,34 +4116,6 @@
       "audience": "Torcedores do Flamengo residentes em Manaus"
     },
     {
-      "topic_key": "games e promocoes",
-      "title": "Epic Games Store promoções de fim de ano",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Suporte para headset modular de mesa",
-        "Organizadores de cabos em formato de personagem",
-        "Base de resfriamento vertical para consoles",
-        "Botões de pressão para atalhos customizados (macro pads)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTllzQ0hKZkVQdFRsUjlYRkR1aDUzek13Qk5xT25EN3dCWUl0aF9xU2ZrOHBCMjBuUGwxdWJKZ3U3OFZaSVN1amtvUnBiTXgtMFdqcXVIYWJ6Qzc2WnRHUE5xS0tmdjFVM01Va2c2ZTRMWDNOMlJoaDVFQjh3dlJHcEJSVEQ2THl1elhCb2dmWlRNWW9jX1dNRA?oc=5",
-      "source": "news.google.com",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "O aumento do tempo de uso de PCs para jogos estimula a compra de periféricos e acessórios de mesa.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTllzQ0hKZkVQdFRsUjlYRkR1aDUzek13Qk5xT25EN3dCWUl0aF9xU2ZrOHBCMjBuUGwxdWJKZ3U3OFZaSVN1amtvUnBiTXgtMFdqcXVIYWJ6Qzc2WnRHUE5xS0tmdjFVM01Va2c2ZTRMWDNOMlJoaDVFQjh3dlJHcEJSVEQ2THl1elhCb2dmWlRNWW9jX1dNRA?oc=5",
-          "source": "news.google.com",
-          "quote": "Epic Games Store libera o terceiro jogo grátis misterioso do período natalino de 2026"
-        }
-      ],
-      "description": "A popular loja de jogos digitais está oferecendo jogos gratuitos, aumentando a atividade dos usuários no PC.",
-      "audience": "Gamers de PC e entusiastas de tecnologia"
-    },
-    {
       "topic_key": "sazonalidade natalina",
       "title": "Feiras de Natal e Espetáculos",
       "region": "Manaus",
@@ -3727,548 +4169,6 @@
       ],
       "description": "Preocupações globais sobre a privacidade e o conteúdo gerado por inteligência artificial em brinquedos infantis.",
       "audience": "Pais preocupados com segurança digital"
-    },
-    {
-      "topic_key": "seguranca de viagens",
-      "title": "Rastreadores de bagagem",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Case rígido personalizado para rastreadores (AirTag)",
-        "Suporte de fixação interna para malas",
-        "Chaveiro protetor reforçado para tags de rastreamento"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOM2JyWmtaNGYtTURENE1Ob25NM0hhRVBjSWdpUUJsWEtSNm1XcW9fOHJIM3J6OVdmV1A3UGZESmszU3hwd1pabm95UzFob05OTHJ5RXVIS081TTZDWGd3RXhaRHJ0RmM5ZXNHNlZrUWdrcXRjb3lfZldjcFdhVGJ2TkV3ZEhuaDhkLUxjYkRnSXdxMFRKakNpM1JxMHREOVl2UUNLb0loTnlGbnNYTW9ySHc4SVJYcW9kYkN5aWlzdEZuWVNBRldsWEdvaGVLWTVzVlhxdEoycXN0OV9hWEZLaC1ocXRqck91QmN4bktqeklKRFk20gGDAkFVX3lxTFA4T0pIYXNLbFFUZTdnY3Aybnd3RlNpVExlejVSQl9fX3hfaHhrNVk4ZG1kaDhnQ3d5VWY5VHFmVnVubzduTExjeC16bjNqc21xOHRTMGJhcGJpQmlLcloxSXVvbEROelFXSFV1ZG13SDVMTTVYNnRHeUs4X0czTXlEb19TNjAyMUpqcW9ZSnE0d21yVXdvVklXODNJRVpiR2VEd0MtcXp1M3p1XzRWbXJfZ3gtMGFlWWhSZkljemxkbV9wWl9RaG0zaVZtTUNmSXJkaUdHZ2M4UWRxUTVrak5waG9icmZCdmZoQmZqeE0tY1NGcGd2emRiWjBvQ3N6cDJvQVk?oc=5",
-      "source": "news.google.com",
-      "category": "Tecnologia",
-      "horizon": "sazonal",
-      "relevance": "Alta procura por acessórios para proteção e fixação de dispositivos de rastreamento em viagens.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOM2JyWmtaNGYtTURENE1Ob25NM0hhRVBjSWdpUUJsWEtSNm1XcW9fOHJIM3J6OVdmV1A3UGZESmszU3hwd1pabm95UzFob05OTHJ5RXVIS081TTZDWGd3RXhaRHJ0RmM5ZXNHNlZrUWdrcXRjb3lfZldjcFdhVGJ2TkV3ZEhuaDhkLUxjYkRnSXdxMFRKakNpM1JxMHREOVl2UUNLb0loTnlGbnNYTW9ySHc4SVJYcW9kYkN5aWlzdEZuWVNBRldsWEdvaGVLWTVzVlhxdEoycXN0OV9hWEZLaC1ocXRqck91QmN4bktqeklKRFk20gGDAkFVX3lxTFA4T0pIYXNLbFFUZTdnY3Aybnd3RlNpVExlejVSQl9fX3hfaHhrNVk4ZG1kaDhnQ3d5VWY5VHFmVnVubzduTExjeC16bjNqc21xOHRTMGJhcGJpQmlLcloxSXVvbEROelFXSFV1ZG13SDVMTTVYNnRHeUs4X0czTXlEb19TNjAyMUpqcW9ZSnE0d21yVXdvVklXODNJRVpiR2VEd0MtcXp1M3p1XzRWbXJfZ3gtMGFlWWhSZkljemxkbV9wWl9RaG0zaVZtTUNmSXJkaUdHZ2M4UWRxUTVrak5waG9icmZCdmZoQmZqeE0tY1NGcGd2emRiWjBvQ3N6cDJvQVk?oc=5",
-          "source": "news.google.com",
-          "quote": "O 'anjo da guarda' da bagagem: como os rastreadores podem salvar (ou não) sua viagem de fim de ano"
-        }
-      ],
-      "description": "Utilização de rastreadores para monitoramento de malas em viagens de final de ano.",
-      "audience": "Viajantes frequentes"
-    },
-    {
-      "topic_key": "cultura sci fi",
-      "title": "Universo Duna",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Suporte de exibição para miniaturas temáticas",
-        "Réplicas de artefatos de ficção científica (prop replicas)",
-        "Organizadores de jogos de tabuleiro de estratégia"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUU1xa1FYTEphQ0JLc3BJTDhHeDVnbDFPSnVMWEtWUC1BaUgtNFQxV3pDRGJDWEV3S3RQRFJrdU1WdHIxeFF5Tlo1Y0tUbGE1WXJLSEJxQjZVSnEyQkFWN3JyU3RwTDVmcVNpby1oVV94NE4wQlJQMlZmUUs5ZF9pZnY2WWp4eGZVdmRwVV82elRmTjdzT3V1VVVKMFB2OUdLN0ppSDN5d3FVRlFER2tnU2JhRTN2bDhfNnFZZzJNdzhTcERTMERZQ2VYTjBYSTZGSjFGaWZKQlVJSUFpR0pOZTF30gHwAUFVX3lxTE1MNjVPZVdVTklSd056NDNNQndJc29mYm5PRHhMTmhqQ0U2MWJqSVF1eXpGM0EwZTN0Y2FTck16YkkxVlNtVjlhckdJTFhsVS1IcWQ1WUd6aUtiNmZ0cGI2eS03NUt3dHl0OGhSZkJnZnQ4NGxhUmhfRlU3RzVEdk0wVVZxcl9JZU5rbkZtNnpHbjhMTVRjbUZSb1ZIb2Q1V0MwcGR5U2R1aWhXdUNHWm5nNEdTaXM3RUNEa2dzMFktRS1kT0R3Uy1pbzJRdl9ZbUxwazQ3ODVjY0Z0N3h2Q2JfSGhUUFY1SUdsdVVXNm9VMg?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "Mercado consolidado para colecionáveis fabricados sob demanda que não violam direitos de propriedade intelectual licenciada.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUU1xa1FYTEphQ0JLc3BJTDhHeDVnbDFPSnVMWEtWUC1BaUgtNFQxV3pDRGJDWEV3S3RQRFJrdU1WdHIxeFF5Tlo1Y0tUbGE1WXJLSEJxQjZVSnEyQkFWN3JyU3RwTDVmcVNpby1oVV94NE4wQlJQMlZmUUs5ZF9pZnY2WWp4eGZVdmRwVV82elRmTjdzT3V1VVVKMFB2OUdLN0ppSDN5d3FVRlFER2tnU2JhRTN2bDhfNnFZZzJNdzhTcERTMERZQ2VYTjBYSTZGSjFGaWZKQlVJSUFpR0pOZTF30gHwAUFVX3lxTE1MNjVPZVdVTklSd056NDNNQndJc29mYm5PRHhMTmhqQ0U2MWJqSVF1eXpGM0EwZTN0Y2FTck16YkkxVlNtVjlhckdJTFhsVS1IcWQ1WUd6aUtiNmZ0cGI2eS03NUt3dHl0OGhSZkJnZnQ4NGxhUmhfRlU3RzVEdk0wVVZxcl9JZU5rbkZtNnpHbjhMTVRjbUZSb1ZIb2Q1V0MwcGR5U2R1aWhXdUNHWm5nNEdTaXM3RUNEa2dzMFktRS1kT0R3Uy1pbzJRdl9ZbUxwazQ3ODVjY0Z0N3h2Q2JfSGhUUFY1SUdsdVVXNm9VMg?oc=5",
-          "source": "news.google.com",
-          "quote": "'Duna 3': conheça universo além da saga de Villeneuve, com livros, séries e filme cult dos anos 80"
-        }
-      ],
-      "description": "O interesse contínuo pelo universo de Duna através de novas produções cinematográficas e literárias.",
-      "audience": "Fãs de ficção científica"
-    },
-    {
-      "topic_key": "cultura pop e games",
-      "title": "Natal Zona Geek",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Action figures articuladas modulares",
-        "Chaveiros temáticos de heróis",
-        "Suportes para controle de videogame",
-        "Réplicas de artefatos de filmes",
-        "Tokens e marcadores para jogos de tabuleiro"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHhYQlVrRzloSTVEaGlpT1RpRE82SGpURnNvY21Id1dKOTYxTXZ6NTlxajJrNUVsOG9vWWxKMXhkQm9tS2ZxbmpZWkQ2WDN2VExKcHZrTFlZenMwc014OThRMHg4YTZRTnAtSng5UTRJVU03QlFOVW12YmZWWWFwQWUzRy10WmlDVF9hU253MWc5M2NVTVM0bUJ6UFlGYVY2ajZEbGtYZGJwQQ?oc=5",
-      "source": "news.google.com",
-      "category": "Games",
-      "horizon": "curta",
-      "relevance": "Alta demanda por itens colecionáveis e acessórios de fãs durante eventos temáticos de grande visibilidade.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZHhYQlVrRzloSTVEaGlpT1RpRE82SGpURnNvY21Id1dKOTYxTXZ6NTlxajJrNUVsOG9vWWxKMXhkQm9tS2ZxbmpZWkQ2WDN2VExKcHZrTFlZenMwc014OThRMHg4YTZRTnAtSng5UTRJVU03QlFOVW12YmZWWWFwQWUzRy10WmlDVF9hU253MWc5M2NVTVM0bUJ6UFlGYVY2ajZEbGtYZGJwQQ?oc=5",
-          "source": "news.google.com",
-          "quote": "Cultura pop comemora estreia de ‘Vingadores’ no evento Natal Zona Geek nesta quarta"
-        }
-      ],
-      "description": "Evento de cultura pop em Manaus comemorando a estreia de filmes da franquia Vingadores.",
-      "audience": "Fãs de super-heróis e cultura geek"
-    },
-    {
-      "topic_key": "cultura local",
-      "title": "Manaus é Brega",
-      "region": "Manaus",
-      "date": "2026-12-19",
-      "ideas": [
-        "Acessórios de moda estilizados",
-        "Brindes decorativos para eventos",
-        "Utilitários personalizados para brindes",
-        "Placas decorativas personalizadas",
-        "Miniaturas de instrumentos musicais"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSHZaZzZzZjBmb01GTnFYRXYyNE5JRzVVcTA5MkJRSnF6RHVDZmNOOVROWEZpaVktbnhwcHBMZWRkNzJPYXRjRjBRUmRUcDNKTVJWdG1vTnA0NkE5dnpGQnlpdlhuRjNhMERHbDVXZ3NtQUVVckx5V1M1S3FmT1ZfYWRPQjNxazdpQkk3MVRqNVhpYXJQQ1ROMk1penZQUnFNYVlKWjE4SUxmNVJkM3VuS0ZXNlZkRld0LXdBZFh4cEZ4bHpp?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "curta",
-      "relevance": "Eventos de música popular atraem grande público interessado em lembranças e acessórios temáticos.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPSHZaZzZzZjBmb01GTnFYRXYyNE5JRzVVcTA5MkJRSnF6RHVDZmNOOVROWEZpaVktbnhwcHBMZWRkNzJPYXRjRjBRUmRUcDNKTVJWdG1vTnA0NkE5dnpGQnlpdlhuRjNhMERHbDVXZ3NtQUVVckx5V1M1S3FmT1ZfYWRPQjNxazdpQkk3MVRqNVhpYXJQQ1ROMk1penZQUnFNYVlKWjE4SUxmNVJkM3VuS0ZXNlZkRld0LXdBZFh4cEZ4bHpp?oc=5",
-          "source": "news.google.com",
-          "quote": "‘Manaus é Brega’ reúne mais de 10 atrações na Alameda Alphaville; entrada é solidária"
-        }
-      ],
-      "description": "Festival cultural de música popular em Manaus com diversas atrações.",
-      "audience": "Público geral fã de música popular"
-    },
-    {
-      "topic_key": "sazonal natal",
-      "title": "Exposição de Presépios",
-      "region": "Manaus",
-      "date": "2026-12-19",
-      "ideas": [
-        "Ornamentos de árvore de Natal",
-        "Peças modulares para montagem de presépios",
-        "Estrelas decorativas iluminadas",
-        "Moldes para lembrancinhas festivas",
-        "Porta-velas geométricos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUhVWFNIT19EbTlBSEJXd2RFT3FGX0c5c2ZNV1g1NXJsMTFLSUJXN01Vd0t2bFVmbHpIWERzY1Y3WDE2UG9kMm5SYUIyVUpycVNGeTFXUzBxZEpoSndmNHNNendWWnJDWTMzU0IyM0lhNnptczJTQ1BNTzYyWFJVNDdsdS14Tng4ZC04akFLWFJtWWQwZFhuclBDRjRRRVdYWWtGbGI3bWJISXg0RFFhOE5n?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "O período natalino gera procura por decorações personalizadas e itens de decoração artesanal feitos sob demanda.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQUhVWFNIT19EbTlBSEJXd2RFT3FGX0c5c2ZNV1g1NXJsMTFLSUJXN01Vd0t2bFVmbHpIWERzY1Y3WDE2UG9kMm5SYUIyVUpycVNGeTFXUzBxZEpoSndmNHNNendWWnJDWTMzU0IyM0lhNnptczJTQ1BNTzYyWFJVNDdsdS14Tng4ZC04akFLWFJtWWQwZFhuclBDRjRRRVdYWWtGbGI3bWJISXg0RFFhOE5n?oc=5",
-          "source": "news.google.com",
-          "quote": "Exposição de Presépios 'O Tempo do Tempo Presente' em Manaus: Entrada gratuita"
-        }
-      ],
-      "description": "Exposição temática de Natal ocorrendo na cidade de Manaus.",
-      "audience": "Famílias e entusiastas de decoração natalina"
-    },
-    {
-      "topic_key": "economia criativa",
-      "title": "Festival Criativa Hub",
-      "region": "Manaus",
-      "date": "2026-12-19",
-      "ideas": [
-        "Suportes para celular ergonômicos",
-        "Vasos autoirrigáveis decorativos",
-        "Organizadores de mesa personalizados",
-        "Brinquedos educativos para crianças",
-        "Peças de decoração geométrica"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWFhfaUJDYzFXR2VXV1BKZElBN2cyT0FDN3pNa0JoRi1Oa1JmQUJRQWNEdHBFa2RtZVBSZHF0T05ESVBEUUtLbFFZVWk5VmpTSHJjWHNSZC1uTmNQQXd4WHlaZGJYbEZwbVlIZmp4TmJ5QVVGeHlqM3l3SDVBWlBlT2trUGNXek5yd1BqRnk1MFRpMHAxMGdFdW93RG5oZ3BSSi1qSGxIUWZwRTdYVy1URUp6bU8yQQ?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "curta",
-      "relevance": "Espaço ideal para demonstração e venda de produtos impressos em 3D que valorizam a economia criativa.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWFhfaUJDYzFXR2VXV1BKZElBN2cyT0FDN3pNa0JoRi1Oa1JmQUJRQWNEdHBFa2RtZVBSZHF0T05ESVBEUUtLbFFZVWk5VmpTSHJjWHNSZC1uTmNQQXd4WHlaZGJYbEZwbVlIZmp4TmJ5QVVGeHlqM3l3SDVBWlBlT2trUGNXek5yd1BqRnk1MFRpMHAxMGdFdW93RG5oZ3BSSi1qSGxIUWZwRTdYVy1URUp6bU8yQQ?oc=5",
-          "source": "news.google.com",
-          "quote": "Festival Criativa Hub ocupa Centro de Manaus com mais de trinta atrações"
-        }
-      ],
-      "description": "Festival multitarefas de economia criativa realizado no centro de Manaus.",
-      "audience": "Empreendedores criativos e público jovem"
-    },
-    {
-      "topic_key": "eventos de tecnologia e impressao 3d",
-      "title": "Evento de impressão 3D em Goiânia",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Chaveiros personalizados com tema geek",
-        "Suportes para controles de videogame",
-        "Miniaturas de personagens de jogos",
-        "Organizadores de mesa para cabos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdDd4RUJaYmJ2LUFRLU1CSVZHYnR1eU0ya0s4NzFmUE5mOEFYVU1HVmpDMU5PcHpvNWlzR1FvUXFTdTUtTmJUaDFSb05TTnN2cHhXcXU0dEZEZEM0RnpjN2lNMEk5MGs?oc=5",
-      "source": "news.google.com",
-      "category": "Tecnologia",
-      "horizon": "sazonal",
-      "relevance": "Oportunidade para demonstração de produtos FDM personalizados para o nicho gamer/geek.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBmdDd4RUJaYmJ2LUFRLU1CSVZHYnR1eU0ya0s4NzFmUE5mOEFYVU1HVmpDMU5PcHpvNWlzR1FvUXFTdTUtTmJUaDFSb05TTnN2cHhXcXU0dEZEZEM0RnpjN2lNMEk5MGs?oc=5",
-          "source": "news.google.com",
-          "quote": "Goiânia terá evento gratuito com impressão 3D, oficinas, arena gamer e atrações do universo geek"
-        }
-      ],
-      "description": "Feira gratuita de impressão 3D em Goiânia com foco em tecnologia e cultura geek.",
-      "audience": "Entusiastas de tecnologia e gamers"
-    },
-    {
-      "topic_key": "acessorios para instrumentos musicais",
-      "title": "Alta demanda de acessórios musicais",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Suporte de parede para instrumentos de corda",
-        "Suporte de mesa para afinador",
-        "Organizador de palhetas",
-        "Case para captadores reserva"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.hubempreendedor.com.br/calculadora-mercadolivre/instrumentos-musicais",
-      "source": "www.hubempreendedor.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Peças de organização e suporte são facilmente fabricáveis em FDM e atendem a uma necessidade logística recorrente de músicos.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://www.hubempreendedor.com.br/calculadora-mercadolivre/instrumentos-musicais",
-          "source": "www.hubempreendedor.com.br",
-          "quote": "Acessórios (palhetas, cordas, afinadores, capas) têm margem de 50–70% e alto giro"
-        }
-      ],
-      "description": "O mercado de acessórios para instrumentos musicais apresenta alto giro de vendas e necessidade de organização, sendo um nicho forte no e-commerce brasileiro.",
-      "audience": "Músicos amadores e profissionais"
-    },
-    {
-      "topic_key": "ciclismo infantil",
-      "title": "Dia das Crianças e Venda de Bicicletas",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Suporte de parede para bicicleta infantil",
-        "Adaptador modular para rodinhas laterais",
-        "Protetor de manopla e guidão personalizado",
-        "Suporte para garrafa de água infantil"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.tiktok.com/@nandociclopecas/video/7287287399053348102",
-      "source": "www.tiktok.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "O ciclismo é um nicho forte com alta busca local por acessórios e manutenção, permitindo venda cruzada de itens impressos.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://www.tiktok.com/@nandociclopecas/video/7287287399053348102",
-          "source": "www.tiktok.com",
-          "quote": "Prepare-se para o Dia das Crianças com mais de 60 opções de bicicletas e acessórios a partir de R$599"
-        }
-      ],
-      "description": "O período próximo ao Dia das Crianças impulsiona significativamente a demanda por bicicletas infantis e acessórios complementares em Manaus.",
-      "audience": "Pais e responsáveis interessados em presentes para o Dia das Crianças"
-    },
-    {
-      "topic_key": "mercado de bicicletas",
-      "title": "Crescimento do E-commerce de Ciclismo",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Suporte para ciclocomputador/GPS",
-        "Extensor de guidão customizado",
-        "Suporte para lanterna dianteira",
-        "Tampa de caixa de direção personalizada"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://academia.nubimetrics.com/pt/melhores-produtos-de-ciclismo-para-vender-online",
-      "source": "academia.nubimetrics.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Alta recorrência de busca por acessórios de personalização e utilidade, compatíveis com fabricação FDM.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://academia.nubimetrics.com/pt/melhores-produtos-de-ciclismo-para-vender-online",
-          "source": "academia.nubimetrics.com",
-          "quote": "a categoria Ciclismo que se beneficiou diretamente do furor do esporte durante a pandemia, corrobora esta tendência: em 2021, esse mercado registrou um aumento de mais de 47% em suas vendas"
-        }
-      ],
-      "description": "O mercado de ciclismo mantém uma tendência de crescimento contínuo pós-pandemia no Brasil, impulsionando a necessidade por acessórios e melhorias técnicas.",
-      "audience": "Ciclistas amadores e profissionais"
-    },
-    {
-      "topic_key": "equipamentos de fitness",
-      "title": "Alta demanda em Fitness e Bem-Estar",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Suporte de celular para bicicleta ergométrica",
-        "Organizador de faixas elásticas",
-        "Suporte de parede para tapete de yoga",
-        "Puxador ergonômico para elásticos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://lojaintegrada.com.br/hub/produtos-mais-vendidos-na-shopee",
-      "source": "lojaintegrada.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Produtos pequenos e funcionais para organização de equipamentos de ginástica possuem excelente aceitação no varejo online.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://lojaintegrada.com.br/hub/produtos-mais-vendidos-na-shopee",
-          "source": "lojaintegrada.com.br",
-          "quote": "Bem-estar, fitness e pet | Bicicleta ergométrica, faixa elástica multifuncional, antipulgas para cães e areia higiênica"
-        }
-      ],
-      "description": "A categoria fitness apresenta alta rotatividade, com foco em produtos utilitários e de organização para treinos domésticos.",
-      "audience": "Público doméstico focado em treinos e saúde"
-    },
-    {
-      "topic_key": "sazonalidade escolar",
-      "title": "Volta às Aulas",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Estojos modulares organizadores de mesa",
-        "Suporte vertical para planners e cadernos",
-        "Marcadores de página temáticos personalizados",
-        "Organizadores de nicho para mochilas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://blog.real-trends.com/br/2024/01/17/tendencias-no-mercado-livre-com-o-retorno-as-aulas",
-      "source": "blog.real-trends.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Alta rotatividade de itens de organização escolar no início do ano.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://blog.real-trends.com/br/2024/01/17/tendencias-no-mercado-livre-com-o-retorno-as-aulas",
-          "source": "blog.real-trends.com",
-          "quote": "Descubra as tendências para impulsionar suas vendas no Mercado Livre com o retorno às aulas."
-        }
-      ],
-      "description": "Período anual de aumento na demanda por materiais de papelaria, organização e itens de suporte para estudantes.",
-      "audience": "Estudantes, pais e professores"
-    },
-    {
-      "topic_key": "viagens e turismo",
-      "title": "Acessórios de Viagem",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Identificador de mala resistente (luggage tag)",
-        "Suporte dobrável de celular para bandeja de avião",
-        "Dispensadores de cosméticos modulares",
-        "Clips organizadores de cabos para mala"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://magis5.com.br/o-que-vender-na-shopee-top-produtos-em-alta-2025",
-      "source": "magis5.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Produtos que otimizam espaço na mala são best-sellers recorrentes.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://magis5.com.br/o-que-vender-na-shopee-top-produtos-em-alta-2025",
-          "source": "magis5.com.br",
-          "quote": "A categoria de malas e acessórios de viagem tem boa saída, principalmente em datas próximas a férias e feriados."
-        }
-      ],
-      "description": "Demanda constante por acessórios que facilitem a organização e a logística durante períodos de férias.",
-      "audience": "Viajantes frequentes e turistas"
-    },
-    {
-      "topic_key": "hobbies",
-      "title": "Artesanato e Hobbies",
-      "region": "Manaus",
-      "date": "2026-12-19",
-      "ideas": [
-        "Gabartitos para corte de tecidos e feltro",
-        "Organizadores de mesa para ferramentas de costura",
-        "Moldes vazados para pintura em tecido",
-        "Expositores modulares para artesanato"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.olx.com.br/hobbies-e-colecoes/materiais-para-artesanato/estado-am/regiao-de-manaus/manaus",
-      "source": "www.olx.com.br",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "Possibilidade de criar ferramentas personalizadas para o público local de artes manuais.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://www.olx.com.br/hobbies-e-colecoes/materiais-para-artesanato/estado-am/regiao-de-manaus/manaus",
-          "source": "www.olx.com.br",
-          "quote": "Materiais para artesanato - Manaus - Amazonas"
-        }
-      ],
-      "description": "Comunidade ativa de artesãos buscando insumos e organizadores para seus nichos em Manaus.",
-      "audience": "Artesãos e hobistas"
-    },
-    {
-      "topic_key": "cultura geek",
-      "title": "Cultura Geek em Manaus",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Suportes para controle de console personalizados",
-        "Miniaturas de personagens de anime impressas",
-        "Tokens de jogo de tabuleiro temáticos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://redeondadigital.com.br/entretenimento/fim-de-semana-tem-show-nacional-k-pop-cultura-geek-gastronomia-e-o-melhor-da-noite-amazonense",
-      "source": "redeondadigital.com.br",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por acessórios personalizados e itens colecionáveis em eventos geek locais.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://redeondadigital.com.br/entretenimento/fim-de-semana-tem-show-nacional-k-pop-cultura-geek-gastronomia-e-o-melhor-da-noite-amazonense",
-          "source": "redeondadigital.com.br",
-          "quote": "Feira gratuita de empregabilidade, inovação e cultura geek. Destaque para torneios de e-sports, Beco dos Artistas, concursos"
-        }
-      ],
-      "description": "Eventos em Manaus reúnem o público gamer e geek com torneios, cosplay e feiras criativas.",
-      "audience": "Público jovem e entusiasta de tecnologia/games"
-    },
-    {
-      "topic_key": "eventos de cultura geek e inovacao",
-      "title": "Expo Manaus Conecta",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Suporte de mesa articulado para celular",
-        "Chaveiros temáticos de personagens geek",
-        "Organizador de mesa para cabos e eletrônicos",
-        "Display de mesa para colecionáveis"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.instagram.com/p/DbL9cNnE5iD?hl=en",
-      "source": "www.instagram.com",
-      "category": "Tecnologia",
-      "horizon": "sazonal",
-      "relevance": "O forte apelo do público geek por acessórios de mesa e personalização torna a fabricação em FDM muito atrativa para este nicho.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://www.instagram.com/p/DbL9cNnE5iD?hl=en",
-          "source": "www.instagram.com",
-          "quote": "A feira gratuita se consolida como o maior ecossistema de inovação, empreendedorismo e cultura geek da região Norte."
-        }
-      ],
-      "description": "Evento de tecnologia e cultura geek em Manaus com foco em inovação e e-sports.",
-      "audience": "Público gamer, entusiastas de tecnologia e cosplayers"
-    },
-    {
-      "topic_key": "festival de cultura japonesa",
-      "title": "Jungle Matsuri",
-      "region": "Manaus",
-      "date": "2026-12-19",
-      "ideas": [
-        "Hashi rest (descanso de hashi) decorativo",
-        "Vasos modulares para bonsai ou plantas pequenas",
-        "Pingentes e acessórios com temática oriental",
-        "Marcadores de página com estética minimalista",
-        "Hashtags decorativas em suporte para mesa",
-        "Palitos de cabelo decorados (Kanzashi print)",
-        "Miniatura de Torii de mesa"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://alternativa.co.jp/noticias/comunidade/158935/jungle-matsuri-celebra-cultura-e-gastronomia-japonesa-em-manaus-neste-fim-de-semana",
-      "source": "alternativa.co.jp",
-      "category": "Cultura",
-      "horizon": "sazonal",
-      "relevance": "Oportunidade para vender itens decorativos e funcionais com estética temática oriental",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://alternativa.co.jp/noticias/comunidade/158935/jungle-matsuri-celebra-cultura-e-gastronomia-japonesa-em-manaus-neste-fim-de-semana",
-          "source": "alternativa.co.jp",
-          "quote": "Manaus recebe neste fim de semana o Festival Jungle Matsuri de Cultura e Gastronomia Japonesa"
-        },
-        {
-          "date": "2026-12-19",
-          "url": "https://alternativa.co.jp/noticias/comunidade/123653/festival-de-cultura-japonesa-acontece-em-manaus-neste-fim-de-semana",
-          "source": "alternativa.co.jp",
-          "quote": "A segunda edição do Jungle Matsuri – Festival de Cultura e Gastronomia Japonesa da Amazônia será realizado de sexta-feira (23) a domingo (25) em Manaus"
-        }
-      ],
-      "description": "Festival de cultura e gastronomia japonesa em Manaus, destacando música e artes tradicionais.",
-      "audience": "Comunidade nipo-brasileira e apreciadores da cultura oriental"
-    },
-    {
-      "topic_key": "evento de games e tecnologia",
-      "title": "Amazon Tecnogame 2026",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Case para cartuchos ou cartões de memória",
-        "Apoio para fones de ouvido Bluetooth",
-        "Suporte para controle de console",
-        "Miniatura articulada de personagens de jogos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://edilenemafra.com/webtvamazonia/dj-rafa-militao-lanca-clipe-da-musica-meu-corre-assista",
-      "source": "edilenemafra.com",
-      "category": "Games",
-      "horizon": "sazonal",
-      "relevance": "O mercado de acessórios para setup gamer é um dos mais aquecidos e ideais para impressão FDM devido à necessidade de customização.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://edilenemafra.com/webtvamazonia/dj-rafa-militao-lanca-clipe-da-musica-meu-corre-assista",
-          "source": "edilenemafra.com",
-          "quote": "um dos eventos mais esperados do ano: o Amazon Tecnogame 2026"
-        }
-      ],
-      "description": "Grande evento voltado para jogos e tecnologia realizado em Manaus.",
-      "audience": "Gamers e entusiastas de hardware"
-    },
-    {
-      "topic_key": "lancamento de games",
-      "title": "Tendência GTA 6",
-      "region": "Brasil",
-      "date": "2026-12-19",
-      "ideas": [
-        "Chaveiros com logos do jogo",
-        "Suportes de controle customizados",
-        "Réplicas de acessórios de personagens",
-        "Organizador de mesa temático"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.instagram.com/popular/trending-topics-brasil",
-      "source": "www.instagram.com",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "A antecipação pelo título cria uma demanda por mercadorias não oficiais (fan-art) acessíveis.",
-      "observations": [
-        {
-          "date": "2026-12-19",
-          "url": "https://www.instagram.com/popular/trending-topics-brasil",
-          "source": "www.instagram.com",
-          "quote": "grand theft auto lidera o Google Trends, puxado pelo lançamento de GTA 6"
-        }
-      ],
-      "description": "O jogo Grand Theft Auto VI gera alto volume de buscas e engajamento no Brasil.",
-      "audience": "Comunidade de jogadores e colecionadores"
     }
   ],
   "coverage": {
