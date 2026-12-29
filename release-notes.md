@@ -1,5 +1,7 @@
-# Printei Hub V8.212
+# Printei Hub V8.215
 
-- Correção de posicionamento e visibilidade do painel MakerWorld em redimensionamento, restauração e troca de abas.
-- Inclui as melhorias de interface até V8.211.
-- Sem alterações na autenticação ou no formato dos registros Cloud.
+- Corrige a detecção de atualizações completas no botão Atualizar.
+- Incorpora a interface V8.214, com vendas rápidas sem agendamento, pagamentos integrais e parciais, e integração com o Caixa.
+- Mantém o perfil local, a autenticação e a estrutura de sincronização Cloud.
+
+Para migrar de uma versão antiga cujo botão Atualizar não encontra novos executáveis, feche o Printei Hub e abra este executável uma única vez.

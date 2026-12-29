@@ -320,6 +320,11 @@ func serve(w http.ResponseWriter,r *http.Request){
   if !authorized(r,"X-Printei-Update"){http.Error(w,"Acesso negado",403);return}
   if r.URL.Path=="/update/install"&&!updating.CompareAndSwap(false,true){fail(w,errors.New("Atualização em andamento"));return}
   m,e:=check()
+  // A newer executable takes priority over the optional interface package.
+  // The old check path accidentally reported available:false even when check() found it.
+  if e==nil&&newer(m.Version,version)&&r.URL.Path=="/update/check"{
+   reply(w,map[string]any{"current":uiVersion(),"version":m.Version,"core":version,"available":true,"light":false});return
+  }
   if e!=nil||!newer(m.Version,version){
    p,ue:=checkUI()
    if ue!=nil{if e!=nil{e=fmt.Errorf("Executável: %v; interface: %v",e,ue)}else{e=ue}}else if newer(p.Version,uiVersion()){
