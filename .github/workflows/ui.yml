@@ -26,6 +26,7 @@ jobs:
                   path.write_text(script, encoding="utf-8")
                   subprocess.run(["node", "--check", str(path)], check=True)
           PY
+          node --test tests/*.cjs
           version=$(jq -er '.version | select(test("^[0-9]+\\.[0-9]+$"))' ui-request.json)
           core=$(jq -er '.version' update.json)
           python3 - "$version" "$core" <<'PY'
