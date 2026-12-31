@@ -1955,6 +1955,20 @@
           "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original."
         }
       ]
+    },
+    {
+      "id": "mg55598f9fbb98377",
+      "name": "Suportes para decoração festiva (personalizados)",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "supply",
+          "source": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLXFWbFY2ZEk3bXRDVXlLSG92eUQyXzhiVDBsRnI3WWhRVWJZaDBoNjRWUTRLU1hBd0hhWXZhWnhhNEgzZFRJS0ZMUndEdFE4Qm1uYlRZYUZJaEFEQWY3bEdRQjFYcGRIeG5xcWRXMmRlbWZtQlRsdXJocERzRkFVc2o5MnkxbFAxMGd4NGdZTVFwekxxMm9tM1BURnhya3BHZEdyV3ZsdUszVHhEWUlYT1JRMHB2Vmk3X3hjMG1MSzZ6Y0d2ZEJYMlB2UE9XLWt6SWtPeUJSbjh4Z9IB6AFBVV95cUxQVXlnN015UkxZTU9XRldnN1dCYklPZHoxVU1ael9TUXBjT19VRWRPbm1ROGpySzV1SG56aEMxTnloRm9oRXpsYmhPcDB4TGtJOG1VaWh1Mm1GY2NIRm9XUERmcHZSZU1vSThnc2l0SndKWXVZSlAxZFRfY3Q3U2EzN1RQNnJ4OVItZzhhUzVwRWJlcmx4Rks4RzlHMV9LME54bVBHZjV0UXRYVldXM0ZKV3k1LWpHZTBGSTVJaDdhMTAwV2dUcnN6ZldxSHJidXpoRTdaQzZHUHhvT0MtZExNaGphZjllMFhj?oc=5",
+          "date": "2026-12-31",
+          "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original."
+        }
+      ]
     }
   ],
   "opportunities": [
@@ -2695,24 +2709,33 @@
       "ideas": [
         "Chaveiro temático de mascote ou bola da Copa",
         "Suporte para celular com design temático de estádio",
-        "Troféu decorativo customizável para grupos de amigos"
+        "Troféu decorativo customizável para grupos de amigos",
+        "Suporte de mesa para bandeiras ou itens colecionáveis",
+        "Troféu estilizado personalizável",
+        "Chaveiros ou insígnias modulares temáticas de futebol"
       ],
       "action": "Validar procura, dimensão e licença comercial antes de produzir.",
       "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
       "source": "iclnoticias.com.br",
       "category": "Esportes",
       "horizon": "sazonal",
-      "relevance": "Grande base de fãs interessada em itens de recordação e decoração temática de alto impacto cultural.",
+      "relevance": "Eventos de grande escala geram picos de busca por produtos que materializam a experiência do torcedor.",
       "observations": [
         {
           "date": "2026-12-31",
           "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
           "source": "iclnoticias.com.br",
           "quote": "A Copa do Mundo de 2026, o retorno do grupo sul-coreano BTS, a vitória de Ana Paula Renault no Big Brother Brasil 26 (BBB26) e a popularização do morango cravejado estão entre os principais destaques do ano no TikTok."
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://valeonnoticias.com.br/tiktok-revela-principais-tendencias-2026-brasil",
+          "source": "valeonnoticias.com.br",
+          "quote": "A Copa do Mundo 2026 foi o assunto mais popular entre os usuários brasileiros"
         }
       ],
-      "description": "A Copa do Mundo FIFA 2026 foi o evento de maior repercussão no Brasil durante o ano, dominando as conversas e o engajamento digital.",
-      "audience": "Fãs de futebol e colecionadores de itens esportivos."
+      "description": "O torneio mobilizou a audiência brasileira, criando um forte apelo para itens colecionáveis e decorativos ligados ao esporte.",
+      "audience": "Torcedores e colecionadores"
     },
     {
       "topic_key": "brandin podziemski",
@@ -2734,6 +2757,459 @@
         }
       ],
       "search_volume_label": "500+"
+    },
+    {
+      "topic_key": "saude e bem estar",
+      "title": "Onda de calor extremo no Rio de Janeiro",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Base de suporte para ventiladores de mesa",
+        "Adaptador de ventilação para garrafas",
+        "Clipe de fixação para toalhas refrescantes",
+        "Tampa de vaso de planta com tela antimosquito",
+        "Suporte protetor para ralos",
+        "Armadilha de mosquitos (modelo de encaixe)",
+        "Organizador de comprimidos personalizado",
+        "Placa de identificação para idosos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ3pVZ1VLQVRvUHBiZ2RqdWNPaFZCWFdFVEh1QlU2aXRJV2ZxUU03WXNqbUE3bjJBWWNOTi1oVzhCS2liWVlRMDdmX2lrNmg1UG1fc0pVaEtGS2sxaDVYdjktU2hHVW1UOFlXc3BvU3VJSGJCMU1YcmNyNlBmam5ZQTBLOXp6eGZ2dno1cWNkVDJWcHlGMkJQeFlscVVYZmQyZVNfeVM1SDZJNkg4NU00TjJPY0FtcTNiNExLTm5xSkE0TGRuTGk2cHROQlZfNFU0Y2RjNlU5N3BsczBVTXZlNWdiRmZNZzJsX1FZ?oc=5",
+      "source": "news.google.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Produtos que auxiliam na organização de rotinas facilitam a vida de quem cuida e garante segurança.",
+      "observations": [
+        {
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ3pVZ1VLQVRvUHBiZ2RqdWNPaFZCWFdFVEh1QlU2aXRJV2ZxUU03WXNqbUE3bjJBWWNOTi1oVzhCS2liWVlRMDdmX2lrNmg1UG1fc0pVaEtGS2sxaDVYdjktU2hHVW1UOFlXc3BvU3VJSGJCMU1YcmNyNlBmam5ZQTBLOXp6eGZ2dno1cWNkVDJWcHlGMkJQeFlscVVYZmQyZVNfeVM1SDZJNkg4NU00TjJPY0FtcTNiNExLTm5xSkE0TGRuTGk2cHROQlZfNFU0Y2RjNlU5N3BsczBVTXZlNWdiRmZNZzJsX1FZ?oc=5",
+          "source": "news.google.com",
+          "quote": "Rio retorna ao Calor 4 após seis dias em protocolo crítico de calor extremo; cidade pode chegar a 37°C hoje"
+        },
+        {
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWDdFZFpIckpEY3JJYzhvN1VyTUlxYkZfeHFESG5uUG9BbS1ZSFpraWFDY3lnVEdKMXp4UEoyX0MxdTdSYnZHUWkyQ1ZRbE9qRjVFYzZBT1czX0NHVWljdlJLMUlRazFidkhKa0RKb2gtbThpam9HX3ZmLW5qWnJsWW9MTGYxSXlSSDhMSFdjTG9ZanRFc2RqRUIyRzY3VUYta1pyR1Y2N2VfdWVFOWEyTndRRDBMeE91bTRxamYzaw?oc=5",
+          "source": "news.google.com",
+          "quote": "Período de viagens e El Niño exigem cuidado extra no combate à dengue"
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVnhiTWY4RjVNNVE4T2N4RXc0QVFHbk5VNDJ5WEd3LXpLWTlyM0tqQzRVQ3VDZ01nbk1fRTk1cnR1R09QcklGS1JBdG1NRXBmY21KWV9GelhTdUxMRGlic2t1T0R6dFZSRUlEendPOE1lbHVrSTlDMFhyUTNTWDdoV0NwNzRleGk2MV9kN2drT1l6dnQ2ZzUxeDVpQUpSUWZic2c?oc=5",
+          "source": "news.google.com",
+          "quote": "Sinais de demência em idosos podem chamar atenção durante as festas"
+        }
+      ],
+      "description": "O período de festas pode expor a necessidade de cuidados e atenção especial com idosos.",
+      "audience": "Cuidadores e familiares de idosos"
+    },
+    {
+      "topic_key": "games",
+      "title": "Sucesso do GTA 6",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte de controle temático para mesa",
+        "Chaveiro personalizado com logo do jogo",
+        "Organizador de cabos para console"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbmJiVjZSQ0VFNGVvbmZFOHJWRVQzNVBrQ2pxR28xRF9pbnM0YlNaaTAwajBiY0dyRGtaMFZTSzZSU1AwelZPZTQxaGMxd1F4RVp2X0pwb01HTS1aZFZCX2lDVGJ2TWpxSEhVVUZZOHhOX3g5UjJxcTBKcnRycExESVh6ZDFNTEprZ0Nnb0VQalp5dVpyVHR6Yy1oV2ZiZFYyMGRHRjFn?oc=5",
+      "source": "news.google.com",
+      "category": "Games",
+      "horizon": "contínua",
+      "relevance": "Alta demanda por produtos licenciáveis ou acessórios temáticos no ecossistema gamer.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbmJiVjZSQ0VFNGVvbmZFOHJWRVQzNVBrQ2pxR28xRF9pbnM0YlNaaTAwajBiY0dyRGtaMFZTSzZSU1AwelZPZTQxaGMxd1F4RVp2X0pwb01HTS1aZFZCX2lDVGJ2TWpxSEhVVUZZOHhOX3g5UjJxcTBKcnRycExESVh6ZDFNTEprZ0Nnb0VQalp5dVpyVHR6Yy1oV2ZiZFYyMGRHRjFn?oc=5",
+          "source": "news.google.com",
+          "quote": "GTA 6 bate recorde impressionante entre vendas e jogadores ativos durante o Natal"
+        }
+      ],
+      "description": "O jogo GTA 6 atingiu marcos de popularidade e vendas durante o período de Natal, consolidando-se como tendência.",
+      "audience": "Gamers e fãs da franquia"
+    },
+    {
+      "topic_key": "saude ambiental",
+      "title": "Qualidade do ar em Manaus",
+      "region": "Manaus",
+      "date": "2026-12-31",
+      "ideas": [
+        "Estrutura para suporte de filtro de ar DIY",
+        "Adaptador para mangueira de exaustão de ventilação",
+        "Suporte de máscara facial personalizada"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNeWJ3ZTc4REd4YmdzVnlaUW9ncHpWenZvVTJ6TWVGeGhGQ0VYcEFER2I1amkyNVRMdXpJSmJIUWttb0hWWVQzZlVDbC00QjU4VG95U0o5WHdkSTRKUnJaZm96aUVJTWJQRWFyLUJ5eXNqMHpvNXY3XzRnZU9Hb0lhQlpacnhXU0FDX3JwRGRGMW9wbXNNc3Fmd2IzdEJQRlNPQV9oYjJjX205eXhDRzNFa24zYWpOTU9PTHEyVThhQk16XzBVRVA0RThHWjBaZ3d3eHVEWi1NcjJ1YmhfLXNjUnoxMHFlUjNNcjZKaERBQ2JBOWNvTlhuNm9RUEkxdkhFb0hOaDFSYkVaZ9IBmAJBVV95cUxQeTc5V1h1eXVoR0s3OXVleGJEbGlvVGF2d1NsaEJKdGlRdV9xdy0tV01UaFhiVy1qZWhiOV9xbjNjUTFYcmlweHN0eTQyZjhJNHQ5dk1OWjNXWFlGcWUtVjVvZlluZC1vLV9KVndpR0g2aHg1ZTh3cmNpVnN6NjZWNlpHZHRsUjJjMWxjRkZGRld6WTlOcTJEa010R2FqV3VHYmctZ3ZYWVNvaXFLc2pBZEcyT0ZyUm9TZTZXQXp1MmFvbzc0cHVuckZYRWNFUkdtaXN6OUlEYnFYUHV4NV9ZQkd2OHFQWjhEMER4cGJjM18zWm5mbmQxWU5yd2VkN3dLVmE3eWtPNDhrMUlpazhqX2l5WXJVeWlW?oc=5",
+      "source": "news.google.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Alerta a necessidade de dispositivos de proteção e melhoria de qualidade de ar domiciliar.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNeWJ3ZTc4REd4YmdzVnlaUW9ncHpWenZvVTJ6TWVGeGhGQ0VYcEFER2I1amkyNVRMdXpJSmJIUWttb0hWWVQzZlVDbC00QjU4VG95U0o5WHdkSTRKUnJaZm96aUVJTWJQRWFyLUJ5eXNqMHpvNXY3XzRnZU9Hb0lhQlpacnhXU0FDX3JwRGRGMW9wbXNNc3Fmd2IzdEJQRlNPQV9oYjJjX205eXhDRzNFa24zYWpOTU9PTHEyVThhQk16XzBVRVA0RThHWjBaZ3d3eHVEWi1NcjJ1YmhfLXNjUnoxMHFlUjNNcjZKaERBQ2JBOWNvTlhuNm9RUEkxdkhFb0hOaDFSYkVaZ9IBmAJBVV95cUxQeTc5V1h1eXVoR0s3OXVleGJEbGlvVGF2d1NsaEJKdGlRdV9xdy0tV01UaFhiVy1qZWhiOV9xbjNjUTFYcmlweHN0eTQyZjhJNHQ5dk1OWjNXWFlGcWUtVjVvZlluZC1vLV9KVndpR0g2aHg1ZTh3cmNpVnN6NjZWNlpHZHRsUjJjMWxjRkZGRld6WTlOcTJEa010R2FqV3VHYmctZ3ZYWVNvaXFLc2pBZEcyT0ZyUm9TZTZXQXp1MmFvbzc0cHVuckZYRWNFUkdtaXN6OUlEYnFYUHV4NV9ZQkd2OHFQWjhEMER4cGJjM18zWm5mbmQxWU5yd2VkN3dLVmE3eWtPNDhrMUlpazhqX2l5WXJVeWlW?oc=5",
+          "source": "news.google.com",
+          "quote": "Manaus tem a pior qualidade do ar entre as capitais do país"
+        }
+      ],
+      "description": "A cidade de Manaus registrou níveis críticos de qualidade do ar na véspera de Ano Novo.",
+      "audience": "Residentes da região metropolitana de Manaus"
+    },
+    {
+      "topic_key": "seguranca de dispositivos moveis em aglomeracoes",
+      "title": "Proteção de dispositivos em eventos públicos",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte de pulso ergonômico com trava para celular",
+        "Capa protetora modular com sistema anti-perda",
+        "Case rígida impermeável com clipe de cinto reforçado",
+        "Cordão ajustável impresso em filamento flexível"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaTZ0TnhpTENGWDR4OWwwbENQQ0p6cEJuSFlzc1ZoRnFnbWN5bm14TmRTYktqS1hPSzJuWThZVmVHV29lOXRiNzBZYk1VY1ByZjU3R3lqZHVDbkRJODhPYVZVU3RrNFBZUkxZWUUyRmFQQlRoR18tN3hLSV9hc0JUYTktVFFwdHFiZl9QWW9VVGVTVGpWX3NjQ3c5RzNrQXpfTjRMVFBRc3NxYTZiTlJGS2JuZzlFWkxldGsxY1NHNlZYaEtURnkwOW1WOUwyUWhxZHZ3QkhodVZwazhQS2pBakVn0gHwAUFVX3lxTE1FdjBVYjhWT3I4empnYm5DNnVQQV9zb2NfZUdZTG5hcWVaaVJZNUpJbEQ4cUF6UmJUUVN0Z0hsMHo3RU1WRkd1TXBFRG0zcTh3dVlIOWtTR2xvR2xHZkVKb3liM0VZUy0zV0R3bFZSZHVNV3JmSnN5NzhpbEhSVEptRDQ3Nlc3d0FFMTIxR01fb0ZJeURJTG9CcHRKSm5tbUswcUhKYjV1c1Y1UER6a0lqeDFLTGhuMWVmenJnbGlSQjhGTGhQZmlaU2dJNFhUZ3hQbHhJb3BwY3dmOW9Gel9sVFlqT0lDV2owc0dqVjZVUA?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "sazonal",
+      "relevance": "Alta demanda por acessórios de proteção práticos durante festivais e shows.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNaTZ0TnhpTENGWDR4OWwwbENQQ0p6cEJuSFlzc1ZoRnFnbWN5bm14TmRTYktqS1hPSzJuWThZVmVHV29lOXRiNzBZYk1VY1ByZjU3R3lqZHVDbkRJODhPYVZVU3RrNFBZUkxZWUUyRmFQQlRoR18tN3hLSV9hc0JUYTktVFFwdHFiZl9QWW9VVGVTVGpWX3NjQ3c5RzNrQXpfTjRMVFBRc3NxYTZiTlJGS2JuZzlFWkxldGsxY1NHNlZYaEtURnkwOW1WOUwyUWhxZHZ3QkhodVZwazhQS2pBakVn0gHwAUFVX3lxTE1FdjBVYjhWT3I4empnYm5DNnVQQV9zb2NfZUdZTG5hcWVaaVJZNUpJbEQ4cUF6UmJUUVN0Z0hsMHo3RU1WRkd1TXBFRG0zcTh3dVlIOWtTR2xvR2xHZkVKb3liM0VZUy0zV0R3bFZSZHVNV3JmSnN5NzhpbEhSVEptRDQ3Nlc3d0FFMTIxR01fb0ZJeURJTG9CcHRKSm5tbUswcUhKYjV1c1Y1UER6a0lqeDFLTGhuMWVmenJnbGlSQjhGTGhQZmlaU2dJNFhUZ3hQbHhJb3BwY3dmOW9Gel9sVFlqT0lDV2owc0dqVjZVUA?oc=5",
+          "source": "news.google.com",
+          "quote": "Réveillon na praia: veja como proteger seu celular durante os shows da virada"
+        }
+      ],
+      "description": "A alta movimentação em eventos de Réveillon exige acessórios para evitar quedas e furtos de smartphones.",
+      "audience": "Turistas e participantes de grandes eventos públicos"
+    },
+    {
+      "topic_key": "gestao termica de dispositivos moveis",
+      "title": "Resfriamento de eletrônicos no verão",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte de mesa ventilado com design otimizado para fluxo de ar",
+        "Dock de carregamento com dissipador de calor integrado",
+        "Case com estrutura de grade para ventilação passiva",
+        "Mini suporte dobrável para elevar o aparelho da superfície"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzFxSVZHa0ZaN3dFMUxyN3kxMXA3RHo1S1JjU0oyN0t0VWh1RHAwVC1UWkp6V1hXNWxEZ3BkZkdBX0pvd2dla3hMSElCVHAtcFdpRktIWjRGajdVLTlscG5KdE43YmNGYnBoVnExREZkcEdnZS1fUVNmaElkckFzaHFoQm42a1hzTG5DNGhTQ1UyVVkzV0dBRnZnaGtzQTE4NDFOak1ETmtwQnBQMjdIS1ctTnVCcXk3NGxUUC04RmVlcVhSS2NEeDliZU43cUdu0gHfAUFVX3lxTE9EWXNidVlqbU1FZHZrMVQ0SmxqeVZzZDlKZl9mbnBOcVB1V2lGV0JvQXl3OFFyblFyYzlkSVlHMXZwcmNEMV95WlZ5blhST2p5Qm1TTmpjSllUWmhNSGJRODIzbVhWLXVIaVlCZ1Fkc0t1VEtnM1JCaDRYS0JEU0VIa1ZwQzlvTWdtdUl4R1E2WkRzRGc2aXhlUkZUZVZaSDR1UGtpMXpURnl1OFU3Y0RNVGF2NmtaOFJ4UXBEWU1nejdERWFmT3Q2dzlqVFYwTVpFNmN0ektjREFwT1FaaDA?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "O aquecimento de aparelhos em climas tropicais como Manaus é uma dor constante dos consumidores.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzFxSVZHa0ZaN3dFMUxyN3kxMXA3RHo1S1JjU0oyN0t0VWh1RHAwVC1UWkp6V1hXNWxEZ3BkZkdBX0pvd2dla3hMSElCVHAtcFdpRktIWjRGajdVLTlscG5KdE43YmNGYnBoVnExREZkcEdnZS1fUVNmaElkckFzaHFoQm42a1hzTG5DNGhTQ1UyVVkzV0dBRnZnaGtzQTE4NDFOak1ETmtwQnBQMjdIS1ctTnVCcXk3NGxUUC04RmVlcVhSS2NEeDliZU43cUdu0gHfAUFVX3lxTE9EWXNidVlqbU1FZHZrMVQ0SmxqeVZzZDlKZl9mbnBOcVB1V2lGV0JvQXl3OFFyblFyYzlkSVlHMXZwcmNEMV95WlZ5blhST2p5Qm1TTmpjSllUWmhNSGJRODIzbVhWLXVIaVlCZ1Fkc0t1VEtnM1JCaDRYS0JEU0VIa1ZwQzlvTWdtdUl4R1E2WkRzRGc2aXhlUkZUZVZaSDR1UGtpMXpURnl1OFU3Y0RNVGF2NmtaOFJ4UXBEWU1nejdERWFmT3Q2dzlqVFYwTVpFNmN0ektjREFwT1FaaDA?oc=5",
+          "source": "news.google.com",
+          "quote": "Como esfriar o celular no calor? Veja dicas para enfrentar o verão"
+        }
+      ],
+      "description": "O aumento das temperaturas no verão brasileiro impacta o desempenho de dispositivos móveis, criando necessidade de acessórios que auxiliem na ventilação.",
+      "audience": "Usuários de tecnologia em regiões quentes"
+    },
+    {
+      "topic_key": "acessorios de moda personalizados",
+      "title": "Tendências de acessórios e moda para eventos",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Presilhas de cabelo com design geométrico moderno",
+        "Brincos modulares minimalistas com encaixe 3D",
+        "Pingentes personalizados para colares de estilo boho",
+        "Bolsa de mão tipo clutch rígida com padrão texturizado"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd1U2aGhtLUlGR0FJb3JPYTVuRDdfY2xEdC14cWUwNkRNcTh3QnlTUFNMVVpEU3lNdHIyNUNyNWp5eEZhcDNNR2RsZlBINWJmeGhFR3poNmdCTjZQZlFQdUdFeHg3SnI1N2xBWmotX0VWNnB1YmlleTBpN2I2RWc3cWlxUnJibHNidFdvZ2dCZ1l1bzZRaVZBNkV2dlg5T2RiXzh5dHE0alNtODJSWGQ5UzlGelVuTmh6b2lQMXVsUU5fbXc?oc=5",
+      "source": "news.google.com",
+      "category": "Cultura",
+      "horizon": "sazonal",
+      "relevance": "Acessórios customizados permitem atender nichos de moda rápida e personalizada.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPd1U2aGhtLUlGR0FJb3JPYTVuRDdfY2xEdC14cWUwNkRNcTh3QnlTUFNMVVpEU3lNdHIyNUNyNWp5eEZhcDNNR2RsZlBINWJmeGhFR3poNmdCTjZQZlFQdUdFeHg3SnI1N2xBWmotX0VWNnB1YmlleTBpN2I2RWc3cWlxUnJibHNidFdvZ2dCZ1l1bzZRaVZBNkV2dlg5T2RiXzh5dHE0alNtODJSWGQ5UzlGelVuTmh6b2lQMXVsUU5fbXc?oc=5",
+          "source": "news.google.com",
+          "quote": "Look de Ano Novo: Da saia 3 Marias ao vestido boho chic, 7 peças para sair do óbvio na virada"
+        }
+      ],
+      "description": "A busca por peças de vestuário e acessórios que fujam do óbvio impulsiona a customização e o uso de acessórios de design único.",
+      "audience": "Público interessado em moda e eventos sociais"
+    },
+    {
+      "topic_key": "eventos de fim de ano",
+      "title": "Réveillon 2027 em Manaus",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Porta-copos temáticos de Réveillon",
+        "Enfeites de mesa personalizados com a marca da festa",
+        "Suportes para celular para registro de shows"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLXFWbFY2ZEk3bXRDVXlLSG92eUQyXzhiVDBsRnI3WWhRVWJZaDBoNjRWUTRLU1hBd0hhWXZhWnhhNEgzZFRJS0ZMUndEdFE4Qm1uYlRZYUZJaEFEQWY3bEdRQjFYcGRIeG5xcWRXMmRlbWZtQlRsdXJocERzRkFVc2o5MnkxbFAxMGd4NGdZTVFwekxxMm9tM1BURnhya3BHZEdyV3ZsdUszVHhEWUlYT1JRMHB2Vmk3X3hjMG1MSzZ6Y0d2ZEJYMlB2UE9XLWt6SWtPeUJSbjh4Z9IB6AFBVV95cUxQVXlnN015UkxZTU9XRldnN1dCYklPZHoxVU1ael9TUXBjT19VRWRPbm1ROGpySzV1SG56aEMxTnloRm9oRXpsYmhPcDB4TGtJOG1VaWh1Mm1GY2NIRm9XUERmcHZSZU1vSThnc2l0SndKWXVZSlAxZFRfY3Q3U2EzN1RQNnJ4OVItZzhhUzVwRWJlcmx4Rks4RzlHMV9LME54bVBHZjV0UXRYVldXM0ZKV3k1LWpHZTBGSTVJaDdhMTAwV2dUcnN6ZldxSHJidXpoRTdaQzZHUHhvT0MtZExNaGphZjllMFhj?oc=5",
+      "source": "news.google.com",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "Alta demanda por itens de conveniência e lembranças de eventos ao ar livre.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLXFWbFY2ZEk3bXRDVXlLSG92eUQyXzhiVDBsRnI3WWhRVWJZaDBoNjRWUTRLU1hBd0hhWXZhWnhhNEgzZFRJS0ZMUndEdFE4Qm1uYlRZYUZJaEFEQWY3bEdRQjFYcGRIeG5xcWRXMmRlbWZtQlRsdXJocERzRkFVc2o5MnkxbFAxMGd4NGdZTVFwekxxMm9tM1BURnhya3BHZEdyV3ZsdUszVHhEWUlYT1JRMHB2Vmk3X3hjMG1MSzZ6Y0d2ZEJYMlB2UE9XLWt6SWtPeUJSbjh4Z9IB6AFBVV95cUxQVXlnN015UkxZTU9XRldnN1dCYklPZHoxVU1ael9TUXBjT19VRWRPbm1ROGpySzV1SG56aEMxTnloRm9oRXpsYmhPcDB4TGtJOG1VaWh1Mm1GY2NIRm9XUERmcHZSZU1vSThnc2l0SndKWXVZSlAxZFRfY3Q3U2EzN1RQNnJ4OVItZzhhUzVwRWJlcmx4Rks4RzlHMV9LME54bVBHZjV0UXRYVldXM0ZKV3k1LWpHZTBGSTVJaDdhMTAwV2dUcnN6ZldxSHJidXpoRTdaQzZHUHhvT0MtZExNaGphZjllMFhj?oc=5",
+          "source": "news.google.com",
+          "quote": "Ponta Negra espera 120 mil pessoas para a virada com esquema especial"
+        }
+      ],
+      "description": "Grandes festas populares ocorrem na orla de Manaus para a celebração da chegada de 2027.",
+      "audience": "Participantes de festas públicas e turistas"
+    },
+    {
+      "topic_key": "astrologia e bem estar",
+      "title": "Tendência Astrológica 2027",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Amuletos de mesa com símbolos do zodíaco",
+        "Organizadores de itens pessoais por signo",
+        "Vasos decorativos minimalistas com constelações"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQek1Wa1ZKWWhfTGx2RjRBY3FtRExsNWpKVjhyVkFKY1JPdDllNmF4c0dvVDFjdEVxUG1jLUdLUGhUaEU4Y1lPQlZRdXU5ZE9GV3Fjd0ROYzRMcEVOUmtaRWRRVWxxWG5zZ0pJRDc3eTVrWVZYcGhlbGQtQkpzM3FXVi0tZExINENFLUU4R0E5c2k4RkpIT1NIWEctYm5hSmt1ZGY1cnRReHN5eFN6bi1BVmZ6NzN3SWk4N0Q2NUw2d0dVT2NGSGhrMG5DcTd1RnVVM0VhZA?oc=5",
+      "source": "news.google.com",
+      "category": "Cultura",
+      "horizon": "contínua",
+      "relevance": "Nichos astrológicos possuem alto engajamento em vendas de objetos personalizados.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQek1Wa1ZKWWhfTGx2RjRBY3FtRExsNWpKVjhyVkFKY1JPdDllNmF4c0dvVDFjdEVxUG1jLUdLUGhUaEU4Y1lPQlZRdXU5ZE9GV3Fjd0ROYzRMcEVOUmtaRWRRVWxxWG5zZ0pJRDc3eTVrWVZYcGhlbGQtQkpzM3FXVi0tZExINENFLUU4R0E5c2k4RkpIT1NIWEctYm5hSmt1ZGY1cnRReHN5eFN6bi1BVmZ6NzN3SWk4N0Q2NUw2d0dVT2NGSGhrMG5DcTd1RnVVM0VhZA?oc=5",
+          "source": "news.google.com",
+          "quote": "O dia da sorte de cada signo em janeiro de 2027"
+        }
+      ],
+      "description": "A busca por previsões astrológicas para 2027 indica forte interesse cultural no tema.",
+      "audience": "Público interessado em esoterismo e autoconhecimento"
+    },
+    {
+      "topic_key": "literatura e leitura",
+      "title": "Crescimento do Mercado Editorial no Brasil",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Marcadores de página com design criativo",
+        "Suportes para livros (bookends) ergonômicos",
+        "Luminárias de leitura de encaixe para livros"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUhKakRfQm14djJUdkREblc3Unc0SXJJdEppVFJ4cVB1UXJpR09GU0k2WHVtLWZqUGxWTVRqcEIzODFXZ01VemtGenBHRUFVUzlQSTVITVF2dDh6bnRNYVRnSnNZWENfZGd2eTBIV0w5MmJNd0g1dWpNV3lrN0NoOWlVY1ZqWVQzaTRpVlBLTWFpMXhKa3I1MWxjY2dNYnZIampFd1VKdFlMaFNkbkQ5RmNsM2xJdw?oc=5",
+      "source": "news.google.com",
+      "category": "Cultura",
+      "horizon": "contínua",
+      "relevance": "O aumento da base de leitores cria demanda constante por acessórios impressos em FDM.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVUhKakRfQm14djJUdkREblc3Unc0SXJJdEppVFJ4cVB1UXJpR09GU0k2WHVtLWZqUGxWTVRqcEIzODFXZ01VemtGenBHRUFVUzlQSTVITVF2dDh6bnRNYVRnSnNZWENfZGd2eTBIV0w5MmJNd0g1dWpNV3lrN0NoOWlVY1ZqWVQzaTRpVlBLTWFpMXhKa3I1MWxjY2dNYnZIampFd1VKdFlMaFNkbkQ5RmNsM2xJdw?oc=5",
+          "source": "news.google.com",
+          "quote": "O Brasil está lendo mais, sim"
+        }
+      ],
+      "description": "O mercado brasileiro registra aumento na leitura, impulsionando a demanda por acessórios literários.",
+      "audience": "Leitores e estudantes"
+    },
+    {
+      "topic_key": "impressao 3d de pecas funcionais",
+      "title": "Prototipagem de veículos funcionais",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suportes específicos para cabos automotivos",
+        "Capas de acabamento para eletrônicos internos",
+        "Clipe de fixação para painel",
+        "Adaptadores para ventilação",
+        "Suportes de acessórios para painel"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa2NOa3pyQXM4WVJiZjA0aHV2dXRma0NCSnFZTlB2blZPS2UxZUtFNDJyNEl3ekktdzU5Smw2bm82ck5YdlZnS3NkU21YVkFJcFRvQy1NX19rTk5fUG45dkRrMkdzaHZEWDU3anhoMnVwRUo5U0pXcHZYMll6emZ5VHEwSGdZZlh1SmV1T01ZWGNHOXpESUwwM0xYRFFxSnRtU3ZaazAwVjNLRmRiX2VKLW9EMmhGUTU4Q1VlejkySWJ0Y3BsdlNwaUdYSzB3OHNaaU1WbkZHT293aUxhWFh2Rm5ULXRRY3owUy0yVg?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "Demonstra a viabilidade de criar peças de reposição ou customização automotiva que não são encontradas no mercado.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQa2NOa3pyQXM4WVJiZjA0aHV2dXRma0NCSnFZTlB2blZPS2UxZUtFNDJyNEl3ekktdzU5Smw2bm82ck5YdlZnS3NkU21YVkFJcFRvQy1NX19rTk5fUG45dkRrMkdzaHZEWDU3anhoMnVwRUo5U0pXcHZYMll6emZ5VHEwSGdZZlh1SmV1T01ZWGNHOXpESUwwM0xYRFFxSnRtU3ZaazAwVjNLRmRiX2VKLW9EMmhGUTU4Q1VlejkySWJ0Y3BsdlNwaUdYSzB3OHNaaU1WbkZHT293aUxhWFh2Rm5ULXRRY3owUy0yVg?oc=5",
+          "source": "news.google.com",
+          "quote": "Engenheiro imprime mais de 600 peças em 3D, monta carro elétrico em casa"
+        }
+      ],
+      "description": "O uso de impressão 3D para criação de componentes mecânicos funcionais de veículos ganhou destaque na mídia nacional.",
+      "audience": "Entusiastas e hobistas de mecânica"
+    },
+    {
+      "topic_key": "equipamentos de saude",
+      "title": "Expansão de soluções em saúde pública",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Organizadores de bancada para instrumentos odontológicos",
+        "Suportes de segurança para lupas cirúrgicas",
+        "Adaptadores de mangueiras para aspiração",
+        "Cases protetores para moldagens",
+        "Modelos anatômicos educacionais"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGlDRVVURmRjVldyQVN2Qm1wSlo4Q0hzOVRPVm43aUk5c0Q2anhnZ2poa3dRS1NjTmpqN2ZMOGdwZmZCWjdNeHJVdGs2Y1UtYy1tR2d1T0Y1NE5VRk53NkdhbExsMVEwWjVWeEF1a05OMHJ2Y1lmdURDc21PdmNHOGJLODhtNUwya21rZTNtWTFKWnRwdVFGa3lINkxxRE1CRnpKbk9CMXh0NWZCOVE?oc=5",
+      "source": "news.google.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Existe um nicho para acessórios que facilitem a rotina clínica através de peças impressas personalizadas.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUGlDRVVURmRjVldyQVN2Qm1wSlo4Q0hzOVRPVm43aUk5c0Q2anhnZ2poa3dRS1NjTmpqN2ZMOGdwZmZCWjdNeHJVdGs2Y1UtYy1tR2d1T0Y1NE5VRk53NkdhbExsMVEwWjVWeEF1a05OMHJ2Y1lmdURDc21PdmNHOGJLODhtNUwya21rZTNtWTFKWnRwdVFGa3lINkxxRE1CRnpKbk9CMXh0NWZCOVE?oc=5",
+          "source": "news.google.com",
+          "quote": "Saúde bucal em São Bernardo passa de 735 mil atendimentos"
+        }
+      ],
+      "description": "O aumento no volume de atendimentos de saúde demanda acessórios de organização e auxílio para fluxos clínicos.",
+      "audience": "Clínicas odontológicas e profissionais de saúde"
+    },
+    {
+      "topic_key": "impressao 3d para organizacao",
+      "title": "Demanda por produtos de setup e organização 3D",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte para headset modular",
+        "Organizadores de cabos de mesa",
+        "Suporte para controle de videogame",
+        "Vaso geométrico modular para suculentas"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://tamotudo3d.com.br/blog/produtos-3d-mais-vendidos-shopee-mercado-livre",
+      "source": "tamotudo3d.com.br",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "Alta aceitação de produtos impressos em 3D de pequeno porte para organização de mesas.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://tamotudo3d.com.br/blog/produtos-3d-mais-vendidos-shopee-mercado-livre",
+          "source": "tamotudo3d.com.br",
+          "quote": "O Mercado Livre segura ticket maior em peça de setup e de personagem (e, fora do ranking, em vaso de kit)"
+        }
+      ],
+      "description": "Alta procura por acessórios de organização para setups e itens de decoração personalizados no mercado nacional.",
+      "audience": "Gamer e entusiastas de tecnologia"
+    },
+    {
+      "topic_key": "mercado de manicure e estetica",
+      "title": "Popularidade de ferramentas e kits profissionais de manicure",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Organizador de pincéis de nail art",
+        "Suporte para cabine de unha em gel",
+        "Display para exposição de esmaltes",
+        "Espaçadores de dedos ergonômicos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://pt.accio.com/business/popular-tabela-de-preco-de-manicure",
+      "source": "pt.accio.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Itens organizadores e acessórios modulares possuem alto valor agregado para profissionais locais.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://pt.accio.com/business/popular-tabela-de-preco-de-manicure",
+          "source": "pt.accio.com",
+          "quote": "Ferramentas Profissionais: Equipamentos como alicates, alicate de cutícula e alicate de fibra são fundamentais"
+        }
+      ],
+      "description": "O setor de manicure demanda organização e ferramentas que facilitem o fluxo de trabalho profissional.",
+      "audience": "Manicures e profissionais de estética"
+    },
+    {
+      "topic_key": "jardinagem urbana",
+      "title": "Crescimento de horta vertical e jardinagem em casa",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Gancho de parede para vasos",
+        "Suporte modular para horta vertical",
+        "Auto-irrigadores impressos em 3D",
+        "Identificadores de plantas (placas)"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://achadosdamy.com.br/jardim",
+      "source": "achadosdamy.com.br",
+      "category": "Sazonal",
+      "horizon": "contínua",
+      "relevance": "Adaptável para A1 Mini com peças modulares e otimizadas em material plástico.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://achadosdamy.com.br/jardim",
+          "source": "achadosdamy.com.br",
+          "quote": "Monte sua horta vertical em casa com esses achados da Shopee. Vasos de parede, prateleiras suspensas e kits completos"
+        }
+      ],
+      "description": "Tendência de cultivo em espaços reduzidos, demandando suportes decorativos e funcionais.",
+      "audience": "Donos de casa e entusiastas de plantas"
+    },
+    {
+      "topic_key": "cultura pop retro",
+      "title": "Nostalgia 2016 (2026 é o novo 2016)",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suportes para dispositivos com estética retrô colorida",
+        "Organizadores de mesa baseados em ícones do design de 2016",
+        "Capas decorativas para itens modernos com estilo nostálgico"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo",
+      "source": "newsroom.tiktok.com",
+      "category": "Cultura",
+      "horizon": "contínua",
+      "relevance": "Tendências de estilo de vida possuem alta conversão em objetos de decoração que evocam memórias afetivas.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo",
+          "source": "newsroom.tiktok.com",
+          "quote": "A tendência ‘2026 é o novo 2016’ liderou o ranking global de tendências, com criadores resgatando a moda, a música e os filtros de uma década atrás"
+        }
+      ],
+      "description": "A estética dos anos 2010 retornou como uma tendência de estilo, valorizando a nostalgia visual.",
+      "audience": "Jovens adultos e entusiastas de design retrô"
+    },
+    {
+      "topic_key": "sindicato",
+      "title": "sindicato",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [],
+      "category": "Outros",
+      "horizon": "desconhecida",
+      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
+      "source": "Google Trends",
+      "url": "https://trends.google.com/trending/rss?geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://trends.google.com/trending/rss?geo=BR",
+          "source": "Google Trends",
+          "traffic": "200+"
+        }
+      ],
+      "search_volume_label": "200+"
     },
     {
       "topic_key": "dia dos namorados",
@@ -4241,42 +4717,6 @@
       "audience": "Público religioso, participantes de festivais e turistas locais."
     },
     {
-      "topic_key": "saude e bem estar",
-      "title": "Onda de calor extremo no Rio de Janeiro",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Base de suporte para ventiladores de mesa",
-        "Adaptador de ventilação para garrafas",
-        "Clipe de fixação para toalhas refrescantes",
-        "Tampa de vaso de planta com tela antimosquito",
-        "Suporte protetor para ralos",
-        "Armadilha de mosquitos (modelo de encaixe)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ3pVZ1VLQVRvUHBiZ2RqdWNPaFZCWFdFVEh1QlU2aXRJV2ZxUU03WXNqbUE3bjJBWWNOTi1oVzhCS2liWVlRMDdmX2lrNmg1UG1fc0pVaEtGS2sxaDVYdjktU2hHVW1UOFlXc3BvU3VJSGJCMU1YcmNyNlBmam5ZQTBLOXp6eGZ2dno1cWNkVDJWcHlGMkJQeFlscVVYZmQyZVNfeVM1SDZJNkg4NU00TjJPY0FtcTNiNExLTm5xSkE0TGRuTGk2cHROQlZfNFU0Y2RjNlU5N3BsczBVTXZlNWdiRmZNZzJsX1FZ?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "A conscientização sobre prevenção cria mercado para utensílios físicos simples que impedem a proliferação do mosquito em ambientes domésticos.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOZ3pVZ1VLQVRvUHBiZ2RqdWNPaFZCWFdFVEh1QlU2aXRJV2ZxUU03WXNqbUE3bjJBWWNOTi1oVzhCS2liWVlRMDdmX2lrNmg1UG1fc0pVaEtGS2sxaDVYdjktU2hHVW1UOFlXc3BvU3VJSGJCMU1YcmNyNlBmam5ZQTBLOXp6eGZ2dno1cWNkVDJWcHlGMkJQeFlscVVYZmQyZVNfeVM1SDZJNkg4NU00TjJPY0FtcTNiNExLTm5xSkE0TGRuTGk2cHROQlZfNFU0Y2RjNlU5N3BsczBVTXZlNWdiRmZNZzJsX1FZ?oc=5",
-          "source": "news.google.com",
-          "quote": "Rio retorna ao Calor 4 após seis dias em protocolo crítico de calor extremo; cidade pode chegar a 37°C hoje"
-        },
-        {
-          "date": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWDdFZFpIckpEY3JJYzhvN1VyTUlxYkZfeHFESG5uUG9BbS1ZSFpraWFDY3lnVEdKMXp4UEoyX0MxdTdSYnZHUWkyQ1ZRbE9qRjVFYzZBT1czX0NHVWljdlJLMUlRazFidkhKa0RKb2gtbThpam9HX3ZmLW5qWnJsWW9MTGYxSXlSSDhMSFdjTG9ZanRFc2RqRUIyRzY3VUYta1pyR1Y2N2VfdWVFOWEyTndRRDBMeE91bTRxamYzaw?oc=5",
-          "source": "news.google.com",
-          "quote": "Período de viagens e El Niño exigem cuidado extra no combate à dengue"
-        }
-      ],
-      "description": "Alertas sobre o aumento de casos de dengue devido ao clima e períodos de viagens.",
-      "audience": "Proprietários de residências, síndicos e famílias."
-    },
-    {
       "topic_key": "gestao de energia residencial",
       "title": "Parada programada de energia em Manaus",
       "region": "Manaus",
@@ -4592,418 +5032,12 @@
       ],
       "description": "A busca por otimização de pequenos espaços domésticos com soluções modulares e baratas permanece em alta.",
       "audience": "Pessoas buscando organização doméstica"
-    },
-    {
-      "topic_key": "turismo de ferias",
-      "title": "Alta Temporada de Férias em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-29",
-      "ideas": [
-        "Identificador de bagagem personalizado",
-        "Organizador de cabos para viagem",
-        "Adaptador de suporte para tablets em encostos de assento",
-        "Gancho de pendurar para malas de mão"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1g1dnVqR1NhMXZ0SnRzd1NCLWZ3WElYM2hjenJhcE9aVU43bU5QcDdTUTI1UjlMdnNtT05qZjV4UFlhWjBHX21LQ0xBcFZnVE5NampUUHZCZTJjNmxBajBheXZrclBFMms4NVdJRjdEQ0oxcUJadFVKeDh4RUJyWElrY1Vkb0FBdVNVdXRrcF9vdTlqblBBWGo4T3o5NnJpemk1Rkw3MzEwUmNjVVEtRl9IRktJRkxoaXU0QjdDTWJSRW8?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "O grande volume de passageiros gera necessidade por acessórios práticos de viagem e organização.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOb1g1dnVqR1NhMXZ0SnRzd1NCLWZ3WElYM2hjenJhcE9aVU43bU5QcDdTUTI1UjlMdnNtT05qZjV4UFlhWjBHX21LQ0xBcFZnVE5NampUUHZCZTJjNmxBajBheXZrclBFMms4NVdJRjdEQ0oxcUJadFVKeDh4RUJyWElrY1Vkb0FBdVNVdXRrcF9vdTlqblBBWGo4T3o5NnJpemk1Rkw3MzEwUmNjVVEtRl9IRktJRkxoaXU0QjdDTWJSRW8?oc=5",
-          "source": "news.google.com",
-          "quote": "Manaus Airport deve receber mais de 500 mil passageiros na alta temporada de férias"
-        }
-      ],
-      "description": "Fluxo intenso de passageiros circulando pelo Aeroporto de Manaus durante o período de férias.",
-      "audience": "Turistas e viajantes"
-    },
-    {
-      "topic_key": "eventos de reality show",
-      "title": "BBB 27: Casa de Vidro em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-29",
-      "ideas": [
-        "Miniatura decorativa da Casa de Vidro",
-        "Suporte de celular temático do BBB",
-        "Chaveiros personalizados com logo do evento"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2FRTlVlQWVfNkR1V2ZhMUdWNnB4VnRqOFZZYWg4bTJCRmlsMXBZdUJtNC13ZE5uQmRwNG9UTGVDY1ZKTWx6VThDbU1QZXVXa0Fsd1lTU3BGRU55dnR1R2ZVZEFERnNxV29Ya2ZZTkRuYUk4RkVSclpyYmZ2RW95eWZFeDYyWVlrQ2pUT2Y0dlllZ2NXT3RPYzhONk1CTWtaLUtvN1llaUNKQnlJaDJVRi1IeTZfNkxJMkNVeFkzeWgxTjhkemdTX2ZUWE84UlpMV3VIUE1n0gHkAUFVX3lxTE9rTlM0a0RnRHJzZ2pwSlpUZE4tX1VySGFzdWkzMzdDUXhReHJ6X3lsaWdqV0dkR1FfRUROUlMzcXNHNkk4eXBPZXVoWFNxZG5HRGY4QTk3SzRmOXlBY2tib3luWVJWRGFPRC13Y0dUMXJTbjNCV0JBS0dpYkRTd19NRlVRUTFHeUNYVFcyY0o2MlZpNjNZbndEeWtjTFVUZ0lYdEJpU1BiR1NtdVA5Wi04YVMzUDNDWThWVEtCQ1BoclZrNWp1bUQtOFNLd0ZVWVFnVk1zS1ZVSWhQOGc3VUNEOC0yaA?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "Alta visibilidade local para produtos temáticos de nicho.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT2FRTlVlQWVfNkR1V2ZhMUdWNnB4VnRqOFZZYWg4bTJCRmlsMXBZdUJtNC13ZE5uQmRwNG9UTGVDY1ZKTWx6VThDbU1QZXVXa0Fsd1lTU3BGRU55dnR1R2ZVZEFERnNxV29Ya2ZZTkRuYUk4RkVSclpyYmZ2RW95eWZFeDYyWVlrQ2pUT2Y0dlllZ2NXT3RPYzhONk1CTWtaLUtvN1llaUNKQnlJaDJVRi1IeTZfNkxJMkNVeFkzeWgxTjhkemdTX2ZUWE84UlpMV3VIUE1n0gHkAUFVX3lxTE9rTlM0a0RnRHJzZ2pwSlpUZE4tX1VySGFzdWkzMzdDUXhReHJ6X3lsaWdqV0dkR1FfRUROUlMzcXNHNkk4eXBPZXVoWFNxZG5HRGY4QTk3SzRmOXlBY2tib3luWVJWRGFPRC13Y0dUMXJTbjNCV0JBS0dpYkRTd19NRlVRUTFHeUNYVFcyY0o2MlZpNjNZbndEeWtjTFVUZ0lYdEJpU1BiR1NtdVA5Wi04YVMzUDNDWThWVEtCQ1BoclZrNWp1bUQtOFNLd0ZVWVFnVk1zS1ZVSWhQOGc3VUNEOC0yaA?oc=5",
-          "source": "news.google.com",
-          "quote": "BBB 27: Casa de Vidro está confirmada em Manaus"
-        }
-      ],
-      "description": "O reality show BBB 27 terá uma de suas Casas de Vidro instalada em Manaus.",
-      "audience": "Fãs de reality shows e público jovem local."
-    },
-    {
-      "topic_key": "desenvolvimento urbano e gastronomia",
-      "title": "Inauguração da Rua Gastronômica Ferreira Pena",
-      "region": "Manaus",
-      "date": "2026-12-29",
-      "ideas": [
-        "Placas de mesa personalizadas para restaurantes",
-        "Suportes para cardápios em filamento",
-        "Identificadores de mesa numerados para eventos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1ltNFZ1VUNQRzc0NWRUeHNvdmtZUFRfaWdrRUFKQnBVSUh0eTdrMVdBb0l6RE1jR1A4QnkzUkE4MUZJVTdPb21FM3MxdV9tT3ZpTUFCVG95VmtHQS1CSlRrRUM5RWJ5UmJtRUJ6cWg2YjY1NkFBeUZSVXEzZ2RxalNacTBhQlBBY3VWajJYLUwtb1hmZTVuTXkxcndPZUJsQXlKZmRR?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Criação de novo polo comercial demandando sinalização e organização de mesas.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV1ltNFZ1VUNQRzc0NWRUeHNvdmtZUFRfaWdrRUFKQnBVSUh0eTdrMVdBb0l6RE1jR1A4QnkzUkE4MUZJVTdPb21FM3MxdV9tT3ZpTUFCVG95VmtHQS1CSlRrRUM5RWJ5UmJtRUJ6cWg2YjY1NkFBeUZSVXEzZ2RxalNacTBhQlBBY3VWajJYLUwtb1hmZTVuTXkxcndPZUJsQXlKZmRR?oc=5",
-          "source": "news.google.com",
-          "quote": "Ferreira Pena vira a primeira rua gastronômica de Manaus com inauguração nesta terça"
-        }
-      ],
-      "description": "Manaus inaugura sua primeira rua dedicada à gastronomia na Ferreira Pena.",
-      "audience": "Proprietários de restaurantes e frequentadores da zona gastronômica."
-    },
-    {
-      "topic_key": "festas de fim de ano",
-      "title": "Réveillon em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-29",
-      "ideas": [
-        "Acessórios de festas customizados",
-        "Suportes de celular para gravação de eventos",
-        "Tags de identificação para brindes promocionais"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOX0psQmxGZDRaaVU3bDdTODJXQjZLYVdNcDB4VTRWQVNXSlgtMkk5S2g0NE85dnd1Q20zNVRZY0dVOGZ0alVKaVV5aVNlU1J3ckU5YlZTWjFUZ21KdTdnQXFINWN5R1hyTE1pSlBzYk5jaXBuQkkxRF9aSGd2amRxYkxGbWVfRVdYZ3JkTGt4LUFQM20yOWNwbkxLcHFwaUFxZFRzWWc4MlUwZEZHMkNGZ0UyVEVFWkxLZUpCWERxeHhYc3V5VGJ4RTg0ZFllNnI4OGEtUTc3THhxRmxUU3lyUjdwT1dxcml6ODVObXloaS1BLTZjQy0ydDU4OVVOdzhUbUNacjdtWGFVTkVRZmF2M19SRWXSAaMCQVVfeXFMUDZCcUpocjJraTFiWEM0bUxVZUZnNkZmYmFNTkg5eWVKNXNMcmdXaFloaVBSX0xHVmtya08xc21adjdzeW8yTFJnUTVub1g4TzdHT3RxUkNIZVV4MC1pZlVhVjVXUTFlR0dzLVZMNUp4MGNqeXRwTThkVFpkYU1CSWEydjNBXzVwZjRkekIxekFuYmROTEZyMWZfZXpDREVValVTZ0NwU0Z6Y05KVldMQ1gwOWJHczVmTF96aWI2bFltSjF5U3hMZG9vdG1JX3p1VXJEN2FsZTBUYWpWTGRjLVlvRUpma0Uya1ZuTlZWdU5RYVRsY1BuelF3UWdEd3dXUjR0RlNVbDZvVjVxd2kwUXVaQy16b3ZTYlp6MDN6QjQteGtn?oc=5",
-      "source": "news.google.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Grande concentração de pessoas em eventos públicos favorece itens de conveniência.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOX0psQmxGZDRaaVU3bDdTODJXQjZLYVdNcDB4VTRWQVNXSlgtMkk5S2g0NE85dnd1Q20zNVRZY0dVOGZ0alVKaVV5aVNlU1J3ckU5YlZTWjFUZ21KdTdnQXFINWN5R1hyTE1pSlBzYk5jaXBuQkkxRF9aSGd2amRxYkxGbWVfRVdYZ3JkTGt4LUFQM20yOWNwbkxLcHFwaUFxZFRzWWc4MlUwZEZHMkNGZ0UyVEVFWkxLZUpCWERxeHhYc3V5VGJ4RTg0ZFllNnI4OGEtUTc3THhxRmxUU3lyUjdwT1dxcml6ODVObXloaS1BLTZjQy0ydDU4OVVOdzhUbUNacjdtWGFVTkVRZmF2M19SRWXSAaMCQVVfeXFMUDZCcUpocjJraTFiWEM0bUxVZUZnNkZmYmFNTkg5eWVKNXNMcmdXaFloaVBSX0xHVmtya08xc21adjdzeW8yTFJnUTVub1g4TzdHT3RxUkNIZVV4MC1pZlVhVjVXUTFlR0dzLVZMNUp4MGNqeXRwTThkVFpkYU1CSWEydjNBXzVwZjRkekIxekFuYmROTEZyMWZfZXpDREVValVTZ0NwU0Z6Y05KVldMQ1gwOWJHczVmTF96aWI2bFltSjF5U3hMZG9vdG1JX3p1VXJEN2FsZTBUYWpWTGRjLVlvRUpma0Uya1ZuTlZWdU5RYVRsY1BuelF3UWdEd3dXUjR0RlNVbDZvVjVxd2kwUXVaQy16b3ZTYlp6MDN6QjQteGtn?oc=5",
-          "source": "news.google.com",
-          "quote": "Vai passar o Réveillon em Manaus? Veja quais ruas serão interditadas e quais ônibus pegar para chegar às festas"
-        }
-      ],
-      "description": "Planejamento e logística para a festa de Réveillon oficial em Manaus.",
-      "audience": "Turistas e moradores locais participando das festividades."
-    },
-    {
-      "topic_key": "cultura religiosa e ancestral",
-      "title": "Festival Afro-Amazônico de Yemanjá",
-      "region": "Manaus",
-      "date": "2026-12-29",
-      "ideas": [
-        "Estatuetas estilizadas em estilo minimalista",
-        "Suportes decorativos para velas (castiçais)",
-        "Pingentes e amuletos simbólicos",
-        "Vasos de cerâmica decorados para flores"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVlON2hRbDdocGVfUjN1ZFd2TXlzWWdpWWMyaExBUmhYRkNkeWxnUG9qUjlPZjR3MU1WM1NLbjBINWdmbnlpVmtiU0I0S3NyMU40ZkZFanRET1g0Zk55ejhWSUZ4RzVZeUowSUxldVYzNGF2Zl9FR1hfOFc2R3kxQ2czZ0dLS0s4U0lvSWhKSU5zQ25fN1ZnQkowc1JseGZCbEY0RC1FTWlDSnlUOTRJa2R5T1dWdzBYVXJ2LXRXNA?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "sazonal",
-      "relevance": "Potencial para produtos decorativos que celebram a identidade cultural local.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVlON2hRbDdocGVfUjN1ZFd2TXlzWWdpWWMyaExBUmhYRkNkeWxnUG9qUjlPZjR3MU1WM1NLbjBINWdmbnlpVmtiU0I0S3NyMU40ZkZFanRET1g0Zk55ejhWSUZ4RzVZeUowSUxldVYzNGF2Zl9FR1hfOFc2R3kxQ2czZ0dLS0s4U0lvSWhKSU5zQ25fN1ZnQkowc1JseGZCbEY0RC1FTWlDSnlUOTRJa2R5T1dWdzBYVXJ2LXRXNA?oc=5",
-          "source": "news.google.com",
-          "quote": "‘Festival de Yemanjá’ reúne fé, ancestralidade e cultura afro-amazônica em Manaus"
-        }
-      ],
-      "description": "Evento cultural em Manaus focado em ancestralidade afro-amazônica na orla da Ponta Negra.",
-      "audience": "Público interessado em artigos religiosos e de decoração cultural."
-    },
-    {
-      "topic_key": "organizacao domestica",
-      "title": "Tendência de organizadores estéticos",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Divisórias modulares para gavetas",
-        "Suportes para pincéis de maquiagem",
-        "Expositores de acessórios"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.oquesobra.com.br/blog/Produtos-Mais-Vendidos-no-Shopee-Guia-Prático-de-Escala-para-2026",
-      "source": "www.oquesobra.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por personalização e estética na organização.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://www.oquesobra.com.br/blog/Produtos-Mais-Vendidos-no-Shopee-Guia-Prático-de-Escala-para-2026",
-          "source": "www.oquesobra.com.br",
-          "quote": "Organizadores de Acrílico para Cosméticos: Itens estéticos que geram forte desejo visual em fotos e vídeos."
-        }
-      ],
-      "description": "Crescente demanda por itens de organização visualmente atraentes para redes sociais.",
-      "audience": "Público doméstico e influenciadores digitais"
-    },
-    {
-      "topic_key": "escritorio",
-      "title": "Ergonomia para Home Office",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Suporte elevatório de notebook",
-        "Suporte de pulso ergonômico",
-        "Organizador de cabos de mesa"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.oquesobra.com.br/blog/Produtos-Mais-Vendidos-no-Shopee-Guia-Prático-de-Escala-para-2026",
-      "source": "www.oquesobra.com.br",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Alta escalabilidade em impressão 3D para A1 Mini.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://www.oquesobra.com.br/blog/Produtos-Mais-Vendidos-no-Shopee-Guia-Prático-de-Escala-para-2026",
-          "source": "www.oquesobra.com.br",
-          "quote": "Acessórios Ergonômicos para Home Office"
-        }
-      ],
-      "description": "Produtos de ergonomia são uma tendência forte para o ambiente de trabalho remoto.",
-      "audience": "Trabalhadores remotos"
-    },
-    {
-      "topic_key": "aquarismo",
-      "title": "Aquarismo Doméstico",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Cavernas ou tocas personalizadas para peixes",
-        "Suportes de plantas suspensos para aquário",
-        "Divisórias internas modulares para aquário",
-        "Clip para fixação de ração em pastilha"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://shopee.com.br/blog/como-montar-um-aquario-para-peixes-de-agua-doce",
-      "source": "shopee.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Forte presença de mercado em Manaus e alta demanda por acessórios específicos não tóxicos.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://shopee.com.br/blog/como-montar-um-aquario-para-peixes-de-agua-doce",
-          "source": "shopee.com.br",
-          "quote": "A decoração é importante para criar um ambiente agradável e confortável para os peixes, além de tornar o aquário mais atraente visualmente. Utilize pedras, troncos, plantas artificiais e outros objetos adequados para o ambiente aquático."
-        }
-      ],
-      "description": "Criação de acessórios decorativos e funcionais para aquários, facilitando o enriquecimento ambiental para peixes.",
-      "audience": "Aquaristas e hobbistas"
-    },
-    {
-      "topic_key": "eventos sazonais",
-      "title": "Carnaval de Manaus",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Brincos geométricos em filamento PLA",
-        "Presilhas de cabelo modulares",
-        "Pingentes decorativos para bijuterias"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://g1.globo.com/am/amazonas/carnaval/2024/carnaval-amazonico/noticia/2025/02/23/comercio-preve-alta-nas-vendas-para-o-carnaval-em-manaus-veja-lista-de-produtos-mais-procurados.ghtml",
-      "source": "g1.globo.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por acessórios personalizados e baratos durante o período festivo.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://g1.globo.com/am/amazonas/carnaval/2024/carnaval-amazonico/noticia/2025/02/23/comercio-preve-alta-nas-vendas-para-o-carnaval-em-manaus-veja-lista-de-produtos-mais-procurados.ghtml",
-          "source": "g1.globo.com",
-          "quote": "A tendência para esse Carnaval são as peças de miçanga feitas a mão."
-        }
-      ],
-      "description": "Período de alta no consumo de acessórios e itens decorativos para festas e blocos em Manaus.",
-      "audience": "Consumidores de moda e foliões"
-    },
-    {
-      "topic_key": "home office e produtividade",
-      "title": "Organização de Mesa e Papelaria",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Organizadores de canetas modulares",
-        "Suportes para post-its",
-        "Estojos de mesa rígidos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.publicidadedesign.com.br/produtos-mais-vendidos-na-shopee",
-      "source": "www.publicidadedesign.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Itens úteis, de baixo custo e alta frequência de uso.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://www.publicidadedesign.com.br/produtos-mais-vendidos-na-shopee",
-          "source": "www.publicidadedesign.com.br",
-          "quote": "organizadores de mesa de acrílico"
-        }
-      ],
-      "description": "Crescente procura por itens estéticos para organização de mesas de trabalho e estudos.",
-      "audience": "Estudantes e profissionais em home office"
-    },
-    {
-      "topic_key": "esoterismo e misticismo",
-      "title": "Feira Mística de Manaus",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Suporte para incenso com design orgânico",
-        "Base decorativa para cristais e pedras",
-        "Caixas organizadoras com símbolos místicos gravados",
-        "Suporte para cartas de tarô"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://d24am.com/plus/halloween-amazonico-feira-mistica-de-manaus-tera-5-dias-de-evento",
-      "source": "d24am.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Mercado consolidado e nichado com demanda por itens decorativos exclusivos.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://d24am.com/plus/halloween-amazonico-feira-mistica-de-manaus-tera-5-dias-de-evento",
-          "source": "d24am.com",
-          "quote": "O que começou como uma aposta ousada hoje é o maior símbolo da força do mercado esotérico em toda a Região Norte do Brasil."
-        }
-      ],
-      "description": "Feira consolidada como vitrine de negócios do mercado esotérico no Amazonas.",
-      "audience": "Praticantes de terapias holísticas e entusiastas do mercado esotérico."
-    },
-    {
-      "topic_key": "organizacao residencial e workspace",
-      "title": "Honeycomb Storage Wall (HSW)",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Suporte para cabos modular",
-        "Prateleira hexagonal encaixável",
-        "Ganchos para ferramentas leves",
-        "Suporte de parede para fone de ouvido"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://boredom-at-work.com/best-functional-3d-prints",
-      "source": "boredom-at-work.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por personalização de espaços de trabalho e otimização de bancadas.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://boredom-at-work.com/best-functional-3d-prints",
-          "source": "boredom-at-work.com",
-          "quote": "A wall-mounted organization system using interlocking hexagonal tiles. Mount it above your desk or in a workshop and snap on hooks, holders, shelves, and bins."
-        }
-      ],
-      "description": "Sistema de organização modular montável em parede utilizando encaixes hexagonais, ideal para otimização de espaços de trabalho.",
-      "audience": "Trabalhadores remotos e entusiastas de organização"
-    },
-    {
-      "topic_key": "papelaria e organizacao de mesa",
-      "title": "Suportes e Organizadores de Mesa Temáticos",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Porta-lápis inspirado em pneus de corrida",
-        "Suporte de celular modular",
-        "Organizador de canetas em formato geométrico",
-        "Porta-cartões minimalista"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://3d4create.com/pen-holder-3d-print-best-models-for-3d-printing",
-      "source": "3d4create.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Transforma itens de escritório em objetos de decoração personalizados.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://3d4create.com/pen-holder-3d-print-best-models-for-3d-printing",
-          "source": "3d4create.com",
-          "quote": "Rev up your desk with the F1 tires pen holder, a sleek and functional masterpiece inspired by the world of Formula 1 racing."
-        }
-      ],
-      "description": "Produtos funcionais com design temático para organizar materiais de escrita e escritório.",
-      "audience": "Estudantes e profissionais de escritório"
-    },
-    {
-      "topic_key": "conforto em viagens",
-      "title": "Acessórios para Viagens",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Bandeja de lanche para porta-copos veicular",
-        "Suporte de pescoço estruturado",
-        "Case para passaporte personalizado",
-        "Gancho de cabide para encosto de banco"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.selfcad.com/blog/3d-printed-comfort-accessories-for-long-trips",
-      "source": "www.selfcad.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Resolve problemas de espaço e conforto em carros de forma modular.",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://www.selfcad.com/blog/3d-printed-comfort-accessories-for-long-trips",
-          "source": "www.selfcad.com",
-          "quote": "Car Seat Snack Tray & Cup Holder - Comfort for Road Trips"
-        }
-      ],
-      "description": "Acessórios de utilidade prática projetados para organizar e aumentar o conforto durante deslocamentos longos em veículos.",
-      "audience": "Viajantes frequentes e motoristas"
-    },
-    {
-      "topic_key": "sergio moro",
-      "title": "sergio moro",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [],
-      "category": "Outros",
-      "horizon": "desconhecida",
-      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
-      "source": "Google Trends",
-      "url": "https://trends.google.com/trending/rss?geo=BR",
-      "observations": [
-        {
-          "date": "2026-12-29",
-          "url": "https://trends.google.com/trending/rss?geo=BR",
-          "source": "Google Trends",
-          "traffic": "200+"
-        }
-      ],
-      "search_volume_label": "200+"
     }
   ],
   "coverage": {
     "queries_planned": 16,
-    "indexed_results": 498,
-    "rss_results": 203,
+    "indexed_results": 500,
+    "rss_results": 202,
     "rss_feeds_ok": 7,
     "new_evidence": 1,
     "niches": [
