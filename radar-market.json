@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "products": [
     {
       "id": "mps5",
@@ -1941,6 +1941,20 @@
           "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original."
         }
       ]
+    },
+    {
+      "id": "mg61419ec1d9d25fc",
+      "name": "Vaga de emprego",
+      "region": "Manaus",
+      "evidence": [
+        {
+          "kind": "supply",
+          "source": "news.google.com",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOUtWLWpQcGE0ekFhOVlHRDdKT2haTDYzdm15eGl1em1hLWk3bXNZcXl6MGliSUp0WUF4enpnTFlnckw0QklyN1hiU2Q1TUprVmxtUFgtbHBHTWhWczl3VGdyLUdzQ1N4TWd2NGJrUENYTmV2bEgwSEpOQnljazR1V0Q4WnNuNXZOOFB4RFlzYw?oc=5",
+          "date": "2026-12-31",
+          "note": "Resultado indexado via Tavily; oferta ainda não conferida na página original."
+        }
+      ]
     }
   ],
   "opportunities": [
@@ -1948,7 +1962,7 @@
       "topic_key": "tecnologia",
       "title": "Kits de Acessórios de Smartphone",
       "region": "Brasil",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "ideas": [
         "Dock de carregamento para fones e celular",
         "Suporte ergonômico para mesa",
@@ -1963,8 +1977,8 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPejZtR004aTNNb2g0VEdTc2RmRWVodEdPa1p3LXA5ZEpGTkZFY01ITGpiU1EwNEhycmRkMjZFNjZNb2VyV3o4dEhuR1FsaVhPcUtmWE0wTDVVRE1uTDZ1bGZZX3NuREFvdmRVcDByTzhmYnZNVXlaNnFmOG1CVy1KQk9BN2FyWTBTOWo1M3laVGxDU1dv?oc=5",
       "source": "news.google.com",
       "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "O uso crescente de dispositivos para interações digitais demanda suportes e acessórios que otimizem essa experiência.",
+      "horizon": "curta",
+      "relevance": "Lançamentos de celulares de topo de linha geram busca imediata por acessórios de proteção e suporte que não são facilmente encontrados no mercado tradicional.",
       "observations": [
         {
           "date": "2026-12-28",
@@ -2007,16 +2021,22 @@
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUXpPN2w0clRoek1GNU9XLVFleXd5WGYzYjhNQ3lQa0wyb0pKczJDamMySVFYZk5YMEJxOXBmRmg5dlRLQ2dKd2ZvOWFhWEQ3bkk1VUh2YmtrMWVhSEwzNFVZRHdzaHVXVmpUOVlxVjdZNFRlZDdXTkQtV1J4aVlGQk1ab0VzV21ZLXJ6RzdlQnJ5YUVHRVVYQml0cHJCYUlYMllDTGZKREtCWng5akRacW9zQ2hQOXFkZVQ5dUtVOUZVRXV6UG5MM1o2N3BHRjg?oc=5",
           "source": "news.google.com",
           "quote": "Inteligência artificial chega a relacionamentos: até onde vale a pena usar - UOL"
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTlXdjVOZ0RVVGpKSW1mNG1VUFRqZTMtMkFQNEMzVmdEcV9iMjdzYWVXdmdSQktfV0cwZGQwbVFqdlZrZzRPaXBUMzh0M3F2UU96NmJrM3pWY21sMHYxS0d3VGlIQ2xtdDNuX3dyTGxGVkEzYXlzekxDdDlEYlJOQlNSdVI4ckhRSURHRmVJUWg0VEZvMzdrOFV3Z1BGSk45?oc=5",
+          "source": "news.google.com",
+          "quote": "Galaxy S27: data do Unpacked vaza e indica lançamento antecipado da linha"
         }
       ],
-      "description": "A integração de IA na rotina dos indivíduos e relacionamentos muda a forma como as pessoas utilizam seus dispositivos eletrônicos.",
-      "audience": "Entusiastas de tecnologia e usuários intensivos de dispositivos móveis."
+      "description": "Antecipação do lançamento global da nova linha de flagships da Samsung.",
+      "audience": "Entusiastas de tecnologia e fotografia móvel"
     },
     {
       "topic_key": "eventos de fim de ano",
       "title": "Réveillon 2027",
       "region": "Manaus",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "ideas": [
         "Porta-copos personalizados para festas",
         "Pulseiras de identificação reutilizáveis em material flexível",
@@ -2030,9 +2050,9 @@
       "action": "Validar procura, dimensão e licença comercial antes de produzir.",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1k5UGtpZW14aDZGT3Zma1lYcF9ud3RQMGxCTUFFSmJIWkg1WHBiSXpiSzZoRVB1UnU3U3NDR0JYbmpYalRrcFhsU2ZvWDRyd2EyT2RVMlNCYldoVlN1U0J6cmhrT1Z4RDNPdmpUVExLdHBKV2VvemVWZDNHaE5QdUJVSkFPSldlcEp3SV9Sby1CWGpmUjl6NXJjTzc3SHRwR1hGYWpBbGFMQ0dWR1NhUXVtU2QtZlFiYlRMbng4aw?oc=5",
       "source": "news.google.com",
-      "category": "Eventos",
+      "category": "Sazonal",
       "horizon": "sazonal",
-      "relevance": "Alta circulação de pessoas em eventos públicos cria demanda por acessórios práticos e lembranças de baixo custo.",
+      "relevance": "Movimentação intensa de público em polos de lazer, gerando demanda por itens festivos.",
       "observations": [
         {
           "date": "2026-12-29",
@@ -2057,10 +2077,663 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3F0SVgwb3lwTzZCZUIyS1hIRVZ2cjNkcjBsSDB3bTNxNDQyUmU3aFhvOHNVWF8xcUZVSTl2aldaUG1jalBlWkloSlpyUkoyZnVjT3ZlNDU5OThPWnNZWHZzckY4SVZPb3I4ZlJyZW9sTnhRQmJLandscGFrZGVwa291RVRuUHZacnZHcExHRldJZUxw?oc=5",
           "source": "news.google.com",
           "quote": "Prefeitura de Manaus prepara megaestrutura para o Réveillon da Gente 2027"
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX3F0SVgwb3lwTzZCZUIyS1hIRVZ2cjNkcjBsSDB3bTNxNDQyUmU3aFhvOHNVWF8xcUZVSTl2aldaUG1jalBlWkloSlpyUkoyZnVjT3ZlNDU5OThPWnNZWHZzckY4SVZPb3I4ZlJyZW9sTnhRQmJLandscGFrZGVwa291RVRuUHZacnZHcExHRldJZUxw?oc=5",
+          "source": "news.google.com",
+          "quote": "Prefeitura de Manaus prepara megaestrutura para o Réveillon da Gente 2027"
         }
       ],
-      "description": "Programação festiva oficial da Prefeitura de Manaus para a virada de ano com infraestrutura em múltiplos pontos.",
-      "audience": "Público frequentador de eventos públicos e turistas em Manaus"
+      "description": "Programação oficial de shows e festividades de virada de ano em diversos polos de Manaus.",
+      "audience": "Público geral frequentador de eventos públicos"
+    },
+    {
+      "topic_key": "eventos de reveillon",
+      "title": "Réveillon da Gente",
+      "region": "Manaus",
+      "date": "2026-12-31",
+      "ideas": [
+        "Chaveiro temático 2027 personalizado",
+        "Pulseira de identificação resistente a água",
+        "Suporte de celular para gravação de shows",
+        "Identificadores de mesas e porta-PIX",
+        "Brindes personalizados para festas de ano novo",
+        "Copos ou porta-copos temáticos de Réveillon",
+        "Decorações de mesa modulares para festas",
+        "Acessórios de festividade (tiaras, plaquinhas)"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.manaus.am.gov.br/noticia/celebracao/reveillon-da-gente/",
+      "source": "Prefeitura de Manaus",
+      "category": "Eventos",
+      "horizon": "sazonal",
+      "relevance": "O evento atrai grandes multidões na Ponta Negra, gerando demanda por acessórios de conveniência para uso ao ar livre.",
+      "observations": [
+        {
+          "date": "2026-12-24",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ01wNHZzaG5jVHFDMGQwSzc3ZzBxT2lqN3JWWUx3SmFvVUZUUTdvSnhqaXloQmdLRGlQYUxiOWx2Y1M3c1ZmMV9lZmhpYktkUzBhejk5YnliU3ZrS2ZING1EOWtMYy1SV1BOQWc2dUdkMVNuM3pGTDYtRXNabGJrLTg4aUd6Q0M4cV9EdVdBUHhQaFlWSEw3MDgzOFdwZC10Q0NYbXFEZHJLOEhwRzQ1SnJGU1BkQ2VuRXkzdkFWY2dPdEMxOEx6QWtTcmFWcmdQMkMwb0NRRlNUSkNEV0dKM0taeDF0S21X0gH3AUFVX3lxTE9CYmVER29NNHNiS1FCMXAzNGwyVU05UElXQThtVTNyT1lXUVExZ2o1MUs2RlVqRlFhUHJPWHR2dXFMZFV2YllMbFBpbm9OLVlfNEZYUzNYU1NsNExvd1lZMTdXaFFuVmd5U1dmVUE1ZFZfdnFYcU9MVUV0T08zTGhmNWQ3Zzg1V2VnT21MbzU2SEhTNzFFand5RFEyZDMwbElKU09RXzU0bkRUNzJCY01iX2lNbjI4MXJhbGNOU1FlbkxZYWhVYzJBZmFCa1E3cU4zLUZVYXhsX1dNdFkwV1A1Wm5Dd1NlTEJDVHJJYnJIOGxnaHhzZkE?oc=5",
+          "source": "news.google.com",
+          "quote": "Réveillon 2027 em Manaus: Raça Negra e Simaria estão entre as atrações da virada"
+        },
+        {
+          "date": "2026-12-25",
+          "url": "https://www.manaus.am.gov.br/noticia/celebracao/reveillon-da-gente/",
+          "source": "Prefeitura de Manaus",
+          "quote": "três pontos da cidade"
+        },
+        {
+          "date": "2026-12-25",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmJ2VVpBR3QyeTRxRmhySzloZEJPQUpCeUl6aGE2Mzlyc2ZMOTlvVHEtVWhBcWZsY0QtQlBfemJDRk5jWGJVQzZsU0djY2ctVmxMOUxNYXhLOGpJdU5xY0R0Q2hnOGktNVUyTzhzV25lV0hJUzdvbWZ1eHMwRW50eHFPTWNhRXJ0NWtQdE05dWlXYmZHVFNYeEFzV19fWGdvcnVIREpia1ZBS2RucVlRc1hHSDR2WVlKdTlOSGtMUkZ6NHdYYkpjVkRFUHo?oc=5",
+          "source": "news.google.com",
+          "quote": "Raça Negra, Simaria, Uendel Pinheiro, Guto Lima e George Japa são atrações do Réveillon 2027 em Manaus"
+        },
+        {
+          "date": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2NNcGJuRG5Xek54ZDdRN3F1MmJFeVpYNWJtbGw1UDA0cUZkR2xoWFF6VFJhbU10Q29BX3JoRVpYTEt1eUVJN0J5ODlUZUEyYXVrLWRpYXBSLUZEUGdUSDZDYUpMLU9lMzRpTXRELWtUWWhQYTNTVExHdFk1Ump2MVRLZi10WHp4SVRaenNSX3g0R25EekhhZkdFcUVMWG9jRnpCdjBVNVRucllneXJGWmhKS3VsSFVSR3BFdnR6QS1LYXZXc0FhejZrdXJIUThjenfSAeABQVVfeXFMT2ZDbFB6NDAyUmtYLXRKQzI2ejlreWJLZjFvNk4tV2dQcDRyTGo2WUZFSUdfMEdOOXVKMUc5YXRBNlhUODc5b0hFalJaRGJmZzRNN29IQU9pM1gzUFpxNGpEaUc0aklYeS0yODdmN09zd3c0OGJnZjNVYXBjdmtsd25DZEl1X05ndGdBVjVyS0tkSE92TGNxMnZBQ3ZBZmxPWHlYdjljNHlrOFVuWmRIeC1PUE1QNDhvWkMwdmpVdjRyTDdqWktzZW1CUktYbnFMVWZtRGkzaFVxRzFKV2lKTW8?oc=5",
+          "source": "news.google.com",
+          "quote": "Raça Negra e Simaria são atrações do Réveillon 2027 em Manaus"
+        },
+        {
+          "date": "2026-12-26",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmJ2VVpBR3QyeTRxRmhySzloZEJPQUpCeUl6aGE2Mzlyc2ZMOTlvVHEtVWhBcWZsY0QtQlBfemJDRk5jWGJVQzZsU0djY2ctVmxMOUxNYXhLOGpJdU5xY0R0Q2hnOGktNVUyTzhzV25lV0hJUzdvbWZ1eHMwRW50eHFPTWNhRXJ0NWtQdE05dWlXYmZHVFNYeEFzV19fWGdvcnVIREpia1ZBS2RucVlRc1hHSDR2WVlKdTlOSGtMUkZ6NHdYYkpjVkRFUHo?oc=5",
+          "source": "news.google.com",
+          "quote": "Raça Negra, Simaria, Uendel Pinheiro, Guto Lima e George Japa são atrações do Réveillon 2027 em Manaus"
+        },
+        {
+          "date": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0JQUUdob3MxS3FhZm10cVEwTXVpUkw0TTJPYWxzQkdNc3d5U1k1TmVrcHd3SzItTzVYZzNvckJ1MHN5U29mekZHejBQejc4ZkUtZlRKOWwzbkd5V21qRHFPdXFfclFlUzdEclRtOGhOOHZqS0pKRmdka2V6YjhWeC04TVBlNmNPaEctNkpLUkx3WXliNXAtMVNvVXdGSTFnZ1BkTjlqLVNXRkVxSVA3dXAxRXVsYTI4aDFEanhiUHhBaUFmamEzWA?oc=5",
+          "source": "news.google.com",
+          "quote": "'Réveillon de Manaus 2027' terá shows de Simaria, Raça Negra, Gabriela Rocha e Davi Sacer"
+        },
+        {
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHNfTnZ5Nm4xOTJfV1BLM2M0TkFObDg1OGJTeDcwSTFKbUpzdjk0LU9yeEtOVkdmUWVFNzZlMVJuWUNLSU9QY0VyeWtmRzRlZXQ1Vy15VDhKN1FkSGUtZ2F3QlBRZndvZloxWmhIeVR1X2t3MFhiRkdoWGFpMjJqa0VoT0FvMnpjdy1sZHVzX3cxZ0NKWmRLOVVvUXdvSzFYMU93?oc=5",
+          "source": "news.google.com",
+          "quote": "Simaria, Raça Negra e gospel: veja a programação do Réveillon em Manaus"
+        },
+        {
+          "date": "2026-12-30",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNk1BRDVMdll0dGNGWFpsa2hhMmQ5M0kxamV4WUZEdjA5Z01ZUGE1T2R2OUxTRDJoQXl5b1VNQjdTcksyZ193UXlNc2RuR3NyaXAzSUtETWdVRk0xNzN5aUs5bmJHMTBhWlJsSGl2czhaN2xYdXAyVGRONjV6ZWhKSzgtZ2RCOG94SUVEbGFNMGxLM0UzellLMzIwYUxhdFdoTnpESWFJdkF2YWlmZU1V0gG-AUFVX3lxTE1RZ1ZlTi1ZS1dNMlRUWXp1OGRqcXdGUEh5Z3pVdlVPdHVZLXdNd3REQVg0S2FJWms3cEhtbzdtYlZYQ3BhUEJ4el9pUXlyOVFpUVFycWlzRmx3NTlicXBpd2NkazNUQm5oTkdWVm5HLVo1RFBZX0VOYnR6dms5TzVNVDlhWTJxM1VhVzQyTkVzdzRYTWI1X2YxQ2ZUR1hhS2gxVVRwM1FHYmZtLUVLWUpRWUM5M0xHYXZyYi1CUXc?oc=5",
+          "source": "news.google.com",
+          "quote": "Raça Negra, Simaria e mais: confira a programação completa do Réveillon em Manaus"
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSFNaSG5UTDlxblRHbWU2UVJ6Zno3aFowRU16THI1bm1GSDJ3SWtSV0Y3YVVCNHZ0U3RISGpJYm1QeGQ0MmJBZE1TcnpSTnNfeHBpTThRMWMzZHNWeW93U1JNU0xTRXJnS0llQTlRTWQ2YlZOQmdNNDNLblE1bGdNUk5vN2QzVzk5N1VwRG5hQzJFWTRlR250QXIwYWRtc29PNzhqSmJXTUVpWDVXZlNaT3VDTDV1akZralQ2amtmVnJSYUZ1ZlhxQmNwcmc5N3h5ei10RnFodVhyTlhZVUxlM0drZ0dhTTlWbmRIRlA2NXh3R0XSAYICQVVfeXFMUGpOeERKUFdFTEJxakFabEpJSkRZQXQwSEhwVVBvWFFPMlItU2xwMDBTM2poWXdUdEdPYjNodjlpZ1Eyd3B1NXdBS0NNNUw2Y2RaY216TncxaHBuSGU1eUR5d2wtZGhTaDJ0eXZTR2Vxelk5Y3haV0g4Y1E0Rm80TW9pNGc0ekp0Wkx1Q0h3Yno0OUtRa3o3TkpiMzVNeWJCbFNPU3V2RHJOcE1OWk9xa24wbEoxSW9ISDdEWTVlblJXZ2x4SWRYRF92RHlwTDRWbUI4cElUbEVSclpqc21VQlBpT285bXg0ZjI3WjQ5QmZKc3ZCVmpSQzhKbVh5S09uVkRn?oc=5",
+          "source": "news.google.com",
+          "quote": "Réveillon de Manaus começa hoje com shows de Davi Sacer e Gabriela Rocha"
+        }
+      ],
+      "description": "Comemorações oficiais de ano novo em Manaus com apresentações musicais.",
+      "audience": "População local e turistas"
+    },
+    {
+      "topic_key": "gastronomia viral",
+      "title": "Tendência Morango Cravejado",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Cortador/Molde de formato para doces personalizados",
+        "Suporte organizador para doces em expositores de festa",
+        "Espátulas de confeitaria com design ergonômico",
+        "Carimbos para decoração de doces",
+        "Carimbo de morango para doces",
+        "Forma de silicone personalizada para doces gourmet",
+        "Display decorativo de mesa para confeitaria",
+        "Cortador de morangos com design ergonômico"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+      "source": "iclnoticias.com.br",
+      "category": "Outros",
+      "horizon": "sazonal",
+      "relevance": "Alta demanda por utensílios que facilitem a montagem e exibição de doces gourmet nas redes sociais.",
+      "observations": [
+        {
+          "date": "2026-12-16",
+          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+          "source": "iclnoticias.com.br",
+          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar"
+        },
+        {
+          "date": "2026-12-16",
+          "url": "https://www.primaveradoleste.net.br/noticia/tecnologia/retrospectiva-br-revela-as-maiores-tendencias-do-tiktok-em-2026/12/2026",
+          "source": "www.primaveradoleste.net.br",
+          "quote": "Entre as tendências brasileiras, o fenômeno conhecido como “Morango Cravejado” alcançou a primeira posição no ranking local."
+        },
+        {
+          "date": "2026-12-17",
+          "url": "https://www.estadao.com.br/tecmundo/big-techs/six-seven-haaland-gta-6-e-mais-tiktok-revela-retrospectiva-de-temas-que-bombaram-em-2026",
+          "source": "www.estadao.com.br",
+          "quote": "No Brasil, uma nova receita com morangos foi a trend mais popular."
+        },
+        {
+          "date": "2026-12-18",
+          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+          "source": "iclnoticias.com.br",
+          "quote": "A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar, ganhou diferentes versões em vídeos de culinária."
+        },
+        {
+          "date": "2026-12-19",
+          "url": "https://antihype.com.br/c/cultura-digital/tiktok-retrospectiva-2026-assuntos-que-bombaram",
+          "source": "antihype.com.br",
+          "quote": "A fruta vai envolta em brigadeiro branco, ganha casca de chocolate e leva pedaços de caramelo crocante grudados por fora, daí o \"cravejado\"."
+        },
+        {
+          "date": "2026-12-21",
+          "url": "https://antihype.com.br/c/cultura-digital/tiktok-retrospectiva-2026-assuntos-que-bombaram",
+          "source": "antihype.com.br",
+          "quote": "Morango Cravejado é o herdeiro do morango do amor de 2025. A fruta vai envolta em brigadeiro branco, ganha casca de chocolate e leva pedaços de caramelo crocante grudados por fora"
+        },
+        {
+          "date": "2026-12-24",
+          "url": "https://valeonnoticias.com.br/tiktok-revela-principais-tendencias-2026-brasil",
+          "source": "valeonnoticias.com.br",
+          "quote": "a trend que mais chamou atenção foi o morango cravejado, sobremesa feita com morango coberto por brigadeiro e chocolate branco"
+        },
+        {
+          "date": "2026-12-26",
+          "url": "https://valeonnoticias.com.br/tiktok-revela-principais-tendencias-2026-brasil",
+          "source": "valeonnoticias.com.br",
+          "quote": "a trend que mais chamou atenção foi o morango cravejado, sobremesa feita com morango coberto por brigadeiro e chocolate branco"
+        },
+        {
+          "date": "2026-12-28",
+          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+          "source": "iclnoticias.com.br",
+          "quote": "a popularização do morango cravejado estão entre os principais destaques do ano no TikTok."
+        },
+        {
+          "date": "2026-12-30",
+          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+          "source": "iclnoticias.com.br",
+          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar, ganhou diferentes versões em vídeos de culinária."
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://valeonnoticias.com.br/tiktok-revela-principais-tendencias-2026-brasil",
+          "source": "valeonnoticias.com.br",
+          "quote": "No Brasil, a trend que mais chamou atenção foi o morango cravejado, sobremesa feita com morango coberto por brigadeiro e chocolate branco"
+        }
+      ],
+      "description": "O morango cravejado tornou-se a sobremesa viral de 2026 no Brasil, impulsionando a cultura de criação de doces artesanais estéticos.",
+      "audience": "Confeiteiros artesanais e microempreendedores do ramo de doces."
+    },
+    {
+      "topic_key": "cultura pop",
+      "title": "Tendências de Moda Verão",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Cabide organizador de acessórios de praia",
+        "Dispensador portátil de protetor solar",
+        "Suporte de óculos para mesa",
+        "Suporte temático para varinha mágica",
+        "Suporte de mesa para livros (bookends)",
+        "Organizador de escrivaninha estilo castelo",
+        "Réplicas de objetos temáticos (itens decorativos)",
+        "Suporte para livros (bookends) temáticos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT003bEYyVHh5MWp1WUZmS3U1dmtJdTJGWHBjZTRVVkxtLXlpS0NaY1NpS3BCbk1uLVl3d3c5alEwODhBSkgxcFNvbXBqdV85U3BBemxhRHpoZ3dQeUJ0QUYzOEI5cTlqSS02eHk4N0M5dThmdlBOai1Jd1dhS2lFQjhDaTczSndxczNtdWxWLXRZMjlJZWxHM2NjMC10MHpCSnYzaW91NHExMU1URkF3NlJjazZsdw?oc=5",
+      "source": "news.google.com",
+      "category": "Outros",
+      "horizon": "curta",
+      "relevance": "O apelo nostálgico impulsiona a venda de acessórios decorativos ligados aos filmes.",
+      "observations": [
+        {
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT003bEYyVHh5MWp1WUZmS3U1dmtJdTJGWHBjZTRVVkxtLXlpS0NaY1NpS3BCbk1uLVl3d3c5alEwODhBSkgxcFNvbXBqdV85U3BBemxhRHpoZ3dQeUJ0QUYzOEI5cTlqSS02eHk4N0M5dThmdlBOai1Jd1dhS2lFQjhDaTczSndxczNtdWxWLXRZMjlJZWxHM2NjMC10MHpCSnYzaW91NHExMU1URkF3NlJjazZsdw?oc=5",
+          "source": "news.google.com",
+          "quote": "Carolina Dieckmmann aposta em revezamento de biquínis para curtir o verão"
+        },
+        {
+          "date": "2026-12-29",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbkx1dkNzUU1QVktST3ZJR3hDd3ZEU3kyZk9ncjFTdEFkV1pob1h3d1hMUGRWX1M2TXVVeUh6VmlyUV9lMTNYcmI2VjlkUXVNQ05FVHc1TXdIT3pLbzNsd0pmZGR1SHF0bmZZNGc0TWhqUThrdEdMaFIxbWNTWjZYVFBlTWFmTVp4akhFM09fUVRLRnBEQU9XbXhqN3hFc3FtVGMwR3ZpTFdnNk51S0d5aWxEaW9jV0ZERG44T3pHY3NYSWp2eGVla2drc0hTM3Zj?oc=5",
+          "source": "news.google.com",
+          "quote": "Série de Harry Potter bate recorde global com quase 50 milhões de espectadores em três dias"
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mVWtQYm00M2ZPcmlsZlFMUnkxNVE3cGwwaXFWd2ZmNXdXcjczcVZfMTc3VlNXeFVhcHFJc0tVZ0tuWWZXRl9PZ0xVYWF3SzM0ZFk0VGItOVZRUGpucExPZ05PQTRKT1pDZzJqbXVmUklUQdIBd0FVX3lxTE45dGoxakVuSjEwNEpVQUhXZkQxTi1qODVMUHZfRlIxTVVKOWxOWHBGeG1WYmJaaWU1MVdxbWhzaHNWRkhSVWhhNjlMYWpvMHZUOW1ZWWZCaUU4bGFlaDRVclh0V3htdGNsdHloVnR6TFFiTE5LS1NN?oc=5",
+          "source": "news.google.com",
+          "quote": "CEO da Skydance comemora estreia recorde da série de Harry Potter na HBO"
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSnBUNDJmSW1HczRoT21MMy14SDN4TzZPam05MGgyZWFfcHIyLXdKQ2RJTXhJajFWZm9tN2ZodEdHSGVIS1dGYnVtaFB2MlBSakRjYXV6S2k1Zml6YVNpRkxXalc0Rm5FSURyS1Z6RHJyS3lnbjVwSDRkZkdDOEdHRVZZekVkQQ?oc=5",
+          "source": "news.google.com",
+          "quote": "Nostalgia nas telonas! Frozen, Shrek, A Era do Gelo e mais animações voltam aos cinemas em 2027"
+        }
+      ],
+      "description": "Relançamento de grandes franquias de animação que gera busca por itens nostálgicos.",
+      "audience": "Fãs de animação e colecionadores"
+    },
+    {
+      "topic_key": "eventos esportivos",
+      "title": "Jogo das Estrelas Manaus",
+      "region": "Manaus",
+      "date": "2026-12-31",
+      "ideas": [
+        "Chaveiros de chuteira personalizados",
+        "Suportes para medalhas ou troféus",
+        "Apitos esportivos de design ergonômico",
+        "Chaveiro personalizado com escudo do time",
+        "Suporte de celular temático para estádios",
+        "Miniatura decorativa de troféus esportivos",
+        "Chaveiro temático do time",
+        "Suporte de celular para arquibancada"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://edilenemafra.com/agenda-de-eventos/jogo-das-estrelas-tera-ronaldinho-gaucho-leo-moura-e-outras-atracoes-em-manaus",
+      "source": "edilenemafra.com",
+      "category": "Esportes",
+      "horizon": "curta",
+      "relevance": "Eventos esportivos impulsionam a venda de artigos licenciados ou temáticos de clubes.",
+      "observations": [
+        {
+          "date": "2026-12-27",
+          "url": "https://edilenemafra.com/agenda-de-eventos/jogo-das-estrelas-tera-ronaldinho-gaucho-leo-moura-e-outras-atracoes-em-manaus",
+          "source": "edilenemafra.com",
+          "quote": "‘Jogo das Estrelas’ terá Ronaldinho Gaúcho, Léo Moura e outras atrações em Manaus"
+        },
+        {
+          "date": "2026-12-27",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbDhjN2k2c0VMY2k2VFBRUlFrX05nSFVmU1hpYkp3dUpwN2tFYTREVXhvVDJiYzd5VGREUHlpc3IyVEJYV3NndERrMXlHUEdYemp3cGFVLU52X0xaMjhqcUNmbHJIRzU3by1oLTVZT3ppeUhpUmxxTDh5M1FWYVRLTVhxS0drSnJSd25mMDNZMUVKdWJNNXJPWTZkT25pY0U2NHF1QWJGdw?oc=5",
+          "source": "news.google.com",
+          "quote": "Vasco terá ingressos a partir de R$ 150 para jogo contra o Madureira em Manaus"
+        },
+        {
+          "date": "2026-12-28",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaU5aQTNzaFBKRS1hazFCYnFhV1lzQXBxSldyUS1MRV9jYkxjeDllR1N4ZzB3ZEdhUmxVQ2FGVV9SSU1TY1RHOGlSVGhyR3RlZWtCOTZBRXNvQUFkVzAyUG4tWFd4NldsX3BhWXdycXJSZjFSaDV2eEt4ZWJaVk03WmVJOHFSRzh0NGpvanVjSmNKUUJRR1c0S29EQy1hQ0ZsYjdzVDRINEhZQ280R0NPLU9JNHZSTW1tQng3eVBsTGJXWEpnMGVaMXpJc1FSMzhYaExPcURWZ9IB5gFBVV95cUxOM3hfUjdVOTUtaHBvaUZVVTN1VVV4SlhkSEJLTTAtMHNpUTVCam5jbUdCc2d1V0J0SHIxbUd3M2s0aWFLeHl2LUgzZEdrT1NrV2VTOThYcUFaOWNoVTFDRnBCRUVJSktjZVlybkZVS1JHU3hHWDJhVU9OdHJGb0MzODVaUUd6M2w5ZkswdW9RMl9KenpQMll5VkNod1VwYVB2MWw5MmtxZ3hJSndhUGF6eFFhRW5KcFlaVlFFdjFESlZsMm82SGpTRVJ6OVF6MGlrTzhOeUdxdzVzMllWRXBqTHJwSlY4dw?oc=5",
+          "source": "news.google.com",
+          "quote": "Vasco x Madureira em Manaus tem venda de ingressos liberada"
+        },
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb0VmSW1LTjdDWGp4cW5kZzNZb21hbDZ3aUJqaGoteUV2NEJGN2IwX2tCVWpsT3k5UUYydEdfS0dnamJ0ZlBQcXJfZGxqNDFiRDBHOUptTVdVVHlIbFdkVy1PZl92cW5VY1JzQUFreTlIUGdhb1o5MnRKMkhwMm1GWG9UNlB5TDNMUUp3anV3YnM4TS1HQnJ0NUdmRmpiWFpfYU5tcm5EZXdkWnc3cGNrc19rV25uM21GeXNyb052WWh2M2RONzRQdV9Tcml1UTlnSnJaV0EwcXjSAecBQVVfeXFMTVFMcUkxekJqX0R0U3QtY1F4MWx2cHFDYlo1SEw2emVELUxmRDZzRlgxQWkwcWdVY08yandtYzBPWFNFMFpmMEs1UUQ3YnBSM05lTTRlV1JzQ3F5bm1YQk1hMVJOdEowMl9BeDVCcWZadXFkM3l4QWswQlhxc2NWdm83dFpwQlNZWHk1R3RKcXVXZkd2ekQ4SVo5cDRlQ3Q5YUs3bEMxSEtxZUdiT0QwR0VKOV9hZlJjSmdNTXQwRFZGNWxtVmdTZlk1Si1nbk56Sl9sU0c2ZUFGZkRWeFUtWnJ5d2ZLSXFN?oc=5",
+          "source": "news.google.com",
+          "quote": "venda presencial de ingressos para duelo em Manaus começa no dia 4"
+        }
+      ],
+      "description": "Partida de futebol profissional agendada para ocorrer em Manaus.",
+      "audience": "Torcedores e entusiastas de futebol"
+    },
+    {
+      "topic_key": "corrida de rua",
+      "title": "São Silvestre 2026",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte de medalhas personalizado",
+        "Clipe de fixação para número de peito",
+        "Acessórios para hidratação (porta-garrafas modulares)",
+        "Pulseiras para identificação médica"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMkNiaE1YNVA1TXlOWUF5SWkyYjB6WGU1eTlBZHdLdUh5MlpoVE1jdE40RWl4U0gtUDY3QlZZNGMwQ3VUajI4T2lJZ1pxUm5CTUx0RWlsMGJOdUZaNTVXMVFla1YxenMxaWNJS0txNWNYbGVncGZoWGFmUFhtT3hCRWg0T3hzUVVaU3diM01Kbmc1WEtQbFJDT1U2WDZySE8zRWhSQVdTNlZjU3ZuRTNKQWpyZjBHUmVpQzhRQ3BlTURxVktMNjFXa2ZmRWJmaUdPTXVVWVE3MUZXTmpPME5hbkZBOHFsUVlrMTVka2VTVmpkZmNnenROU2tHeDRPa29tbkxZUdIBkwJBVV95cUxQNjJzMDBpczVuem1pSGxRT2dOZHNtd0M5Qi1vODl0NVJkZE9uVGZ4OXpMY3hSVTV6NnBwQXZmVF9aY0lYYjYxV1JMTGJQRTRBMS1RZlZCRTFuMWJhQmswbGlwNU0xNVBib2FZRzRIWUJLQ0JjUlN2SjM0Uzk0UmhKSlBPUkIxaUlkVm1fTHBsVFhkRnNuTTYxZmpmcFR3SXJPUVBCZ21LRDByV2R5X3EyTjd2MWp5c1FoT29LTUl1SUtBcVN0aFZ4d1k1OTZia2Q3aGZtUzNSeVNSOFVUZm1ZLW5rTG5fQlBmNTlvRXpqemRXcURybTZEb0tXUE5IOHJES3RVU3M5ZnJBTnFaVkxsaFhGNA?oc=5",
+      "source": "news.google.com",
+      "category": "Esportes",
+      "horizon": "desconhecida",
+      "relevance": "O interesse recorrente na competição cria um mercado para acessórios de organização e exposição de conquistas esportivas.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQMkNiaE1YNVA1TXlOWUF5SWkyYjB6WGU1eTlBZHdLdUh5MlpoVE1jdE40RWl4U0gtUDY3QlZZNGMwQ3VUajI4T2lJZ1pxUm5CTUx0RWlsMGJOdUZaNTVXMVFla1YxenMxaWNJS0txNWNYbGVncGZoWGFmUFhtT3hCRWg0T3hzUVVaU3diM01Kbmc1WEtQbFJDT1U2WDZySE8zRWhSQVdTNlZjU3ZuRTNKQWpyZjBHUmVpQzhRQ3BlTURxVktMNjFXa2ZmRWJmaUdPTXVVWVE3MUZXTmpPME5hbkZBOHFsUVlrMTVka2VTVmpkZmNnenROU2tHeDRPa29tbkxZUdIBkwJBVV95cUxQNjJzMDBpczVuem1pSGxRT2dOZHNtd0M5Qi1vODl0NVJkZE9uVGZ4OXpMY3hSVTV6NnBwQXZmVF9aY0lYYjYxV1JMTGJQRTRBMS1RZlZCRTFuMWJhQmswbGlwNU0xNVBib2FZRzRIWUJLQ0JjUlN2SjM0Uzk0UmhKSlBPUkIxaUlkVm1fTHBsVFhkRnNuTTYxZmpmcFR3SXJPUVBCZ21LRDByV2R5X3EyTjd2MWp5c1FoT29LTUl1SUtBcVN0aFZ4d1k1OTZia2Q3aGZtUzNSeVNSOFVUZm1ZLW5rTG5fQlBmNTlvRXpqemRXcURybTZEb0tXUE5IOHJES3RVU3M5ZnJBTnFaVkxsaFhGNA?oc=5",
+          "source": "news.google.com",
+          "quote": "São Silvestre 2026: veja percurso, horário e onde assistir à 101ª edição"
+        }
+      ],
+      "description": "A corrida de rua mais tradicional do Brasil ocorrendo sob forte calor.",
+      "audience": "Atletas amadores e profissionais"
+    },
+    {
+      "topic_key": "sazonalidade festiva",
+      "title": "Réveillon em Manaus",
+      "region": "Manaus",
+      "date": "2026-12-31",
+      "ideas": [
+        "Acessórios festivos em filamento brilho ou neon",
+        "Suportes para copos/latas personalizados para festas",
+        "Capas de proteção para celulares (à prova de respingos)"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLXFWbFY2ZEk3bXRDVXlLSG92eUQyXzhiVDBsRnI3WWhRVWJZaDBoNjRWUTRLU1hBd0hhWXZhWnhhNEgzZFRJS0ZMUndEdFE4Qm1uYlRZYUZJaEFEQWY3bEdRQjFYcGRIeG5xcWRXMmRlbWZtQlRsdXJocERzRkFVc2o5MnkxbFAxMGd4NGdZTVFwekxxMm9tM1BURnhya3BHZEdyV3ZsdUszVHhEWUlYT1JRMHB2Vmk3X3hjMG1MSzZ6Y0d2ZEJYMlB2UE9XLWt6SWtPeUJSbjh4Z9IB6AFBVV95cUxQVXlnN015UkxZTU9XRldnN1dCYklPZHoxVU1ael9TUXBjT19VRWRPbm1ROGpySzV1SG56aEMxTnloRm9oRXpsYmhPcDB4TGtJOG1VaWh1Mm1GY2NIRm9XUERmcHZSZU1vSThnc2l0SndKWXVZSlAxZFRfY3Q3U2EzN1RQNnJ4OVItZzhhUzVwRWJlcmx4Rks4RzlHMV9LME54bVBHZjV0UXRYVldXM0ZKV3k1LWpHZTBGSTVJaDdhMTAwV2dUcnN6ZldxSHJidXpoRTdaQzZHUHhvT0MtZExNaGphZjllMFhj?oc=5",
+      "source": "news.google.com",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "Grande aglomeração de pessoas cria demanda por itens de uso imediato e acessórios de festa.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLXFWbFY2ZEk3bXRDVXlLSG92eUQyXzhiVDBsRnI3WWhRVWJZaDBoNjRWUTRLU1hBd0hhWXZhWnhhNEgzZFRJS0ZMUndEdFE4Qm1uYlRZYUZJaEFEQWY3bEdRQjFYcGRIeG5xcWRXMmRlbWZtQlRsdXJocERzRkFVc2o5MnkxbFAxMGd4NGdZTVFwekxxMm9tM1BURnhya3BHZEdyV3ZsdUszVHhEWUlYT1JRMHB2Vmk3X3hjMG1MSzZ6Y0d2ZEJYMlB2UE9XLWt6SWtPeUJSbjh4Z9IB6AFBVV95cUxQVXlnN015UkxZTU9XRldnN1dCYklPZHoxVU1ael9TUXBjT19VRWRPbm1ROGpySzV1SG56aEMxTnloRm9oRXpsYmhPcDB4TGtJOG1VaWh1Mm1GY2NIRm9XUERmcHZSZU1vSThnc2l0SndKWXVZSlAxZFRfY3Q3U2EzN1RQNnJ4OVItZzhhUzVwRWJlcmx4Rks4RzlHMV9LME54bVBHZjV0UXRYVldXM0ZKV3k1LWpHZTBGSTVJaDdhMTAwV2dUcnN6ZldxSHJidXpoRTdaQzZHUHhvT0MtZExNaGphZjllMFhj?oc=5",
+          "source": "news.google.com",
+          "quote": "Ponta Negra espera 120 mil pessoas para a virada com esquema especial de segurança e transporte em Manaus"
+        }
+      ],
+      "description": "Evento de virada de ano na Praia da Ponta Negra reunindo grande público.",
+      "audience": "Participantes do evento e turistas"
+    },
+    {
+      "topic_key": "seguranca viaria",
+      "title": "Mudança na Fiscalização de Trânsito",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte magnético para painel veicular (A1 Mini)",
+        "Organizador de cabos e carregadores para console central",
+        "Suporte de ventilação modular para smartphone"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNVdlQzJkN2dsd014ZWtRaTF6WTVzR1NseVFZZkdJbmdLODZXNEhJZUZ3TGNzOFczRWR0ZkxBclRIY0VQcmJpdk54RExfWXVqRmRVUG9PZlZZSlZpWFBmNWU3Nm8tdFRvUVBuNjJwMkVEZk0xdkpwVnpwMk9JRUlvTEpuQ1IwTUJHc0pYSXI3WFdzVC1QaVlLY3BNa2dwVW40T3VfaFUwdi16cUxuV3lnd2VzTl9kY3loZGFUSmFwLTExcTQtNlhfcS1BWlFGZG84cWV6THp2TVREMG1yVU1ycmwzd25lQ2Et?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "Necessidade de manter o celular em local seguro e visível sem uso das mãos.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNVdlQzJkN2dsd014ZWtRaTF6WTVzR1NseVFZZkdJbmdLODZXNEhJZUZ3TGNzOFczRWR0ZkxBclRIY0VQcmJpdk54RExfWXVqRmRVUG9PZlZZSlZpWFBmNWU3Nm8tdFRvUVBuNjJwMkVEZk0xdkpwVnpwMk9JRUlvTEpuQ1IwTUJHc0pYSXI3WFdzVC1QaVlLY3BNa2dwVW40T3VfaFUwdi16cUxuV3lnd2VzTl9kY3loZGFUSmFwLTExcTQtNlhfcS1BWlFGZG84cWV6THp2TVREMG1yVU1ycmwzd25lQ2Et?oc=5",
+          "source": "news.google.com",
+          "quote": "Multa no celular: motorista terá de mudar seus hábitos a partir de janeiro e economizar no pagamento"
+        }
+      ],
+      "description": "Reforço na fiscalização via IA para motoristas que utilizam celular ao volante.",
+      "audience": "Motoristas e motoristas de aplicativo"
+    },
+    {
+      "topic_key": "prevencao de superaquecimento",
+      "title": "Dicas para esfriar celular no calor",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte articulado com design vazado para ventilação",
+        "Base de mesa elevada com dissipação passiva",
+        "Clips de organização de ventoinhas para suporte (adaptável)"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzFxSVZHa0ZaN3dFMUxyN3kxMXA3RHo1S1JjU0oyN0t0VWh1RHAwVC1UWkp6V1hXNWxEZ3BkZkdBX0pvd2dla3hMSElCVHAtcFdpRktIWjRGajdVLTlscG5KdE43YmNGYnBoVnExREZkcEdnZS1fUVNmaElkckFzaHFoQm42a1hzTG5DNGhTQ1UyVVkzV0dBRnZnaGtzQTE4NDFOak1ETmtwQnBQMjdIS1ctTnVCcXk3NGxUUC04RmVlcVhSS2NEeDliZU43cUdu0gHfAUFVX3lxTE9EWXNidVlqbU1FZHZrMVQ0SmxqeVZzZDlKZl9mbnBOcVB1V2lGV0JvQXl3OFFyblFyYzlkSVlHMXZwcmNEMV95WlZ5blhST2p5Qm1TTmpjSllUWmhNSGJRODIzbVhWLXVIaVlCZ1Fkc0t1VEtnM1JCaDRYS0JEU0VIa1ZwQzlvTWdtdUl4R1E2WkRzRGc2aXhlUkZUZVZaSDR1UGtpMXpURnl1OFU3Y0RNVGF2NmtaOFJ4UXBEWU1nejdERWFmT3Q2dzlqVFYwTVpFNmN0ektjREFwT1FaaDA?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "sazonal",
+      "relevance": "A alta temperatura compromete o desempenho, exigindo acessórios de suporte que auxiliem na circulação de ar.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORzFxSVZHa0ZaN3dFMUxyN3kxMXA3RHo1S1JjU0oyN0t0VWh1RHAwVC1UWkp6V1hXNWxEZ3BkZkdBX0pvd2dla3hMSElCVHAtcFdpRktIWjRGajdVLTlscG5KdE43YmNGYnBoVnExREZkcEdnZS1fUVNmaElkckFzaHFoQm42a1hzTG5DNGhTQ1UyVVkzV0dBRnZnaGtzQTE4NDFOak1ETmtwQnBQMjdIS1ctTnVCcXk3NGxUUC04RmVlcVhSS2NEeDliZU43cUdu0gHfAUFVX3lxTE9EWXNidVlqbU1FZHZrMVQ0SmxqeVZzZDlKZl9mbnBOcVB1V2lGV0JvQXl3OFFyblFyYzlkSVlHMXZwcmNEMV95WlZ5blhST2p5Qm1TTmpjSllUWmhNSGJRODIzbVhWLXVIaVlCZ1Fkc0t1VEtnM1JCaDRYS0JEU0VIa1ZwQzlvTWdtdUl4R1E2WkRzRGc2aXhlUkZUZVZaSDR1UGtpMXpURnl1OFU3Y0RNVGF2NmtaOFJ4UXBEWU1nejdERWFmT3Q2dzlqVFYwTVpFNmN0ektjREFwT1FaaDA?oc=5",
+          "source": "news.google.com",
+          "quote": "Como esfriar o celular no calor? Veja dicas para enfrentar o verão"
+        }
+      ],
+      "description": "Orientação sobre mitigação de superaquecimento de dispositivos móveis durante o verão.",
+      "audience": "Usuários de smartphones em regiões quentes"
+    },
+    {
+      "topic_key": "sazonalidade festiva",
+      "title": "Réveillon de Fortaleza 2027",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suportes de celular para gravação de shows",
+        "Pulseiras temáticas para eventos",
+        "Case de proteção para câmeras compactas de celular"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW9hbWYzUmdlUE0xSlhPcFFCZnh6cG9ncUNoT2R5V0pWelMxU0o3cUd4TVRFcjVQR0MwNTcwR1dGY3ZYWkdkeGhJWTRCa2pKal9nR0R6bVBVUGFVblYwaHJOTGlxMGNJNFFyazRYQ3ozTk9SSFdHbTlPcHRMbkZicmM5YXlrSm1WYjBzeUVZLVo3THQzd2t5RFRqUnMtM3ExX1F5eW5jdzhNZmJBRjgxNm8xT1lXVnowa21zWnRqcXVhak13bU1vOGxrbjFUeGVWSG5NQjlKV0pKdw?oc=5",
+      "source": "news.google.com",
+      "category": "Sazonal",
+      "horizon": "sazonal",
+      "relevance": "O público precisa de acessórios para registrar a virada com segurança e praticidade.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSW9hbWYzUmdlUE0xSlhPcFFCZnh6cG9ncUNoT2R5V0pWelMxU0o3cUd4TVRFcjVQR0MwNTcwR1dGY3ZYWkdkeGhJWTRCa2pKal9nR0R6bVBVUGFVblYwaHJOTGlxMGNJNFFyazRYQ3ozTk9SSFdHbTlPcHRMbkZicmM5YXlrSm1WYjBzeUVZLVo3THQzd2t5RFRqUnMtM3ExX1F5eW5jdzhNZmJBRjgxNm8xT1lXVnowa21zWnRqcXVhak13bU1vOGxrbjFUeGVWSG5NQjlKV0pKdw?oc=5",
+          "source": "news.google.com",
+          "quote": "Réveillon de Fortaleza 2027 começa hoje com transmissão ao vivo na TV Verdes Mares"
+        }
+      ],
+      "description": "Grande evento de celebração na capital cearense.",
+      "audience": "Público presente na festa"
+    },
+    {
+      "topic_key": "entretenimento infantil e cinema",
+      "title": "Lançamento do filme Angry Birds 3",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte para celular temático com formato de estilingue",
+        "Miniaturas articuladas dos personagens (modular)",
+        "Organizadores de mesa com base em ninhos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdXpoQ0h3ZzFZdVJhN3ZzOTNjNU1UMVFScDZVMGZpWG1tRy1yUUNpX0xQTjZfM0tqU0ZxR0RBYlh0LVNzMzBJeWxxWkVQcjJaNnQyT196WmJBUGJROEdIZjFTOWhSczdBNndZODYxTUxCNHlUaFVXNDJ5QU9KYTJMVnh0cE9oY1lkQUJRUEo5SkN6S3B3MjR0OEhTNUJsZG5odGFvY1R0czBRWkFXOHV6V3JZeEFBYVl6VGFWcWJnYkFPa0h2OEFuLWVDUnNCdG1tTHFv?oc=5",
+      "source": "news.google.com",
+      "category": "Games",
+      "horizon": "curta",
+      "relevance": "Alta demanda por produtos colecionáveis e acessórios temáticos pós-estreia.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNdXpoQ0h3ZzFZdVJhN3ZzOTNjNU1UMVFScDZVMGZpWG1tRy1yUUNpX0xQTjZfM0tqU0ZxR0RBYlh0LVNzMzBJeWxxWkVQcjJaNnQyT196WmJBUGJROEdIZjFTOWhSczdBNndZODYxTUxCNHlUaFVXNDJ5QU9KYTJMVnh0cE9oY1lkQUJRUEo5SkN6S3B3MjR0OEhTNUJsZG5odGFvY1R0czBRWkFXOHV6V3JZeEFBYVl6VGFWcWJnYkFPa0h2OEFuLWVDUnNCdG1tTHFv?oc=5",
+          "source": "news.google.com",
+          "quote": "'Angry Birds 3', dublado por Adnet e Porchat, chega aos cinemas"
+        }
+      ],
+      "description": "Estreia cinematográfica da franquia de jogos Angry Birds no Brasil.",
+      "audience": "Crianças e fãs de animação"
+    },
+    {
+      "topic_key": "reality show brasileiro",
+      "title": "Casa de Vidro do BBB 27",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Placas de identificação para fã-clubes",
+        "Expositores de mesa personalizados para votação",
+        "Chaveiros de lembrança com logotipos icônicos do programa"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOUVuODFiOGg0MDExbXFyQ2tDZ3lTemxsaHpuRHgzYnlvdU1yTVYzR1FwdXlWWVd2QWJtX0lOaUZhU1dWLVliQ1NXM2trTlNvMDRtWXpmVXRwc2hvY2hqcXI5aWY0VTIybkp5WW56WndCUmxYaFdFZDdINlVQMlMzRkJOYXg3WU8wMUltd2l2RjdvZURfMnowaG56MHYxU2NjU0VSaGRDSWMzTlFmYTdBVzRzRE1rQW5iSWZzVlhjMW_SAc8BQVVfeXFMTjBGcXRUYmVjN1NkalZRb2VKQzM5M29pTGd4UThtR1BsVkhrYmt4SWprR09WZWEtcVF1MXRzNC1VeGRyQlRqOUdrejRvM25SRFBLWDB3RXhqNi1KaXprRjc2al9RTDNuSGhzU2ZWa2c4ZDNpdkpmZEF3R2xCa29lQlV1emdzQ0RjdlFtcG1ybUE5NUVwRW12S2JyaUZLV3o4bG05dzUzQ1hBbkFUZWltSzFldHlVdzEyRzU5WkxEaWhEZ2t5dnFUVFpjWGFlTC00?oc=5",
+      "source": "news.google.com",
+      "category": "Viral",
+      "horizon": "sazonal",
+      "relevance": "Grande visibilidade mediática e forte engajamento digital de fãs.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOUVuODFiOGg0MDExbXFyQ2tDZ3lTemxsaHpuRHgzYnlvdU1yTVYzR1FwdXlWWVd2QWJtX0lOaUZhU1dWLVliQ1NXM2trTlNvMDRtWXpmVXRwc2hvY2hqcXI5aWY0VTIybkp5WW56WndCUmxYaFdFZDdINlVQMlMzRkJOYXg3WU8wMUltd2l2RjdvZURfMnowaG56MHYxU2NjU0VSaGRDSWMzTlFmYTdBVzRzRE1rQW5iSWZzVlhjMW_SAc8BQVVfeXFMTjBGcXRUYmVjN1NkalZRb2VKQzM5M29pTGd4UThtR1BsVkhrYmt4SWprR09WZWEtcVF1MXRzNC1VeGRyQlRqOUdrejRvM25SRFBLWDB3RXhqNi1KaXprRjc2al9RTDNuSGhzU2ZWa2c4ZDNpdkpmZEF3R2xCa29lQlV1emdzQ0RjdlFtcG1ybUE5NUVwRW12S2JyaUZLV3o4bG05dzUzQ1hBbkFUZWltSzFldHlVdzEyRzU5WkxEaWhEZ2t5dnFUVFpjWGFlTC00?oc=5",
+          "source": "news.google.com",
+          "quote": "BBB 27 terá sexta Casa de Vidro nos Estúdios Globo"
+        }
+      ],
+      "description": "Início das dinâmicas do reality show mais assistido do país com foco em casas de vidro regionais.",
+      "audience": "Espectadores de programas de auditório e realities"
+    },
+    {
+      "topic_key": "cultura e tradicoes",
+      "title": "Festival Afro-Amazônico de Yemanjá",
+      "region": "Manaus",
+      "date": "2026-12-31",
+      "ideas": [
+        "Esculturas decorativas estilizadas para altares domésticos",
+        "Vasos geométricos para oferendas ou decoração",
+        "Joias ou pingentes com simbologia de elementos marítimos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVBQUWpHOS1CT3NSZEZBWTk2LU1zUGVreFhYOUdXTDVsR01FWHgtdm5OMk80MGZid3pfSVNYZUFMbUFfeG0xcGstWlZVTVpWdGhtLWxpUnZKdVF6Y0MwQWRUbDdaU2tzQWphMjRXZjlvMU9WdlBCaUxOcDhPcm9yM29TNHVWRlNRa09zU3VKYUNocnJIdlp3?oc=5",
+      "source": "news.google.com",
+      "category": "Cultura",
+      "horizon": "sazonal",
+      "relevance": "Valorização de identidades culturais regionais através de itens decorativos de nicho.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVBQUWpHOS1CT3NSZEZBWTk2LU1zUGVreFhYOUdXTDVsR01FWHgtdm5OMk80MGZid3pfSVNYZUFMbUFfeG0xcGstWlZVTVpWdGhtLWxpUnZKdVF6Y0MwQWRUbDdaU2tzQWphMjRXZjlvMU9WdlBCaUxOcDhPcm9yM29TNHVWRlNRa09zU3VKYUNocnJIdlp3?oc=5",
+          "source": "news.google.com",
+          "quote": "Festival de Yemanjá celebra ancestralidade em Manaus"
+        }
+      ],
+      "description": "Evento cultural que celebra a tradição de Yemanjá na capital amazonense.",
+      "audience": "Praticantes de religiões de matriz africana e entusiastas da cultura afro-brasileira"
+    },
+    {
+      "topic_key": "economia e manufatura",
+      "title": "Recorde no Polo Industrial de Manaus",
+      "region": "Manaus",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suportes de ferramentas para bancadas de manutenção",
+        "Organizadores de cabos e componentes eletrônicos",
+        "Cases protetoras para protótipos e sensores"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOejBOMU04WmxKVDZnTWNYQ2lRRDlUQVFaTWFIZDBvTkNYMDZNbGpkYnpPVXdCaWFQLUlyUFpfMjNPMy0wU1N1TDdaSWtNbTRvTHlmalVheC1wZktzNEtrdFp4QjNLOFFqVkJiVHRmblhYRVI1ckN5cUliOTM3THYtaTVuaEtwWlRNMktyUERhczd6MTFMZmV6R3FRSXpDV3NLLXVKalJ0T1owYmp4VFE?oc=5",
+      "source": "news.google.com",
+      "category": "Tecnologia",
+      "horizon": "contínua",
+      "relevance": "A alta atividade industrial cria necessidade de soluções práticas de organização e facilitação de trabalho.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOejBOMU04WmxKVDZnTWNYQ2lRRDlUQVFaTWFIZDBvTkNYMDZNbGpkYnpPVXdCaWFQLUlyUFpfMjNPMy0wU1N1TDdaSWtNbTRvTHlmalVheC1wZktzNEtrdFp4QjNLOFFqVkJiVHRmblhYRVI1ckN5cUliOTM3THYtaTVuaEtwWlRNMktyUERhczd6MTFMZmV6R3FRSXpDV3NLLXVKalJ0T1owYmp4VFE?oc=5",
+          "source": "news.google.com",
+          "quote": "Polo Industrial de Manaus deve fechar 2026 com recorde de R$ 250 bilhões"
+        }
+      ],
+      "description": "O polo industrial amazonense atingiu patamares históricos de produção, refletindo em demanda por otimização.",
+      "audience": "Trabalhadores da indústria, técnicos e engenheiros"
+    },
+    {
+      "topic_key": "acessorios para setup gamer",
+      "title": "Acessórios Gamers Impressos em 3D",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte de fone de ouvido articulado",
+        "Suporte de controle de console com encaixe",
+        "Organizadores de cabos (clipes de mesa)",
+        "Base de elevação para monitor"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.olx.com.br/games/acessorios-de-video-game/suportes-para-headset/estado-am/regiao-de-manaus",
+      "source": "www.olx.com.br",
+      "category": "Games",
+      "horizon": "contínua",
+      "relevance": "Produtos de baixo custo e alta atratividade, facilmente fabricáveis em impressoras FDM com design modular.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://www.olx.com.br/games/acessorios-de-video-game/suportes-para-headset/estado-am/regiao-de-manaus",
+          "source": "www.olx.com.br",
+          "quote": "Suporte para headset gamer - Impressão 3D"
+        }
+      ],
+      "description": "Crescente demanda por acessórios personalizados e funcionais para organização de setups de jogos.",
+      "audience": "Gamers e usuários de home office"
+    },
+    {
+      "topic_key": "jardinagem e decoracao",
+      "title": "Decoração com Suportes para Plantas",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suportes suspensos (mão francesa minimalista)",
+        "Vasos geométricos autoirrigáveis",
+        "Tags de identificação de plantas",
+        "Enfeites decorativos para vasos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://www.instagram.com/reel/DPr_NA5jk6u",
+      "source": "www.instagram.com",
+      "category": "Outros",
+      "horizon": "contínua",
+      "relevance": "Produtos leves e de grande apelo estético com margem para personalização, ideais para fabricação FDM.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://www.instagram.com/reel/DPr_NA5jk6u",
+          "source": "www.instagram.com",
+          "quote": "Temos lindo suporte para seu vasos pesados!!"
+        }
+      ],
+      "description": "Segmento de mercado em Manaus focado em jardinagem e decoração interna de casas com suportes personalizados.",
+      "audience": "Entusiastas de plantas e decoração residencial"
+    },
+    {
+      "topic_key": "cultura pop e games",
+      "title": "Cultura Pop e Licenciamento 2026",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Suporte de controle em formato de bloco de pixel",
+        "Enfeites de mesa modulares estilo RPG",
+        "Clipe para fixar charms em calçados estilo clog"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://epgrupo.com.br/google-revela-os-assuntos-que-marcaram-2026",
+      "source": "epgrupo.com.br",
+      "category": "Games",
+      "horizon": "contínua",
+      "relevance": "Alta busca por produtos licenciados ou inspirados em franquias de sucesso permite a criação de acessórios de nicho para fãs.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://epgrupo.com.br/google-revela-os-assuntos-que-marcaram-2026",
+          "source": "epgrupo.com.br",
+          "quote": "Minecraft liderou o ranking de produtos mais buscados pelos brasileiros em 2026. O Crocs do Relâmpago McQueen, o álbum e as figurinhas da Copa e os Squishies também apareceram entre os destaques."
+        }
+      ],
+      "description": "O comportamento do consumidor brasileiro em 2026 foi fortemente influenciado por grandes propriedades de entretenimento e games, gerando alta demanda por itens colecionáveis e acessórios customizáveis.",
+      "audience": "Gamers e fãs de cultura pop"
+    },
+    {
+      "topic_key": "eventos esportivos",
+      "title": "Copa do Mundo 2026",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [
+        "Chaveiro temático de mascote ou bola da Copa",
+        "Suporte para celular com design temático de estádio",
+        "Troféu decorativo customizável para grupos de amigos"
+      ],
+      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
+      "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+      "source": "iclnoticias.com.br",
+      "category": "Esportes",
+      "horizon": "sazonal",
+      "relevance": "Grande base de fãs interessada em itens de recordação e decoração temática de alto impacto cultural.",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
+          "source": "iclnoticias.com.br",
+          "quote": "A Copa do Mundo de 2026, o retorno do grupo sul-coreano BTS, a vitória de Ana Paula Renault no Big Brother Brasil 26 (BBB26) e a popularização do morango cravejado estão entre os principais destaques do ano no TikTok."
+        }
+      ],
+      "description": "A Copa do Mundo FIFA 2026 foi o evento de maior repercussão no Brasil durante o ano, dominando as conversas e o engajamento digital.",
+      "audience": "Fãs de futebol e colecionadores de itens esportivos."
+    },
+    {
+      "topic_key": "brandin podziemski",
+      "title": "brandin podziemski",
+      "region": "Brasil",
+      "date": "2026-12-31",
+      "ideas": [],
+      "category": "Outros",
+      "horizon": "desconhecida",
+      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
+      "source": "Google Trends",
+      "url": "https://trends.google.com/trending/rss?geo=BR",
+      "observations": [
+        {
+          "date": "2026-12-31",
+          "url": "https://trends.google.com/trending/rss?geo=BR",
+          "source": "Google Trends",
+          "traffic": "500+"
+        }
+      ],
+      "search_volume_label": "500+"
     },
     {
       "topic_key": "dia dos namorados",
@@ -2362,80 +3035,6 @@
       "audience": "Gamers de console"
     },
     {
-      "topic_key": "eventos de reveillon",
-      "title": "Réveillon da Gente",
-      "region": "Manaus",
-      "date": "2026-12-30",
-      "ideas": [
-        "Chaveiro temático 2027 personalizado",
-        "Pulseira de identificação resistente a água",
-        "Suporte de celular para gravação de shows",
-        "Identificadores de mesas e porta-PIX",
-        "Brindes personalizados para festas de ano novo",
-        "Copos ou porta-copos temáticos de Réveillon",
-        "Decorações de mesa modulares para festas",
-        "Acessórios de festividade (tiaras, plaquinhas)"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://www.manaus.am.gov.br/noticia/celebracao/reveillon-da-gente/",
-      "source": "Prefeitura de Manaus",
-      "category": "Eventos",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por acessórios de conveniência em eventos externos de massa.",
-      "observations": [
-        {
-          "date": "2026-12-24",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQ01wNHZzaG5jVHFDMGQwSzc3ZzBxT2lqN3JWWUx3SmFvVUZUUTdvSnhqaXloQmdLRGlQYUxiOWx2Y1M3c1ZmMV9lZmhpYktkUzBhejk5YnliU3ZrS2ZING1EOWtMYy1SV1BOQWc2dUdkMVNuM3pGTDYtRXNabGJrLTg4aUd6Q0M4cV9EdVdBUHhQaFlWSEw3MDgzOFdwZC10Q0NYbXFEZHJLOEhwRzQ1SnJGU1BkQ2VuRXkzdkFWY2dPdEMxOEx6QWtTcmFWcmdQMkMwb0NRRlNUSkNEV0dKM0taeDF0S21X0gH3AUFVX3lxTE9CYmVER29NNHNiS1FCMXAzNGwyVU05UElXQThtVTNyT1lXUVExZ2o1MUs2RlVqRlFhUHJPWHR2dXFMZFV2YllMbFBpbm9OLVlfNEZYUzNYU1NsNExvd1lZMTdXaFFuVmd5U1dmVUE1ZFZfdnFYcU9MVUV0T08zTGhmNWQ3Zzg1V2VnT21MbzU2SEhTNzFFand5RFEyZDMwbElKU09RXzU0bkRUNzJCY01iX2lNbjI4MXJhbGNOU1FlbkxZYWhVYzJBZmFCa1E3cU4zLUZVYXhsX1dNdFkwV1A1Wm5Dd1NlTEJDVHJJYnJIOGxnaHhzZkE?oc=5",
-          "source": "news.google.com",
-          "quote": "Réveillon 2027 em Manaus: Raça Negra e Simaria estão entre as atrações da virada"
-        },
-        {
-          "date": "2026-12-25",
-          "url": "https://www.manaus.am.gov.br/noticia/celebracao/reveillon-da-gente/",
-          "source": "Prefeitura de Manaus",
-          "quote": "três pontos da cidade"
-        },
-        {
-          "date": "2026-12-25",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmJ2VVpBR3QyeTRxRmhySzloZEJPQUpCeUl6aGE2Mzlyc2ZMOTlvVHEtVWhBcWZsY0QtQlBfemJDRk5jWGJVQzZsU0djY2ctVmxMOUxNYXhLOGpJdU5xY0R0Q2hnOGktNVUyTzhzV25lV0hJUzdvbWZ1eHMwRW50eHFPTWNhRXJ0NWtQdE05dWlXYmZHVFNYeEFzV19fWGdvcnVIREpia1ZBS2RucVlRc1hHSDR2WVlKdTlOSGtMUkZ6NHdYYkpjVkRFUHo?oc=5",
-          "source": "news.google.com",
-          "quote": "Raça Negra, Simaria, Uendel Pinheiro, Guto Lima e George Japa são atrações do Réveillon 2027 em Manaus"
-        },
-        {
-          "date": "2026-12-26",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa2NNcGJuRG5Xek54ZDdRN3F1MmJFeVpYNWJtbGw1UDA0cUZkR2xoWFF6VFJhbU10Q29BX3JoRVpYTEt1eUVJN0J5ODlUZUEyYXVrLWRpYXBSLUZEUGdUSDZDYUpMLU9lMzRpTXRELWtUWWhQYTNTVExHdFk1Ump2MVRLZi10WHp4SVRaenNSX3g0R25EekhhZkdFcUVMWG9jRnpCdjBVNVRucllneXJGWmhKS3VsSFVSR3BFdnR6QS1LYXZXc0FhejZrdXJIUThjenfSAeABQVVfeXFMT2ZDbFB6NDAyUmtYLXRKQzI2ejlreWJLZjFvNk4tV2dQcDRyTGo2WUZFSUdfMEdOOXVKMUc5YXRBNlhUODc5b0hFalJaRGJmZzRNN29IQU9pM1gzUFpxNGpEaUc0aklYeS0yODdmN09zd3c0OGJnZjNVYXBjdmtsd25DZEl1X05ndGdBVjVyS0tkSE92TGNxMnZBQ3ZBZmxPWHlYdjljNHlrOFVuWmRIeC1PUE1QNDhvWkMwdmpVdjRyTDdqWktzZW1CUktYbnFMVWZtRGkzaFVxRzFKV2lKTW8?oc=5",
-          "source": "news.google.com",
-          "quote": "Raça Negra e Simaria são atrações do Réveillon 2027 em Manaus"
-        },
-        {
-          "date": "2026-12-26",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdmJ2VVpBR3QyeTRxRmhySzloZEJPQUpCeUl6aGE2Mzlyc2ZMOTlvVHEtVWhBcWZsY0QtQlBfemJDRk5jWGJVQzZsU0djY2ctVmxMOUxNYXhLOGpJdU5xY0R0Q2hnOGktNVUyTzhzV25lV0hJUzdvbWZ1eHMwRW50eHFPTWNhRXJ0NWtQdE05dWlXYmZHVFNYeEFzV19fWGdvcnVIREpia1ZBS2RucVlRc1hHSDR2WVlKdTlOSGtMUkZ6NHdYYkpjVkRFUHo?oc=5",
-          "source": "news.google.com",
-          "quote": "Raça Negra, Simaria, Uendel Pinheiro, Guto Lima e George Japa são atrações do Réveillon 2027 em Manaus"
-        },
-        {
-          "date": "2026-12-27",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNY0JQUUdob3MxS3FhZm10cVEwTXVpUkw0TTJPYWxzQkdNc3d5U1k1TmVrcHd3SzItTzVYZzNvckJ1MHN5U29mekZHejBQejc4ZkUtZlRKOWwzbkd5V21qRHFPdXFfclFlUzdEclRtOGhOOHZqS0pKRmdka2V6YjhWeC04TVBlNmNPaEctNkpLUkx3WXliNXAtMVNvVXdGSTFnZ1BkTjlqLVNXRkVxSVA3dXAxRXVsYTI4aDFEanhiUHhBaUFmamEzWA?oc=5",
-          "source": "news.google.com",
-          "quote": "'Réveillon de Manaus 2027' terá shows de Simaria, Raça Negra, Gabriela Rocha e Davi Sacer"
-        },
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHNfTnZ5Nm4xOTJfV1BLM2M0TkFObDg1OGJTeDcwSTFKbUpzdjk0LU9yeEtOVkdmUWVFNzZlMVJuWUNLSU9QY0VyeWtmRzRlZXQ1Vy15VDhKN1FkSGUtZ2F3QlBRZndvZloxWmhIeVR1X2t3MFhiRkdoWGFpMjJqa0VoT0FvMnpjdy1sZHVzX3cxZ0NKWmRLOVVvUXdvSzFYMU93?oc=5",
-          "source": "news.google.com",
-          "quote": "Simaria, Raça Negra e gospel: veja a programação do Réveillon em Manaus"
-        },
-        {
-          "date": "2026-12-30",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNk1BRDVMdll0dGNGWFpsa2hhMmQ5M0kxamV4WUZEdjA5Z01ZUGE1T2R2OUxTRDJoQXl5b1VNQjdTcksyZ193UXlNc2RuR3NyaXAzSUtETWdVRk0xNzN5aUs5bmJHMTBhWlJsSGl2czhaN2xYdXAyVGRONjV6ZWhKSzgtZ2RCOG94SUVEbGFNMGxLM0UzellLMzIwYUxhdFdoTnpESWFJdkF2YWlmZU1V0gG-AUFVX3lxTE1RZ1ZlTi1ZS1dNMlRUWXp1OGRqcXdGUEh5Z3pVdlVPdHVZLXdNd3REQVg0S2FJWms3cEhtbzdtYlZYQ3BhUEJ4el9pUXlyOVFpUVFycWlzRmx3NTlicXBpd2NkazNUQm5oTkdWVm5HLVo1RFBZX0VOYnR6dms5TzVNVDlhWTJxM1VhVzQyTkVzdzRYTWI1X2YxQ2ZUR1hhS2gxVVRwM1FHYmZtLUVLWUpRWUM5M0xHYXZyYi1CUXc?oc=5",
-          "source": "news.google.com",
-          "quote": "Raça Negra, Simaria e mais: confira a programação completa do Réveillon em Manaus"
-        }
-      ],
-      "description": "Celebrações públicas de ano novo em Manaus com shows musicais e grande concentração de público.",
-      "audience": "Público geral de eventos"
-    },
-    {
       "topic_key": "eventos sazonais",
       "title": "Réveillon em Manaus",
       "region": "Manaus",
@@ -2470,92 +3069,6 @@
       ],
       "description": "Evento de virada de ano em Manaus com grande concentração de público.",
       "audience": "Turistas e moradores de Manaus"
-    },
-    {
-      "topic_key": "gastronomia viral",
-      "title": "Tendência Morango Cravejado",
-      "region": "Brasil",
-      "date": "2026-12-30",
-      "ideas": [
-        "Cortador/Molde de formato para doces personalizados",
-        "Suporte organizador para doces em expositores de festa",
-        "Espátulas de confeitaria com design ergonômico",
-        "Carimbos para decoração de doces",
-        "Carimbo de morango para doces",
-        "Forma de silicone personalizada para doces gourmet",
-        "Display decorativo de mesa para confeitaria",
-        "Cortador de morangos com design ergonômico"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-      "source": "iclnoticias.com.br",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por utensílios especializados para produção e exibição de doces gourmet",
-      "observations": [
-        {
-          "date": "2026-12-16",
-          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-          "source": "iclnoticias.com.br",
-          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar"
-        },
-        {
-          "date": "2026-12-16",
-          "url": "https://www.primaveradoleste.net.br/noticia/tecnologia/retrospectiva-br-revela-as-maiores-tendencias-do-tiktok-em-2026/12/2026",
-          "source": "www.primaveradoleste.net.br",
-          "quote": "Entre as tendências brasileiras, o fenômeno conhecido como “Morango Cravejado” alcançou a primeira posição no ranking local."
-        },
-        {
-          "date": "2026-12-17",
-          "url": "https://www.estadao.com.br/tecmundo/big-techs/six-seven-haaland-gta-6-e-mais-tiktok-revela-retrospectiva-de-temas-que-bombaram-em-2026",
-          "source": "www.estadao.com.br",
-          "quote": "No Brasil, uma nova receita com morangos foi a trend mais popular."
-        },
-        {
-          "date": "2026-12-18",
-          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-          "source": "iclnoticias.com.br",
-          "quote": "A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar, ganhou diferentes versões em vídeos de culinária."
-        },
-        {
-          "date": "2026-12-19",
-          "url": "https://antihype.com.br/c/cultura-digital/tiktok-retrospectiva-2026-assuntos-que-bombaram",
-          "source": "antihype.com.br",
-          "quote": "A fruta vai envolta em brigadeiro branco, ganha casca de chocolate e leva pedaços de caramelo crocante grudados por fora, daí o \"cravejado\"."
-        },
-        {
-          "date": "2026-12-21",
-          "url": "https://antihype.com.br/c/cultura-digital/tiktok-retrospectiva-2026-assuntos-que-bombaram",
-          "source": "antihype.com.br",
-          "quote": "Morango Cravejado é o herdeiro do morango do amor de 2025. A fruta vai envolta em brigadeiro branco, ganha casca de chocolate e leva pedaços de caramelo crocante grudados por fora"
-        },
-        {
-          "date": "2026-12-24",
-          "url": "https://valeonnoticias.com.br/tiktok-revela-principais-tendencias-2026-brasil",
-          "source": "valeonnoticias.com.br",
-          "quote": "a trend que mais chamou atenção foi o morango cravejado, sobremesa feita com morango coberto por brigadeiro e chocolate branco"
-        },
-        {
-          "date": "2026-12-26",
-          "url": "https://valeonnoticias.com.br/tiktok-revela-principais-tendencias-2026-brasil",
-          "source": "valeonnoticias.com.br",
-          "quote": "a trend que mais chamou atenção foi o morango cravejado, sobremesa feita com morango coberto por brigadeiro e chocolate branco"
-        },
-        {
-          "date": "2026-12-28",
-          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-          "source": "iclnoticias.com.br",
-          "quote": "a popularização do morango cravejado estão entre os principais destaques do ano no TikTok."
-        },
-        {
-          "date": "2026-12-30",
-          "url": "https://iclnoticias.com.br/tiktok-revela-os-assuntos-que-mais-fizeram",
-          "source": "iclnoticias.com.br",
-          "quote": "No Brasil, o morango cravejado foi a tendência de maior destaque no TikTok em 2026. A sobremesa, preparada com morango, brigadeiro, chocolate branco e pedaços de calda de açúcar, ganhou diferentes versões em vídeos de culinária."
-        }
-      ],
-      "description": "A sobremesa de morango cravejado tornou-se a tendência culinária de maior destaque no Brasil em 2026.",
-      "audience": "Confeiteiros, criadores de conteúdo gastronômico e entusiastas de culinária"
     },
     {
       "topic_key": "cultura",
@@ -3701,42 +4214,6 @@
       ]
     },
     {
-      "topic_key": "cultura pop",
-      "title": "Tendências de Moda Verão",
-      "region": "Brasil",
-      "date": "2026-12-29",
-      "ideas": [
-        "Cabide organizador de acessórios de praia",
-        "Dispensador portátil de protetor solar",
-        "Suporte de óculos para mesa",
-        "Suporte temático para varinha mágica",
-        "Suporte de mesa para livros (bookends)",
-        "Organizador de escrivaninha estilo castelo"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT003bEYyVHh5MWp1WUZmS3U1dmtJdTJGWHBjZTRVVkxtLXlpS0NaY1NpS3BCbk1uLVl3d3c5alEwODhBSkgxcFNvbXBqdV85U3BBemxhRHpoZ3dQeUJ0QUYzOEI5cTlqSS02eHk4N0M5dThmdlBOai1Jd1dhS2lFQjhDaTczSndxczNtdWxWLXRZMjlJZWxHM2NjMC10MHpCSnYzaW91NHExMU1URkF3NlJjazZsdw?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "contínua",
-      "relevance": "Grande base de fãs ativa buscando itens personalizados para decoração e uso diário.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT003bEYyVHh5MWp1WUZmS3U1dmtJdTJGWHBjZTRVVkxtLXlpS0NaY1NpS3BCbk1uLVl3d3c5alEwODhBSkgxcFNvbXBqdV85U3BBemxhRHpoZ3dQeUJ0QUYzOEI5cTlqSS02eHk4N0M5dThmdlBOai1Jd1dhS2lFQjhDaTczSndxczNtdWxWLXRZMjlJZWxHM2NjMC10MHpCSnYzaW91NHExMU1URkF3NlJjazZsdw?oc=5",
-          "source": "news.google.com",
-          "quote": "Carolina Dieckmmann aposta em revezamento de biquínis para curtir o verão"
-        },
-        {
-          "date": "2026-12-29",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbkx1dkNzUU1QVktST3ZJR3hDd3ZEU3kyZk9ncjFTdEFkV1pob1h3d1hMUGRWX1M2TXVVeUh6VmlyUV9lMTNYcmI2VjlkUXVNQ05FVHc1TXdIT3pLbzNsd0pmZGR1SHF0bmZZNGc0TWhqUThrdEdMaFIxbWNTWjZYVFBlTWFmTVp4akhFM09fUVRLRnBEQU9XbXhqN3hFc3FtVGMwR3ZpTFdnNk51S0d5aWxEaW9jV0ZERG44T3pHY3NYSWp2eGVla2drc0hTM3Zj?oc=5",
-          "source": "news.google.com",
-          "quote": "Série de Harry Potter bate recorde global com quase 50 milhões de espectadores em três dias"
-        }
-      ],
-      "description": "O sucesso global da nova série de TV movimenta o mercado de colecionáveis e acessórios.",
-      "audience": "Fãs da franquia Harry Potter"
-    },
-    {
       "topic_key": "eventos religiosos e culturais",
       "title": "Festival de Yemanjá em Manaus",
       "region": "Manaus",
@@ -4521,501 +4998,21 @@
         }
       ],
       "search_volume_label": "200+"
-    },
-    {
-      "topic_key": "eventos esportivos",
-      "title": "Jogo das Estrelas Manaus",
-      "region": "Manaus",
-      "date": "2026-12-28",
-      "ideas": [
-        "Chaveiros de chuteira personalizados",
-        "Suportes para medalhas ou troféus",
-        "Apitos esportivos de design ergonômico",
-        "Chaveiro personalizado com escudo do time",
-        "Suporte de celular temático para estádios",
-        "Miniatura decorativa de troféus esportivos",
-        "Chaveiro temático do time",
-        "Suporte de celular para arquibancada"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://edilenemafra.com/agenda-de-eventos/jogo-das-estrelas-tera-ronaldinho-gaucho-leo-moura-e-outras-atracoes-em-manaus",
-      "source": "edilenemafra.com",
-      "category": "Esportes",
-      "horizon": "curta",
-      "relevance": "Oportunidade de merchandising local focado em um evento específico de curta duração.",
-      "observations": [
-        {
-          "date": "2026-12-27",
-          "url": "https://edilenemafra.com/agenda-de-eventos/jogo-das-estrelas-tera-ronaldinho-gaucho-leo-moura-e-outras-atracoes-em-manaus",
-          "source": "edilenemafra.com",
-          "quote": "‘Jogo das Estrelas’ terá Ronaldinho Gaúcho, Léo Moura e outras atrações em Manaus"
-        },
-        {
-          "date": "2026-12-27",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbDhjN2k2c0VMY2k2VFBRUlFrX05nSFVmU1hpYkp3dUpwN2tFYTREVXhvVDJiYzd5VGREUHlpc3IyVEJYV3NndERrMXlHUEdYemp3cGFVLU52X0xaMjhqcUNmbHJIRzU3by1oLTVZT3ppeUhpUmxxTDh5M1FWYVRLTVhxS0drSnJSd25mMDNZMUVKdWJNNXJPWTZkT25pY0U2NHF1QWJGdw?oc=5",
-          "source": "news.google.com",
-          "quote": "Vasco terá ingressos a partir de R$ 150 para jogo contra o Madureira em Manaus"
-        },
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNaU5aQTNzaFBKRS1hazFCYnFhV1lzQXBxSldyUS1MRV9jYkxjeDllR1N4ZzB3ZEdhUmxVQ2FGVV9SSU1TY1RHOGlSVGhyR3RlZWtCOTZBRXNvQUFkVzAyUG4tWFd4NldsX3BhWXdycXJSZjFSaDV2eEt4ZWJaVk03WmVJOHFSRzh0NGpvanVjSmNKUUJRR1c0S29EQy1hQ0ZsYjdzVDRINEhZQ280R0NPLU9JNHZSTW1tQng3eVBsTGJXWEpnMGVaMXpJc1FSMzhYaExPcURWZ9IB5gFBVV95cUxOM3hfUjdVOTUtaHBvaUZVVTN1VVV4SlhkSEJLTTAtMHNpUTVCam5jbUdCc2d1V0J0SHIxbUd3M2s0aWFLeHl2LUgzZEdrT1NrV2VTOThYcUFaOWNoVTFDRnBCRUVJSktjZVlybkZVS1JHU3hHWDJhVU9OdHJGb0MzODVaUUd6M2w5ZkswdW9RMl9KenpQMll5VkNod1VwYVB2MWw5MmtxZ3hJSndhUGF6eFFhRW5KcFlaVlFFdjFESlZsMm82SGpTRVJ6OVF6MGlrTzhOeUdxdzVzMllWRXBqTHJwSlY4dw?oc=5",
-          "source": "news.google.com",
-          "quote": "Vasco x Madureira em Manaus tem venda de ingressos liberada"
-        }
-      ],
-      "description": "A realização de uma partida de futebol profissional em Manaus gera demanda por produtos relacionados aos clubes envolvidos.",
-      "audience": "Torcedores locais"
-    },
-    {
-      "topic_key": "games",
-      "title": "Lançamentos PlayStation 5 em 2027",
-      "region": "Brasil",
-      "date": "2026-12-28",
-      "ideas": [
-        "Suporte de parede minimalista para PS5",
-        "Suporte de controle (dock) customizado",
-        "Enfeites decorativos para consoles",
-        "Organizer de jogos físicos",
-        "Suportes para cartas (card holders)",
-        "Organizadores modulares de tokens e dados",
-        "Torres de dados (dice towers) dobráveis",
-        "Mini bases de exibição para miniaturas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYW1neWVwVnJ4b2VhZWh3azZVclFCcTJSSWJ0azhZQ05GUG1vZkliM1plaEZtYXp5cHFhcWppbVRHQXRYM1hHU1NTcDQwVUFkQ0U0QTcxQ2lNSXBJSGJUeVJHNmpORzh0d2k2cjhURnhIV2dzYzZKaUYzZjRFLUViT05DZ0pWUlhQQVBN?oc=5",
-      "source": "news.google.com",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "O mercado gamer demanda acessórios de organização e personalização para seus setups.",
-      "observations": [
-        {
-          "date": "2026-12-18",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOYW1neWVwVnJ4b2VhZWh3azZVclFCcTJSSWJ0azhZQ05GUG1vZkliM1plaEZtYXp5cHFhcWppbVRHQXRYM1hHU1NTcDQwVUFkQ0U0QTcxQ2lNSXBJSGJUeVJHNmpORzh0d2k2cjhURnhIV2dzYzZKaUYzZjRFLUViT05DZ0pWUlhQQVBN?oc=5",
-          "source": "news.google.com",
-          "quote": "Sony mostra lista de 19 jogos que vão chegar à PS5 em 2027"
-        },
-        {
-          "date": "2026-12-19",
-          "url": "https://www.olx.com.br/hobbies-e-colecoes/jogos-de-tabuleiro/estado-am",
-          "source": "www.olx.com.br",
-          "quote": "Jogos de tabuleiro No Amazonas"
-        },
-        {
-          "date": "2026-12-20",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYmJUU2FmWFJoU1ZsQXVNOVF3cWE0QzhLMUtBb0otelpfN3V0eklGOWdsNnRDajk1X0s4NFY4VkFrdXJiRzQ5SmpNMTBYbXcwMURPRW9ySnhNbGVFMGtGcjBUVGRKRFhDTFljRmw1bmE0d0VlenRMRVB3bndHREdHU1VtN2hCUFV4U3NKOFJobUU1YWJYajdxag?oc=5",
-          "source": "news.google.com",
-          "quote": "Epic Games Store libera o quarto jogo grátis misterioso do período natalino de 2026"
-        },
-        {
-          "date": "2026-12-21",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd2dIQjZsZDJFRC1Lc3VYVzlKblk2dVZEcDM5dmRUakd6aENXSjhUTVFDSXNqMzB2OUdlY1phUUVjU01taUM3TzdHNU9DbGYtcW9CY2VfMUFKWF9iQ1N6MUI0dUw3Zlota3hSMHkzM1U0RnZTckhpZTdEbEtnRV83Y01oSFZWNm5tNjNHLWdNcVVlQklUOUZjYw?oc=5",
-          "source": "news.google.com",
-          "quote": "Epic Games Store libera sexto jogo grátis misterioso de natal com surpresa para o Brasil"
-        },
-        {
-          "date": "2026-12-22",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMGVrekpESnVNMEVSeTR1OE9WX0lFTGQyR3ZLdTVnSU04ZEpxS0VwRkVFTlgzQXRKZG1hR0h2OHNQcFZvcWVUaGlEX1QxekY2WXE2WWgza2hrMnJnYkVRZ3ZlNXJEX0VldWNnUWdWNGZ4bkh6YnV0N2lLVDNkWGVIcFR2eWM1SF91allJNEwyWHlPd2s5LVgyUzdSZE00NGJINWJoVw?oc=5",
-          "source": "news.google.com",
-          "quote": "The Legend of Zelda | Filme live-action ganha primeiro trailer; assista"
-        },
-        {
-          "date": "2026-12-24",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWFY4YTJWYTczaDk5Y0I3all6eDNXend2Y0s2bkZ0c201SDdEX0M5WEYtVTdubFpqX1JxNGNfdFVfUXlaNlZqYXB2VEt1WlJRYkctaFpsZ0FXaUtVQ1lTcm5sME14NE9BZ21xZ1puYUhrb21oWUlLLVB5Y08yQXhTYjl4OTZjajA0WHhMRDJMWkd5dVBzZUl3Vg?oc=5",
-          "source": "news.google.com",
-          "quote": "Epic Games Store libera o oitavo jogo grátis misterioso do período natalino de 2026"
-        },
-        {
-          "date": "2026-12-26",
-          "url": "https://3dsearch.app/trending",
-          "source": "3dsearch.app",
-          "quote": "GTA VI - Keychain Collection Collectors Edition"
-        },
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSnpjS1psam0talRkMkRHeW5kVE9RcFN3QmIwbldkSFFYSkx6S09aUWk4WDN6cklpbU9yMXV3bkllU0hnZGQ1clJpMkRvazBJb3drZWZ0cnlwNGFwV3Y5ZUt2UGxyQzFoWDAtcUZJRmk1ZGpfZ2liX2dhNlJTYk1ZcUI5enlCUEg2bXJ2MnNKU1p5eTRJb25fR0dhc2xUdi1ReTd2OUlEWDM1RVR4Qi1HX2Zmck0?oc=5",
-          "source": "news.google.com",
-          "quote": "25% OFF: Controle GameSir G7 SE para Xbox e PC fica mais barato na Amazon, mas só até amanhã"
-        },
-        {
-          "date": "2026-12-28",
-          "url": "https://www.primaveradoleste.net.br/public/noticia/tecnologia/retrospectiva-br-revela-as-maiores-tendencias-do-tiktok-em-2026/12/2026",
-          "source": "www.primaveradoleste.net.br",
-          "quote": "O setor de jogos eletrônicos teve GTA VI na liderança do ranking mundial"
-        }
-      ],
-      "description": "O jogo GTA VI consolidou-se como o tópico de maior interesse no setor de games durante o ano de 2026.",
-      "audience": "Gamer e entusiastas de tecnologia"
-    },
-    {
-      "topic_key": "saude publica",
-      "title": "Combate à Dengue no Verão",
-      "region": "Brasil",
-      "date": "2026-12-28",
-      "ideas": [
-        "Telas difusoras para recipientes de água (design anti-mosquito)",
-        "Ralos de proteção com grade fina",
-        "Dispensadores de repelente fixáveis em parede"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWDdFZFpIckpEY3JJYzhvN1VyTUlxYkZfeHFESG5uUG9BbS1ZSFpraWFDY3lnVEdKMXp4UEoyX0MxdTdSYnZHUWkyQ1ZRbE9qRjVFYzZBT1czX0NHVWljdlJLMUlRazFidkhKa0RKb2gtbThpam9HX3ZmLW5qWnJsWW9MTGYxSXlSSDhMSFdjTG9ZanRFc2RqRUIyRzY3VUYta1pyR1Y2N2VfdWVFOWEyTndRRDBMeE91bTRxamYzaw?oc=5",
-      "source": "news.google.com",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Necessidade de proteção doméstica contra focos do Aedes aegypti.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWDdFZFpIckpEY3JJYzhvN1VyTUlxYkZfeHFESG5uUG9BbS1ZSFpraWFDY3lnVEdKMXp4UEoyX0MxdTdSYnZHUWkyQ1ZRbE9qRjVFYzZBT1czX0NHVWljdlJLMUlRazFidkhKa0RKb2gtbThpam9HX3ZmLW5qWnJsWW9MTGYxSXlSSDhMSFdjTG9ZanRFc2RqRUIyRzY3VUYta1pyR1Y2N2VfdWVFOWEyTndRRDBMeE91bTRxamYzaw?oc=5",
-          "source": "news.google.com",
-          "quote": "Período de viagens e El Niño exigem cuidado extra no combate à dengue"
-        }
-      ],
-      "description": "O aumento das temperaturas e chuvas, intensificado pelo El Niño, eleva o risco de arboviroses.",
-      "audience": "Moradores de áreas urbanas e viajantes"
-    },
-    {
-      "topic_key": "eventos",
-      "title": "Réveillon 2027 em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-28",
-      "ideas": [
-        "Acessórios de festa (óculos customizados)",
-        "Suporte de copo/taça para festas",
-        "Pulseiras temáticas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1k5UGtpZW14aDZGT3Zma1lYcF9ud3RQMGxCTUFFSmJIWkg1WHBiSXpiSzZoRVB1UnU3U3NDR0JYbmpYalRrcFhsU2ZvWDRyd2EyT2RVMlNCYldoVlN1U0J6cmhrT1Z4RDNPdmpUVExLdHBKV2VvemVWZDNHaE5QdUJVSkFPSldlcEp3SV9Sby1CWGpmUjl6NXJjTzc3SHRwR1hGYWpBbGFMQ0dWR1NhUXVtU2QtZlFiYlRMbng4aw?oc=5",
-      "source": "news.google.com",
-      "category": "Eventos",
-      "horizon": "sazonal",
-      "relevance": "Potencial para brindes e acessórios personalizados de festa.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQY1k5UGtpZW14aDZGT3Zma1lYcF9ud3RQMGxCTUFFSmJIWkg1WHBiSXpiSzZoRVB1UnU3U3NDR0JYbmpYalRrcFhsU2ZvWDRyd2EyT2RVMlNCYldoVlN1U0J6cmhrT1Z4RDNPdmpUVExLdHBKV2VvemVWZDNHaE5QdUJVSkFPSldlcEp3SV9Sby1CWGpmUjl6NXJjTzc3SHRwR1hGYWpBbGFMQ0dWR1NhUXVtU2QtZlFiYlRMbng4aw?oc=5",
-          "source": "news.google.com",
-          "quote": "Réveillon 2027: confira a lista de festas para celebrar a chegada do ano em Manaus"
-        }
-      ],
-      "description": "A cidade de Manaus organiza eventos para a celebração da virada de ano, com interdições e festas públicas.",
-      "audience": "Público em celebrações de ano novo"
-    },
-    {
-      "topic_key": "cultura e religiosidade",
-      "title": "Festival Afro-Amazônico de Yemanjá",
-      "region": "Manaus",
-      "date": "2026-12-28",
-      "ideas": [
-        "Esculturas decorativas temáticas (suportes para velas)",
-        "Pingentes e amuletos em filamento eco-friendly",
-        "Bases para incensos personalizadas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVBlTzFVbGp1WHJLXzBJNHktbFhpM1dnUERsNk5aNnA2a3ZyeWJwSUlyS1RTbjdRSjJuLVU1Z0JNNExqZTVnYi1DRHFhOXBBeGhBbjlCZGxjZ0VZdWQtLXBhMkZMVG9oaGRROXVYN0tEMEhKSVlmamdDNE83ajMzY0w0M250UUREOG0xQloxUkdMeUdUR0l6SGYyX05mY2NPRkhLWWxKZzl1Xy1IWXRZdGlUb3NtVXVpdkFnLXJLSGplSmtTNGlV?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "sazonal",
-      "relevance": "Potencial para itens de representação cultural com apelo estético.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWVBlTzFVbGp1WHJLXzBJNHktbFhpM1dnUERsNk5aNnA2a3ZyeWJwSUlyS1RTbjdRSjJuLVU1Z0JNNExqZTVnYi1DRHFhOXBBeGhBbjlCZGxjZ0VZdWQtLXBhMkZMVG9oaGRROXVYN0tEMEhKSVlmamdDNE83ajMzY0w0M250UUREOG0xQloxUkdMeUdUR0l6SGYyX05mY2NPRkhLWWxKZzl1Xy1IWXRZdGlUb3NtVXVpdkFnLXJLSGplSmtTNGlV?oc=5",
-          "source": "news.google.com",
-          "quote": "Festival Afro-Amazônico de Yemanjá terá três dias de celebração na Praia da Ponta Negra, em Manaus"
-        }
-      ],
-      "description": "Evento cultural que celebra ancestralidade e fé afro-amazônica na capital amazonense.",
-      "audience": "Participantes e entusiastas da cultura afro-brasileira"
-    },
-    {
-      "topic_key": "tendencia de cultura pop em 3d",
-      "title": "Viralização de bonecos articulados",
-      "region": "Brasil",
-      "date": "2026-12-28",
-      "ideas": [
-        "Bonecos articulados (action figures) caricatos",
-        "Suportes de mesa temáticos",
-        "Chaveiros personalizados"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzFjcFEwZmFOdHhhZFpVTEM2WFh1RDE4SWd6a3hUSUtibk8tNV84blBDbzMwSDluSnVyRm9TWXdqZEN0SzN0aUVIQW8tQkJwR3p2SnlUdjdtRlpCYVB1SDVCMlU2ck9KVEFnb1FzMjVRWjFDRWJpdXA5eUktNmVFdjhaZVBGeW9VNDZKR29fWTBmT0VKZHNvZGNGWUhvbEVvMnpiNGk2djE?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "curta",
-      "relevance": "O apelo visual e a viralização garantem alta demanda por itens personalizados.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzFjcFEwZmFOdHhhZFpVTEM2WFh1RDE4SWd6a3hUSUtibk8tNV84blBDbzMwSDluSnVyRm9TWXdqZEN0SzN0aUVIQW8tQkJwR3p2SnlUdjdtRlpCYVB1SDVCMlU2ck9KVEFnb1FzMjVRWjFDRWJpdXA5eUktNmVFdjhaZVBGeW9VNDZKR29fWTBmT0VKZHNvZGNGWUhvbEVvMnpiNGk2djE?oc=5",
-          "source": "news.google.com",
-          "quote": "Bonequinhos de Lula viralizam e impulsionam negócio de impressão 3D"
-        }
-      ],
-      "description": "O aumento da visibilidade de bonecos impressos em 3D impulsiona o setor de manufatura aditiva.",
-      "audience": "Fãs de cultura pop e colecionadores"
-    },
-    {
-      "topic_key": "logistica e suprimentos de construcao",
-      "title": "Escassez de material de construção em Manaus",
-      "region": "Manaus",
-      "date": "2026-12-28",
-      "ideas": [
-        "Gabaritos de furação para marcenaria",
-        "Suportes e ganchos para fixação (substituição de alvenaria)",
-        "Organizadores de bancada para ferramentas"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://amazonasatual.com.br/seca-faz-preco-do-cimento-disparar-e-produto-some-das-lojas-em-manaus",
-      "source": "amazonasatual.com.br",
-      "category": "Outros",
-      "horizon": "sazonal",
-      "relevance": "A escassez obriga profissionais a buscarem alternativas de organização e ferramentas auxilares.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://amazonasatual.com.br/seca-faz-preco-do-cimento-disparar-e-produto-some-das-lojas-em-manaus",
-          "source": "amazonasatual.com.br",
-          "quote": "O cimento sumiu das lojas de material de construção em Manaus."
-        }
-      ],
-      "description": "A seca severa causou desabastecimento de insumos básicos em Manaus, elevando preços.",
-      "audience": "Profissionais da construção e pequenos reparadores"
-    },
-    {
-      "topic_key": "tecnologia de design assistido",
-      "title": "IA na criação de objetos 3D",
-      "region": "Brasil",
-      "date": "2026-12-28",
-      "ideas": [
-        "Peças de decoração personalizadas",
-        "Gadgets ergonômicos de mesa",
-        "Acessórios de moda customizados"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTjIydXJSc0MxamRsV2VfMGZpYTlqLVBrSWxiT2RsYzNsR3REWWIwekxFaFRweXFqNV9BUDlpMWsxS3ZZc2JsSEhsVWtUbktITkhHelNxWXF2QmZzaUZXRF9GaThDcGNKSUVSQm50RnZBcFpDNElnMWRBUjJPOFFlX1Bqd05ENklkbDktdDhqSm54QjE1cDE5SmJnRkxtbnNWWUYwT0dmakhRdW9a?oc=5",
-      "source": "news.google.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "A baixa barreira técnica aumenta a velocidade de prototipagem e fabricação de novos produtos.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTjIydXJSc0MxamRsV2VfMGZpYTlqLVBrSWxiT2RsYzNsR3REWWIwekxFaFRweXFqNV9BUDlpMWsxS3ZZc2JsSEhsVWtUbktITkhHelNxWXF2QmZzaUZXRF9GaThDcGNKSUVSQm50RnZBcFpDNElnMWRBUjJPOFFlX1Bqd05ENklkbDktdDhqSm54QjE1cDE5SmJnRkxtbnNWWUYwT0dmakhRdW9a?oc=5",
-          "source": "news.google.com",
-          "quote": "O vibe printing chegou: como a IA quer ajudar você a projetar qualquer coisa sem CAD"
-        }
-      ],
-      "description": "Novas ferramentas de IA permitem criar modelos 3D a partir de texto sem necessidade de conhecimentos complexos de CAD.",
-      "audience": "Makers e entusiastas de tecnologia"
-    },
-    {
-      "topic_key": "design de acessorios",
-      "title": "Impressão 3D na moda",
-      "region": "Brasil",
-      "date": "2026-12-28",
-      "ideas": [
-        "Acessórios de vestuário (botões, fivelas)",
-        "Moldes para customização de tecidos",
-        "Brincos e bijuterias leves"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVWl3MUFoVXY5UFd6OVZRWjRUaTNfV3JBdnQ5cE5IUFBDQUJCZUl3VVczaUxmeTFvRnRIaHpRQUtsc0ZuamtKQWM0VGxqNHhOTG1qWnhIVF8yajdRbFBPdDNTelFvclp5S2xxc2NRcWYxSERTdi1ZMXBub2pJam9vQUF1endVY3ZQR0RHOUJVaXV3LW9BRXBOOUVWaXhReXpMTUI1N3lfZVhUSDBsNjc3eVZvQjcyWW14QjZCU2ZSMU92WnFRakpDVm45NXl3VVAtUjBpOENR?oc=5",
-      "source": "news.google.com",
-      "category": "Tecnologia",
-      "horizon": "contínua",
-      "relevance": "Permite diferenciação de produto em um mercado de itens customizados.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVWl3MUFoVXY5UFd6OVZRWjRUaTNfV3JBdnQ5cE5IUFBDQUJCZUl3VVczaUxmeTFvRnRIaHpRQUtsc0ZuamtKQWM0VGxqNHhOTG1qWnhIVF8yajdRbFBPdDNTelFvclp5S2xxc2NRcWYxSERTdi1ZMXBub2pJam9vQUF1endVY3ZQR0RHOUJVaXV3LW9BRXBOOUVWaXhReXpMTUI1N3lfZVhUSDBsNjc3eVZvQjcyWW14QjZCU2ZSMU92WnFRakpDVm45NXl3VVAtUjBpOENR?oc=5",
-          "source": "news.google.com",
-          "quote": "Impressão 3D amplia possibilidades na moda, mas ainda enfrenta limitações"
-        }
-      ],
-      "description": "O uso de novos materiais está permitindo a expansão da impressão 3D no setor de acessórios.",
-      "audience": "Público fashion e artesãos"
-    },
-    {
-      "topic_key": "esportes e bem estar",
-      "title": "Alta na busca por acessórios de corrida",
-      "region": "Brasil",
-      "date": "2026-12-28",
-      "ideas": [
-        "Suporte para óculos esportivo",
-        "Clip de fixação para boné",
-        "Organizador de medalhas modular"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://boaforma.abril.com.br/movimento/produtos-de-esporte-em-alta-shopee",
-      "source": "boaforma.abril.com.br",
-      "category": "Esportes",
-      "horizon": "contínua",
-      "relevance": "O aumento na demanda por acessórios de corrida indica um mercado ativo para produtos complementares e de auxílio à prática esportiva.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://boaforma.abril.com.br/movimento/produtos-de-esporte-em-alta-shopee",
-          "source": "boaforma.abril.com.br",
-          "quote": "Os óculos de corrida, que garantem proteção contra o sol e melhoram a visibilidade, tiveram um aumento de mais de 7 vezes nas vendas"
-        }
-      ],
-      "description": "Crescimento significativo nas buscas e vendas de produtos relacionados à prática de corrida de rua no Brasil.",
-      "audience": "Corredores e entusiastas de atividades ao ar livre"
-    },
-    {
-      "topic_key": "casa e organizacao",
-      "title": "Popularidade de eletroportáteis básicos",
-      "region": "Brasil",
-      "date": "2026-12-28",
-      "ideas": [
-        "Pés elevadores para eletroportáteis",
-        "Suporte de parede para ventilador",
-        "Organizador de acessórios de limpeza"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://gazetabrasil.com.br/shopping/2026/12/24/produtos-mais-vendidos-mercado-livre-2026",
-      "source": "gazetabrasil.com.br",
-      "category": "Outros",
-      "horizon": "contínua",
-      "relevance": "Itens utilitários para casa possuem alta demanda constante, permitindo a criação de periféricos de organização.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://gazetabrasil.com.br/shopping/2026/12/24/produtos-mais-vendidos-mercado-livre-2026",
-          "source": "gazetabrasil.com.br",
-          "quote": "Em casa, liquidificador, aspirador de pó e água e ventilador de mesa mostraram a força dos eletroportáteis básicos."
-        }
-      ],
-      "description": "Forte presença de eletroportáteis básicos no ranking de mais vendidos, impulsionando a busca por acessórios de suporte.",
-      "audience": "Pessoas buscando organização doméstica"
-    },
-    {
-      "topic_key": "festival folclorico",
-      "title": "Festival de Parintins",
-      "region": "Manaus",
-      "date": "2026-12-28",
-      "ideas": [
-        "Chocalhos temáticos de bois",
-        "Miniaturas estilizadas de boi-bumbá",
-        "Suportes para adereços de cabeça",
-        "Enfeites de mesa temáticos"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://g1.globo.com/am/amazonas/noticia/2025/05/03/produtos-com-tematica-boi-bumba-impulsionam-comercio-de-manaus-a-dois-meses-do-festival-de-parintins.ghtml",
-      "source": "g1.globo.com",
-      "category": "Sazonal",
-      "horizon": "sazonal",
-      "relevance": "Alta demanda por itens personalizados e decorativos durante o período festivo.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://g1.globo.com/am/amazonas/noticia/2025/05/03/produtos-com-tematica-boi-bumba-impulsionam-comercio-de-manaus-a-dois-meses-do-festival-de-parintins.ghtml",
-          "source": "g1.globo.com",
-          "quote": "Produtos com temática boi bumbá impulsionam comércio de Manaus a dois meses do Festival de Parintins"
-        }
-      ],
-      "description": "O Festival de Parintins aquece o comércio de Manaus com alta procura por produtos dos bois Caprichoso e Garantido.",
-      "audience": "Turistas e fãs da cultura amazonense"
-    },
-    {
-      "topic_key": "tendencias de consumo pop 2026",
-      "title": "Tendência de cultura Pop e Jogos 2026",
-      "region": "Brasil",
-      "date": "2026-12-28",
-      "ideas": [
-        "Chaveiros temáticos de blocos (Minecraft)",
-        "Suportes de controle com temática de jogos",
-        "Miniaturas de personagens licenciáveis (Squishies decorativos)",
-        "Organizadores de mesa em formato de itens de jogo"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://epgrupo.com.br/google-revela-os-assuntos-que-marcaram-2026",
-      "source": "epgrupo.com.br",
-      "category": "Games",
-      "horizon": "contínua",
-      "relevance": "Alta demanda por produtos relacionados a marcas de entretenimento e ícones de jogos digitais.",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://epgrupo.com.br/google-revela-os-assuntos-que-marcaram-2026",
-          "source": "epgrupo.com.br",
-          "quote": "Minecraft liderou o ranking de produtos mais buscados pelos brasileiros em 2026. O Crocs do Relâmpago McQueen, o álbum e as figurinhas da Copa e os Squishies também apareceram entre os destaques."
-        }
-      ],
-      "description": "O comportamento do consumidor brasileiro em 2026 foi fortemente influenciado por grandes propriedades de entretenimento e games, com destaque para Minecraft e cultura pop.",
-      "audience": "Gamers e fãs de cultura pop"
-    },
-    {
-      "topic_key": "filipe catira",
-      "title": "filipe catira",
-      "region": "Brasil",
-      "date": "2026-12-28",
-      "ideas": [],
-      "category": "Outros",
-      "horizon": "desconhecida",
-      "relevance": "Assunto em alta nas buscas; aplicação comercial ainda não analisada.",
-      "source": "Google Trends",
-      "url": "https://trends.google.com/trending/rss?geo=BR",
-      "observations": [
-        {
-          "date": "2026-12-28",
-          "url": "https://trends.google.com/trending/rss?geo=BR",
-          "source": "Google Trends",
-          "traffic": "200+"
-        }
-      ],
-      "search_volume_label": "200+"
-    },
-    {
-      "topic_key": "cultura afro amazonica",
-      "title": "Festival Afro-Amazônico de Yemanjá",
-      "region": "Manaus",
-      "date": "2026-12-28",
-      "ideas": [
-        "Esculturas de orixás ou elementos marinhos",
-        "Suportes para velas e luminárias decorativas",
-        "Medalhas e pingentes com símbolos de ancestralidade",
-        "Estatuetas artísticas de divindades",
-        "Suportes para velas decorativos",
-        "Pingentes e amuletos estilizados"
-      ],
-      "action": "Validar procura, dimensão e licença comercial antes de produzir.",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVlON2hRbDdocGVfUjN1ZFd2TXlzWWdpWWMyaExBUmhYRkNkeWxnUG9qUjlPZjR3MU1WM1NLbjBINWdmbnlpVmtiU0I0S3NyMU40ZkZFanRET1g0Zk55ejhWSUZ4RzVZeUowSUxldVYzNGF2Zl9FR1hfOFc2R3kxQ2czZ0dLS0s4U0lvSWhKSU5zQ25fN1ZnQkowc1JseGZCbEY0RC1FTWlDSnlUOTRJa2R5T1dWdzBYVXJ2LXRXNA?oc=5",
-      "source": "news.google.com",
-      "category": "Cultura",
-      "horizon": "sazonal",
-      "relevance": "O festival abre espaço para produtos artesanais impressos que misturem tecnologia com elementos da identidade local.",
-      "observations": [
-        {
-          "date": "2026-12-26",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVlON2hRbDdocGVfUjN1ZFd2TXlzWWdpWWMyaExBUmhYRkNkeWxnUG9qUjlPZjR3MU1WM1NLbjBINWdmbnlpVmtiU0I0S3NyMU40ZkZFanRET1g0Zk55ejhWSUZ4RzVZeUowSUxldVYzNGF2Zl9FR1hfOFc2R3kxQ2czZ0dLS0s4U0lvSWhKSU5zQ25fN1ZnQkowc1JseGZCbEY0RC1FTWlDSnlUOTRJa2R5T1dWdzBYVXJ2LXRXNA?oc=5",
-          "source": "news.google.com",
-          "quote": "‘Festival de Yemanjá’ reúne fé, ancestralidade e cultura afro-amazônica em Manaus"
-        },
-        {
-          "date": "2026-12-28",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaVlON2hRbDdocGVfUjN1ZFd2TXlzWWdpWWMyaExBUmhYRkNkeWxnUG9qUjlPZjR3MU1WM1NLbjBINWdmbnlpVmtiU0I0S3NyMU40ZkZFanRET1g0Zk55ejhWSUZ4RzVZeUowSUxldVYzNGF2Zl9FR1hfOFc2R3kxQ2czZ0dLS0s4U0lvSWhKSU5zQ25fN1ZnQkowc1JseGZCbEY0RC1FTWlDSnlUOTRJa2R5T1dWdzBYVXJ2LXRXNA?oc=5",
-          "source": "news.google.com",
-          "quote": "‘Festival de Yemanjá’ reúne fé, ancestralidade e cultura afro-amazônica em Manaus"
-        }
-      ],
-      "description": "Festival cultural que celebra a fé e ancestralidade afro-amazônica na praia da Ponta Negra.",
-      "audience": "Frequentadores do festival, praticantes de religiões de matriz africana"
     }
   ],
   "coverage": {
     "queries_planned": 16,
-    "indexed_results": 495,
+    "indexed_results": 498,
     "rss_results": 203,
     "rss_feeds_ok": 7,
-    "new_evidence": 3,
+    "new_evidence": 1,
     "niches": [
-      "hobbies pintura miniaturas",
-      "informática suportes periféricos",
-      "datas comemorativas presentes",
-      "organizadores de controles remotos",
-      "acessórios de streaming"
+      "jogos educativos",
+      "organização de ferramentas manicure",
+      "suportes de plantas",
+      "organização cozinha banheiro lavanderia",
+      "acessórios automotivos não críticos"
     ],
-    "date": "2026-12-30"
+    "date": "2026-12-31"
   }
 }
